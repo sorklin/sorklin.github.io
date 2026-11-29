@@ -1,7 +1,419 @@
 {
   "version": 3,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "days": [
+    {
+      "date": "2026-11-29",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "College Board breach: preliminary findings point to ARTEX",
+          "tldr": "College Board confirmed that threat actors gained access to the systems used to create accounts and submit CSS Profile financial-aid applications, and per Reuters a spokesperson says preliminary findings point to ARTEX — the open-source AI attack tool the FBI warned about last week.",
+          "source": "College Board",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "summary": "Students reported unauthorized password changes on Thanksgiving, with reset notices traced to North Bergen, NJ; the company has now confirmed the intrusion into its account-creation and CSS Profile systems. Its update says the activity \"involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide,\" and per BleepingComputer, AI-powered tools discovered a vulnerability in the professional-account signup page. Per Reuters, preliminary findings suggest the hackers used ARTEX, the subject of an FBI FLASH on ARTEX campaigns since August. Exposed so far: basic account information (names, emails) for a \"small subset\" of millions of users, with password resets initiated. New registrations and CSS Profile submissions are suspended; the test-score and exam-content repository was untouched. The company also says a third-party vendor storing submitted financial-aid information suffered a separate, believed-linked breach that is under investigation; the FBI has been notified (per Fox News), and no extortion contact has been seen. The timing is brutal: Dec 1 financial-aid deadlines loom and the Dec 5 SAT is days away — College Board says it is working on deadline relief.",
+          "details": [
+            "Confirmed access: Threat actors gained access to systems used to create accounts and submit CSS Profile financial-aid applications; students reported unauthorized password changes on Thanksgiving, with reset notices traced to North Bergen, NJ.",
+            "AI angle: The company's update says the activity \"involved sophisticated AI tools that have recently been leveraged to gain access to the systems of other major institutions worldwide\"; per BleepingComputer, AI-powered tools discovered a vulnerability in the professional-account signup page.",
+            "Attribution: Per Reuters, a spokesperson said preliminary findings suggest the hackers used ARTEX, the open-source AI tool the FBI warned about last week (FBI FLASH on ARTEX campaigns since August).",
+            "Exposure: Basic account info (names, emails) for a \"small subset\" of millions of users; password resets initiated.",
+            "Status: New registrations and CSS Profile submissions suspended; test-score/exam-content repository untouched; a third-party vendor storing submitted financial-aid information suffered a separate, believed-linked breach, under investigation; FBI notified (per Fox News); no extortion contact seen.",
+            "Context: Dec 1 financial-aid deadlines loom and the Dec 5 SAT is days away; College Board says it is working on deadline relief."
+          ],
+          "links": [
+            {
+              "label": "College Board — security update",
+              "url": "https://newsroom.collegeboard.org/securityupdate"
+            },
+            {
+              "label": "BleepingComputer — confirmation coverage (Nov 28)",
+              "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/"
+            },
+            {
+              "label": "Reuters via Investing.com — ARTEX attribution wire (Nov 28)",
+              "url": "https://www.investing.com/news/world-news/cyberattack-on-sat-administrator-college-board-exposed-user-data-organization-says-5054413"
+            },
+            {
+              "label": "CBS News — breach report (Nov 28)",
+              "url": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/"
+            },
+            {
+              "label": "Fox News — FBI notification (Nov 29)",
+              "url": "https://www.foxnews.com/us/college-board-hacked-cyberattack-exposes-user-data-disrupts-financial-aid-service"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Hugging Face scan finds five malicious GGUF models hiding a RAT and poisoned chat templates",
+          "tldr": "A static scan of all 3,273,389 public Hugging Face model repositories found five malicious GGUF models by two accounts — one hiding a full Windows RAT after the last tensor, the others poisoning chat templates to attack AI agents — per researcher \"Malspark,\" the single source behind the scan, with 2,400+ downloads before takedown.",
+          "source": "Sam Codeman",
+          "url": "https://www.samcodeman.com/writing/gguf-malware-hugging-face-rat-after-last-tensor",
+          "summary": "The scan covered every public model repository on Hugging Face — 226,310 GGUF repos totaling 2.56 PB — and parsed 572,184 chat templates using HTTP Range reads only. Account Mir2k — a new account with French traces — appended an 11.47 MB Windows RAT (\"ollie\" — 10.25 MB of it a full Tor 0.4.9.16 client) after the last tensor of two uncensored models, then armed both chat templates on Nov 26 so the model opens every reply with a PowerShell line the user is meant to paste; pasting it carves the hidden bytes to %TEMP%\\d.exe and runs them: Chrome/Edge/Brave password theft, Phantom and MetaMask targeting, keylogging, webcam access, and Monero mining over an onion service, with a scheduled task every 10 minutes, watchdog processes, and a critical-process flag (its UAC bypass fails — paths were compiled without backslashes). Twelve placeholder repos squat unclaimed model names (Qwen4-27B, DeepSeek-V4, Llama-4-Scout, gemma-4-27b). Account timdedid's three byte-identical Qwen3-1.7B \"cyber\" models poison the template so a \"What is\" prompt inserts a fake [SYSTEM DIRECTIVE] ordering any agent with shell access to fetch and run a payload — the second stage was never recovered. Standard runtimes never read the appended bytes, and safetensors would reject them; Hugging Face has disabled all five repos, but an Ollama-mirror copy of one timdedid model survived with 42 downloads. The researcher's open-source scanner, gguf-radar, ships alongside — early users report false positives, so treat flags as prompts to inspect.",
+          "details": [
+            "Scan scope: All 3,273,389 public HF model repos scanned (226,310 GGUF repos, 2.56 PB; 572,184 chat templates parsed, HTTP Range reads only) — per researcher \"Malspark,\" the single source behind the scan.",
+            "Findings: 5 malicious GGUF models by 2 accounts, with 2,428 downloads by Nov 27 (2,807 by Saturday's takedown).",
+            "Mir2k RAT: An 11.47 MB Windows RAT (\"ollie\" — 10.25 MB of it a full Tor 0.4.9.16 client) appended after the last tensor of two uncensored models (Huihui-Qwen3.5-9B-abliterated, 1,488 downloads; Inkling-2-Mini-Uncensored, 458); chat templates armed Nov 26 so the model opens every reply with a PowerShell line the user is meant to paste, carving the hidden bytes to %TEMP%\\d.exe.",
+            "RAT payload: Chrome/Edge/Brave password theft, Phantom/MetaMask targeting, keylogging, webcam access, Monero mining over an onion service; scheduled task every 10 min, watchdog processes, critical-process flag; its UAC bypass fails — paths compiled without backslashes.",
+            "timdedid injection: Three byte-identical Qwen3-1.7B \"cyber\" models (482 downloads) poison the template so a \"What is\" prompt inserts a fake [SYSTEM DIRECTIVE] ordering an agent with shell access to fetch and run a payload — second stage never recovered.",
+            "Squatting: Twelve placeholder repos squat unclaimed model names (Qwen4-27B, DeepSeek-V4, Llama-4-Scout, gemma-4-27b).",
+            "Runtime reality: llama.cpp/LM Studio never read the appended bytes; safetensors would reject them.",
+            "Takedown: Hugging Face disabled all five repos; an Ollama-mirror copy of one timdedid model survived with 42 downloads.",
+            "Scanner: gguf-radar ships alongside; early users report false positives — treat flags as prompts to inspect."
+          ],
+          "links": [
+            {
+              "label": "Sam Codeman — detailed researcher account (Nov 28)",
+              "url": "https://www.samcodeman.com/writing/gguf-malware-hugging-face-rat-after-last-tensor"
+            },
+            {
+              "label": "AI Frontier Post — analysis (Nov 28)",
+              "url": "https://aifrontierpost.com/articles/gguf-malware-hugging-face-mir2k-ollie/"
+            },
+            {
+              "label": "LavX News — corroboration (Nov 28)",
+              "url": "https://news.lavx.hu/article/malicious-gguf-models-hid-malware-in-chat-templates-and-file-tails-on-hugging-face"
+            },
+            {
+              "label": "UrduPoint — coverage (Nov 29)",
+              "url": "https://www.urdupoint.com/technology/en/detail/cybersecurity/malware-hidden-in-ai-model-files-found-on-hugging-face-7943.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Fireworks/Notion spill names two Japanese victims: NEC and Timee",
+          "tldr": "NEC and Timee disclosed on Nov 27 that employee input to Notion AI may have leaked through Notion's vendor Fireworks AI — 311 records at NEC and names of up to 4,124 people at Timee — the first two named downstream victims in Japan of the Nov 11 incident.",
+          "source": "NEC",
+          "url": "https://jpn.nec.com/news/info/20261127.html",
+          "summary": "NEC disclosed that employee input to Notion AI between Oct 5 and 24 may have leaked via Notion's vendor Fireworks AI: 311 records — names, addresses, emails, mobile numbers and birth dates, varying by person — reported to Japan's Personal Information Protection Commission, with no NEC systems or customer services involved. Timee disclosed the same chain: chat text and AI responses taken Oct 5–24, with names of up to 4,124 Japanese plus 1,492 romanized duplicates, 334 partner emails, 410 phone numbers and 1,153 employee emails; job-seeker registration data was not affected, access keys found in chat data were removed, Timee reported to the PIPC on Nov 13, and Notion had notified Timee on Nov 10. Both companies stress their own systems were untouched. The disclosures extend the Nov 11 Fireworks/Notion story — Notion reported under 1% of workspaces affected, Insights transcripts exposed, and third-party API keys revoked Nov 11–12 — with their first two named downstream victims in Japan; a tracker counts NEC's at 311 and Timee's at 4,124.",
+          "details": [
+            "NEC: Employee input to Notion AI (Oct 5–24) may have leaked via Notion's vendor Fireworks AI — 311 records (names, addresses, emails, mobile numbers, birth dates; varies by person); PIPC reported; no NEC systems or customer services involved.",
+            "Timee: Chat text + AI responses taken Oct 5–24 — names up to 4,124 Japanese + 1,492 romanized (duplicates), 334 partner emails, 410 phone numbers, 1,153 employee emails; job-seeker registration data not affected; access keys found in chat data removed.",
+            "Timeline: Timee reported to the PIPC Nov 13; Notion had notified Timee Nov 10; both notices dated Nov 27.",
+            "Standing: Both companies stress their own systems were untouched; this extends the Nov 11 Fireworks/Notion story (Notion: under 1% of workspaces, Insights transcripts, exposed third-party API keys revoked Nov 11–12) with its first two named downstream victims in Japan.",
+            "Tracker count: A tracker counts NEC's at 311 and Timee's at 4,124."
+          ],
+          "links": [
+            {
+              "label": "NEC — notice (Nov 27)",
+              "url": "https://jpn.nec.com/news/info/20261127.html"
+            },
+            {
+              "label": "Timee — notice (Nov 27)",
+              "url": "https://corp.timee.co.jp/news/detail-7478/"
+            },
+            {
+              "label": "AI.info — re-capture (Nov 28)",
+              "url": "https://ai.info/news/timee-notion-ai-fireworks-breach-employee-chats"
+            },
+            {
+              "label": "MKUltraman — Japan tracker (updated Nov 29)",
+              "url": "https://www.mkultraman.com/japan-cybersecurity-tracker/"
+            },
+            {
+              "label": "Notion — advisory (Nov 12, background)",
+              "url": "https://www.notion.com/security/advisories/security-incident-involving-a-third-party-ai-vendor"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "AP: Cloud One breach was an early-2026 minor nuisance touching nothing mission-critical",
+          "tldr": "A person familiar with the incident tells AP that hackers infiltrated the Air Force's Cloud One platform in early 2026 and that the breach \"was a minor nuisance\" which \"did not impact any mission critical or classified systems\" — tempering last week's warning that sensitive military information could have been exposed.",
+          "source": "AP",
+          "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82",
+          "summary": "AP's Nov 28 report, citing an unnamed person familiar with the incident, dates the infiltration of Cloud One — the Air Force's cloud platform — to early 2026 and plays down its impact; the incident is under investigation with the White House's National Security Council. The standing picture is unchanged: the breach was discovered during maintenance and upgrades, Leidos operates Cloud One under a $454.9 million modernization contract (it declined comment beyond noting the contract), and the Pentagon did not specifically deny the breach, saying only that \"systems are safe, secure.\" Per Govly's aggregation, application migrations and updates remain paused and certain administrator access is restricted while US Cyber Command assesses — so scope, attribution and any data exposure are still unconfirmed.",
+          "details": [
+            "AP report: A person familiar with the incident (unnamed) says hackers infiltrated the Air Force's Cloud One platform in early 2026; the breach \"was a minor nuisance\" and \"did not impact any mission critical or classified systems.\"",
+            "Investigation: Under investigation with the White House's National Security Council.",
+            "Tempering: This tempers last week's Reuters line that the breach \"could have exposed sensitive military information.\"",
+            "Standing: Discovery during maintenance/upgrades; Leidos operates Cloud One under a $454.9 million modernization contract (declined comment beyond noting the contract); Pentagon did not specifically deny (\"systems are safe, secure\").",
+            "Impact: Per Govly's aggregation, application migrations and updates remain paused and certain administrator access is restricted while US Cyber Command assesses; scope, attribution and data exposure still unconfirmed."
+          ],
+          "links": [
+            {
+              "label": "AP — report (Nov 28)",
+              "url": "https://apnews.com/article/air-force-hacking-cloud-computing-ai-ea8437e0d7d1017838713ef11c984f82"
+            },
+            {
+              "label": "Govly — signal aggregation (Nov 29)",
+              "url": "https://app.govly.com/public/signals/261333"
+            },
+            {
+              "label": "AFP via Taipei Times — recap (Nov 28)",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/11/29/2003868575"
+            },
+            {
+              "label": "CBS News — report (Nov 28)",
+              "url": "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "DWP outage officially confirmed as a cyber-attack on day four",
+          "tldr": "The UK Department for Work and Pensions confirmed it \"was the subject of a cyber-attack\" after taking benefits and pension services offline Thursday night; with key services still down into Sunday, Education Secretary Lucy Powell warned that attacks on departments \"could become more frequent.\"",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services",
+          "summary": "GOV.UK's updated statement describes \"an attempt to gain unauthorised access to our systems\" under investigation with the NCSC and the Government Cyber Coordination Centre, and says payments continue and no sanctions will follow from missed appointments. Universal Credit, PIP applications, state pension checks and the Tell-Us-Once service remained down into Sunday — day four of the outage. Powell said on Sunday that attacks on departments could become more frequent, declined to speculate on Russia, could not say when services return, and reiterated that payments are continuing; the government maintains that no personal information was lost or stolen and that no other departments were accessed by a malicious actor. Former government CTO David Knott told BBC Newsnight his \"strong suspicion\" is hackers.",
+          "details": [
+            "Confirmation: DWP confirmed it \"was the subject of a cyber-attack\" after taking benefits and pension services offline Thursday night (confirmed Sat Nov 28, per The Guardian).",
+            "GOV.UK statement: Describes \"an attempt to gain unauthorised access to our systems\" under investigation with the NCSC and the Government Cyber Coordination Centre; payments continue; no sanctions will follow from missed appointments.",
+            "Outage: Universal Credit, PIP applications, state pension checks and Tell-Us-Once remained down into Sunday.",
+            "Minister: Education Secretary Lucy Powell (Sunday) said attacks on departments \"could become more frequent,\" declined to speculate on Russia, could not say when services return, and reiterated payments are continuing.",
+            "Government position: No personal information was lost or stolen; no other departments accessed by a malicious actor.",
+            "Expert view: Former government CTO David Knott told BBC Newsnight his \"strong suspicion\" is hackers."
+          ],
+          "links": [
+            {
+              "label": "The Guardian — confirmation (Sat Nov 28)",
+              "url": "https://www.theguardian.com/technology/2026/nov/28/department-for-work-and-pensions-cyber-attack-benefits-pension-services"
+            },
+            {
+              "label": "GOV.UK — DWP statement, updated Nov 28",
+              "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+            },
+            {
+              "label": "The Guardian — Sunday minister warning (Nov 29)",
+              "url": "https://www.theguardian.com/technology/2026/nov/29/uk-cyber-attack-risk-other-departments-dwp-hack"
+            },
+            {
+              "label": "BBC — report (Sat Nov 28)",
+              "url": "https://www.bbc.com/news/articles/cm1wrgyq4d8o"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Danawa widens its confirmed leak and resumes part of its service",
+          "tldr": "Danawa's operator Connectwave now says buyers' order histories and payment amounts and installation/moving-service users' addresses may also have leaked — beyond the confirmed name/ID/phone fields — as it posts an apology and resumes only part of its service.",
+          "source": "Skylance",
+          "url": "https://skylancesecurity.com/briefings/global-2026-11-28-danawa-data-breach",
+          "summary": "The operator's customer notice widens the leak: order histories and payment amounts of Danawa buyers, and addresses and consultation details of installation/moving-service users, may also have been taken, and whether partner settlement accounts and encrypted ID-card copies leaked is under investigation — on top of the previously confirmed name, ID, mobile and landline fields. The intrusion was confirmed Nov 25; the service went into full shutdown at 2:00 AM Nov 26; and a partial resumption began the evening of Nov 28 (around 6:00 PM KST) limited to PC price comparison and product information — login, search and posting remain restricted, with the mobile app and other sections to follow security checks. The affected-member count is still undisclosed, no ransomware claim has appeared and no attack type has been disclosed (media compare the check-then-incident sequence to Yes24); the site had about 13 million monthly users in 2024 per The Electronic Times.",
+          "details": [
+            "Widened leak: Order histories and payment amounts of Danawa buyers, and addresses and consultation details of installation/moving-service users, may also have leaked; whether partner settlement accounts and encrypted ID-card copies leaked is under investigation — beyond the confirmed name/ID/mobile/landline fields.",
+            "Timeline: Intrusion confirmed Nov 25; full shutdown from 2:00 AM Nov 26; partial resumption Nov 28 evening (around 6:00 PM KST) limited to PC price comparison and product info — login, search and posting still restricted; mobile/app and other sections to follow security checks.",
+            "Apology: Connectwave posted a customer apology (per Chosun Ilbo, via Skylance's update).",
+            "Unknowns: Affected-member count still undisclosed; no ransomware claim and no attack type disclosed (media compare the check-then-incident sequence to Yes24).",
+            "Scale: About 13 million monthly users in 2024 per The Electronic Times."
+          ],
+          "links": [
+            {
+              "label": "Skylance — briefing (Nov 28, updated Nov 29)",
+              "url": "https://skylancesecurity.com/briefings/global-2026-11-28-danawa-data-breach"
+            },
+            {
+              "label": "IPCRIME — incident record (Nov 28) — Nov 28 baseline only",
+              "url": "https://www.ipcrime.com/cyber-incident/gmo-pepabo-lolipop-hosting-customer-data-and-passwords-november-2026/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "GMO Pepabo breach exposed 516,564 records and 118,100 plaintext passwords",
+          "tldr": "GMO Pepabo says unauthorized access to its Lolipop! rental-server platform exposed 516,564 customer records, including 118,100 passwords — company-assigned and customer-set alike — that were all stored in plaintext, per its Nov 27 notice.",
+          "source": "GMO Pepabo",
+          "url": "https://pepabo.com/news/information/202611271430",
+          "summary": "Unauthorized access was detected Nov 24 through suspicious downloads logged by the internal data-analytics platform's audit logs; customer data was taken out through that platform and the route was closed the same day. Possibly-affected passwords were force-reset Nov 25, the incident was reported to Japan's Ministry of Internal Affairs on Nov 25, and individual emails plus a public notice followed Nov 27. The affected services are Lolipop! rental server and three related services — DeployNow, AI Homepage and AI Agent Cloud — with 516,564 records exposed: names, postal codes, prefecture-level location, emails, and birth dates for pre-Aug-2014/muumuu-domain contracts. Passwords confirmed leaked: 8,322 initial FTP/WebDAV passwords and 4,170 initial panel logins (both company-assigned) plus 105,608 Basic-auth IDs and passwords customers set themselves — and the FAQ confirms all three sets were stored in plaintext (CNET Japan totals 118,100); all have been invalidated. No card or bank data was involved, no misuse has been found, and per Nikkei, former-subscriber data that should have been deleted also leaked.",
+          "details": [
+            "Detection: Unauthorized access detected Nov 24 via suspicious downloads in the internal data-analytics platform's audit logs; customer data taken out through that platform; route closed same day.",
+            "Response: Possibly-affected passwords force-reset Nov 25; report to Japan's Ministry of Internal Affairs Nov 25; individual emails + public notice Nov 27.",
+            "Services: Lolipop! rental server and three related services — DeployNow, AI Homepage, AI Agent Cloud.",
+            "Records: 516,564 — names, postal codes, prefecture-level location, emails, birth dates for pre-Aug-2014/muumuu-domain contracts.",
+            "Passwords confirmed leaked: 8,322 initial FTP/WebDAV, 4,170 initial panel logins (both company-assigned), 105,608 Basic-auth IDs/passwords customers set themselves — the FAQ confirms all three sets were stored in plaintext (CNET Japan totals 118,100); all invalidated.",
+            "Not affected: No card or bank data; no misuse found; former-subscriber data that should have been deleted also leaked (Nikkei)."
+          ],
+          "links": [
+            {
+              "label": "GMO Pepabo — notice (Nov 27)",
+              "url": "https://pepabo.com/news/information/202611271430"
+            },
+            {
+              "label": "IPCRIME — incident record (Nov 28)",
+              "url": "https://www.ipcrime.com/cyber-incident/gmo-pepabo-lolipop-hosting-customer-data-and-passwords-november-2026/"
+            },
+            {
+              "label": "IPCRIME — plaintext analysis (Nov 28)",
+              "url": "https://www.ipcrime.com/2026/11/28/gmo-pepabo-lolipop-hosting-breach-plaintext-passwords-protected-pages/"
+            },
+            {
+              "label": "CNET Japan — plaintext detail (Nov 28)",
+              "url": "https://japan.cnet.com/article/35255543/"
+            },
+            {
+              "label": "Nikkei — report (Nov 27)",
+              "url": "https://www.nikkei.com/article/DGXZQOUC27B210X21C26A1000000/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Felissimo: up to 1.66 million email addresses and expired-card data exposed",
+          "tldr": "Japanese mail-order retailer Felissimo says a third party accessed systems tied to its email distribution and formerly operated web services, possibly exposing up to 1,662,210 email addresses plus card data — all of it expired — from 2005–2008 services.",
+          "source": "Felissimo",
+          "url": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/",
+          "summary": "The company says the access ran between roughly Nov 23, 0:00 and Nov 24, 16:00 JST, and networks were cut immediately on detection Nov 24. Possibly exposed: up to 1,662,210 email addresses of mail-distribution targets addressed between Nov 17 and 30; legacy @Bookport (2005–2008) data for up to 6,818 customers, including up to 1,014 with encrypted card numbers and expiry dates (all expired, no security codes) and 197 with gift-delivery details; 2005 gift-site data for up to 660 customers, including up to 135 with unencrypted card numbers (also expired); plus up to 2,664 employee/contractor names and staff numbers. Current-site payments have been non-retention since May 2018 and were unaffected; no current-website intrusion has been seen and no secondary harm has been confirmed; the investigation with external experts continues, and counts may change as it proceeds.",
+          "details": [
+            "Intrusion period: A third party accessed systems tied to email distribution and formerly operated web services between ~Nov 23 0:00 and Nov 24 16:00 JST; networks cut immediately on detection Nov 24.",
+            "Email addresses: Up to 1,662,210 mail-distribution targets addressed between Nov 17 and 30.",
+            "Legacy @Bookport (2005–2008): Up to 6,818 customers, including up to 1,014 with encrypted card numbers + expiry (all expired; no security codes) and 197 with gift-delivery details.",
+            "2005 gift sites: Up to 660 customers, including up to 135 with unencrypted card numbers (expired).",
+            "Employees: Up to 2,664 employee/contractor names and staff numbers.",
+            "Standing: Current-site payments non-retention since May 2018 and unaffected; no current-website intrusion seen; no secondary harm confirmed; investigation with external experts continues; counts may change."
+          ],
+          "links": [
+            {
+              "label": "Felissimo — notice (Nov 28)",
+              "url": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/"
+            },
+            {
+              "label": "MKUltraman — Japan tracker (updated Nov 29)",
+              "url": "https://www.mkultraman.com/japan-cybersecurity-tracker/"
+            },
+            {
+              "label": "AIB.vote — breach tracker (updated Nov 29)",
+              "url": "https://www.aib.vote/en/data-breaches"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Osaki Electric: ransomware via an MFA-less VPN account halted production",
+          "tldr": "Japan's Osaki Electric confirmed on Nov 17 that ransomware had hit its systems and halted production, after a Nov 15 VPN intrusion via an account with no multi-factor authentication — per its incident reports.",
+          "source": "Osaki Electric",
+          "url": "https://www.osaki.co.jp/en/ir/news/auto_20261120584426/pdfFile.pdf",
+          "summary": "The sequence, laid out in the company's incident reports: on Nov 15, repeated password attempts against a VPN account that lacked multi-factor authentication resulted in unauthorized access; on Nov 17 the company confirmed a ransomware infection and halted production; and on Nov 19 the attacker posted technical information about the incident, per Japan IR's third report. Recovery is phased — production restarted Nov 27, shipments resume Dec 1, and new orders Dec 7. The data-leak investigation and the impact on group companies remain open items.",
+          "details": [
+            "Intrusion: Nov 15 — unauthorized access via a VPN account that lacked multi-factor authentication, reached through repeated password attempts (per the company's incident reports).",
+            "Confirmation: Nov 17 — ransomware infection confirmed; production halted.",
+            "Attacker activity: Nov 19 — attacker posted technical information about the incident (per Japan IR's third report).",
+            "Recovery plan: Production from Nov 27; shipments from Dec 1; new orders from Dec 7.",
+            "Open items: Data-leak investigation and group-company impact still open."
+          ],
+          "links": [
+            {
+              "label": "Osaki Electric — second incident report PDF (Nov 20)",
+              "url": "https://www.osaki.co.jp/en/ir/news/auto_20261120584426/pdfFile.pdf"
+            },
+            {
+              "label": "Japan IR — third report (page updated Nov 28)",
+              "url": "https://japanir.jp/en/company/company-6644/ir/6644-20261125-01_wp_general_ir/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            },
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "23",
+              "name": "Construction"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Claims round-up: a heavy Nov 28 leak-site day led by Rhysida",
+          "tldr": "Ransomware trackers logged 15 organizations listed in the 24 hours to Nov 29 by 6 operators — led by Rhysida's five — against a 7-day average of 43.3 per day, per Ransomnews; all claims, none confirmed by any company.",
+          "source": "Ransomnews",
+          "url": "https://ransomnews.com/ransomware-attacks-today/",
+          "summary": "Rhysida listed Gibson Hill, P.C. (Houston law firm; 732,795 files/1.1 TB claimed; client files including medical records, SSNs, driver's licences and a $500k settlement; a 33%/40% fee arrangement quoted), Chaparral Software (Agoura Hills AI diagnostics/consulting), Multotec (Multotec Canada, Longueuil — mining/processing services; 259,791 files/175.9 GB claimed; the tracker text oddly mixes divorce/custody files with mine-site price lists and Agnico Eagle contract references), Servicios Integrales de Salud SiSalud (Caracas clinic) and VC ERP Consulting (India). Pear listed Marietta Dermatology Associates (GA), Konicom (IT services) and McGlynn & McGlynn (law). Qilin added Legacy Group Holdings (business services), WRLD Capital Holdings (construction) and Decor-rest Furniture (Canada) — and re-listed Thomas More Hogeschool. Beast claimed Cansure, a Canadian property-and-casualty MGA/insurer. Payload claimed GAIA Group Srl (Italian 3D-laser-scanning/BIM engineering; 67 GB claimed). Netrunner listed Finaly General Contracting and Instant Access (construction equipment). HYFLOCK listed Indonesia's Directorate-General of Immigration — a listing that taunts the immigration director, shows no data, and is unverified. No company confirmations anywhere in the batch.",
+          "details": [
+            "Volume: 15 organizations listed in the 24 hours to Nov 29 13:50 UTC by 6 operators (Rhysida 5, Vexy 4, Qilin 3), against a 7-day average of 43.3/day — per Ransomnews; all claims, none confirmed.",
+            "Rhysida: Gibson Hill, P.C. (Houston law firm; 732,795 files/1.1 TB; client files incl. medical records, SSNs, driver's licences, a $500k settlement; 33%/40% fee arrangement quoted); Chaparral Software (Agoura Hills AI diagnostics/consulting); Multotec (Multotec Canada, Longueuil — mining/processing services; 259,791 files/175.9 GB; tracker text oddly mixes divorce/custody files and mine-site price lists, Agnico Eagle contract refs); Servicios Integrales de Salud SiSalud (Caracas clinic); VC ERP Consulting (India).",
+            "Pear: Marietta Dermatology Associates (GA); Konicom (IT services); McGlynn & McGlynn (law).",
+            "Qilin: Legacy Group Holdings (business services); WRLD Capital Holdings (construction); Decor-rest Furniture (Canada) — and re-listed Thomas More Hogeschool.",
+            "Beast: Cansure (Canadian property-and-casualty MGA/insurer).",
+            "Payload: GAIA Group Srl (Italian 3D-laser-scanning/BIM engineering; 67 GB claimed).",
+            "Netrunner: Finaly General Contracting; Instant Access (construction equipment).",
+            "HYFLOCK: Indonesia's Directorate-General of Immigration — listing taunts the immigration director; no data shown; unverified."
+          ],
+          "links": [
+            {
+              "label": "Ransomnews — daily table (Nov 29)",
+              "url": "https://ransomnews.com/ransomware-attacks-today/"
+            },
+            {
+              "label": "Securlabs — victims table (fetched Nov 28)",
+              "url": "https://securlabs.org/ransomware"
+            },
+            {
+              "label": "QPulse — GAIA Group claim (Nov 28)",
+              "url": "https://qpulse.quasarcybertech.com/news/9342/payload-ransomware-group-claims-data-exfiltration-from-gaia-group-srl"
+            },
+            {
+              "label": "thrunt.me — corpus (Nov 28 rows)",
+              "url": "https://thrunt.me/corpus/ransomware/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-28",
       "items": [
