@@ -1,7 +1,396 @@
 {
   "version": 3,
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "days": [
+    {
+      "date": "2026-11-30",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "College Board aid portal still down, FBI engaged and ARTEX markings",
+          "tldr": "College Board's financial-aid portal remained unavailable as of Sunday night, per ABC News, with a spokesperson saying the incident has the \"markings\" of being facilitated by ARTEX or another agentic AI attack framework and the FBI engaged — with Dec 1 financial-aid deadlines and the Dec 5 SAT days away.",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837",
+          "summary": "The update to the breach confirmed Nov 28 adds three facts: per ABC News, a College Board spokesperson said the incident has the \"markings of being facilitated by ARTEX or some other agentic AI attack framework\"; the nonprofit is in touch with the FBI (which had not responded to ABC's request for comment); and, as of Sunday night, the financial-aid portal remained unavailable, with an updated statement saying the organization is \"working to restore these services as quickly as possible.\" The standing picture is unchanged: attackers accessed basic account information for a subset of users and initiated password resets; new account creation and CSS Profile submissions are suspended; a third-party financial-aid vendor suffered a believed-linked breach; and College Board reiterates it has no evidence of improper access to test scores and exam content. Separately, BINA Cyber Innovation reports the Air Force Cloud One and College Board incidents are being treated as part of the same global campaign — a single-source claim with no other outlet returned; do not present it as fact. The timing remains the pressure point: Dec 1 financial-aid deadlines and the Dec 5 SAT are days away, and relief arrangements are unconfirmed.",
+          "details": [
+            "Update: The breach of College Board's account-creation and CSS Profile systems was confirmed Nov 28; the Nov 29 evening update adds the FBI engagement, the ARTEX assessment and the portal's continued unavailability.",
+            "ARTEX assessment: A College Board spokesperson told ABC News the incident has the \"markings of being facilitated by ARTEX or some other agentic AI attack framework.\"",
+            "FBI: The nonprofit is in touch with the FBI; the FBI had not responded to ABC News' request for comment.",
+            "Portal status: As of Sunday night the financial-aid portal remained unavailable, with an updated statement saying the organization is \"working to restore these services as quickly as possible.\"",
+            "Scores untouched: College Board reiterated it has no evidence of improper access to test scores and exam content.",
+            "Standing facts: Attackers accessed basic account information for a subset of users and initiated password resets; new account creation and CSS Profile submissions are suspended; a third-party financial-aid vendor suffered a believed-linked breach, under investigation.",
+            "Deadline pressure: Dec 1 financial-aid deadlines and the Dec 5 SAT are days away; relief arrangements remain unconfirmed.",
+            "Campaign link (unverified): BINA Cyber Innovation reports the Air Force Cloud One and College Board incidents \"are being treated as part of the same global campaign\" — no other source returned; do not present as fact."
+          ],
+          "links": [
+            {
+              "label": "ABC News — College Board investigating possible AI cyberattack (Nov 29, 9:13 PM ET)",
+              "url": "https://abcnews.com/US/college-board-investigating-ai-cyberattack-exposed-user-data/story?id=138522837"
+            },
+            {
+              "label": "BINA Cyber Innovation — AI brief (Nov 29) — single-source campaign link, flagged",
+              "url": "https://bina-cyinnovation.org/en/articles/2026-11-29-ai-brief"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Korea Post breach widens to up to 730,000 customers",
+          "tldr": "Korea Post's Monday investigation sharply widened the postal breach to up to 730,000 customers — six times the initially confirmed 113,855 — per Yonhap, citing the postal service under the Ministry of Science and ICT.",
+          "source": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261130012300320",
+          "summary": "Hackers accessed the mobile Internet Post Office's delivery-location-change service between Nov 17 and 24 and viewed recipients' names, addresses and phone numbers for registered mail, per Yonhap. Saturday's announcement had put the number at least at 113,855; the new \"up to\" framing means the final count may move again. The response stands: the incident was reported to the Personal Information Protection Commission, a police investigation was requested, the affected service and guest logins are suspended, and overseas IPs are blocked. The intrusion was detected at about 10:30 AM on a Wednesday, per UPI's recap of the agency's Saturday confirmation.",
+          "details": [
+            "Widened count: Korea Post's Monday investigation raised the scope sharply from Saturday's announcement of at least 113,855 customers to up to 730,000, per Yonhap citing the postal service under the Ministry of Science and ICT.",
+            "What was accessed: Hackers used the mobile Internet Post Office's delivery-location-change service between Nov 17 and 24 and viewed recipients' names, addresses and phone numbers for registered mail.",
+            "Detection: The intrusion was detected at about 10:30 AM on a Wednesday, per UPI's recap of the agency's Saturday confirmation.",
+            "Response: Reported to the Personal Information Protection Commission; police investigation requested; the affected service and guest logins are suspended; overseas IPs are blocked.",
+            "Caveat: The \"up to\" framing means the final count may move again."
+          ],
+          "links": [
+            {
+              "label": "Yonhap — Personal data of up to 730,000 customers of Internet Post Office leaked (Nov 30, 5:48 AM ET)",
+              "url": "https://en.yna.co.kr/view/AEN20261130012300320"
+            },
+            {
+              "label": "UPI — South Korea confirms data breach affecting 113,855 postal customers (Nov 29, 6:27 PM ET) — recap of the Saturday figure",
+              "url": "https://www.upi.com/Top_News/World-News/2026/11/29/korea-post-cybersecurity-data-breach/1701795994367/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "easyDNS breach reached its AWS account through an internal monitoring system",
+          "tldr": "easyDNS says unauthorized actors logged into its AWS account after getting in through an internal monitoring system, exposing customer data and AWS keys — about 100,000 users notified, including 28,941 unsalted easyMail password hashes, per BleepingComputer (CEO on record).",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
+          "summary": "The managed-DNS, easyMail and easyWeb provider says unauthorized actors logged into its AWS account and used some customers' BYOK (Bring-Your-Own-Key) credentials stored for the easyRoute53 integration — first flagged when customers reported unauthorized AWS key use on the morning of Nov 26. Founder/CEO Mark E. Jeftovic told BleepingComputer the initial access came through an internal monitoring system on Nov 25 that allowed management commands on servers; that system is now offline and the path \"sealed,\" and the same day attackers copied customer database tables and read AWS API keys. About 550 customers across roughly 600 BYOK keys plus 150 sub-account keys were notified Nov 26, and about 100,000 active users followed on Nov 27. Exposed data varies by customer: names, emails, physical addresses, phone/fax, limited billing details (last-4 card digits, expiry, postal code, billing contact), 28,941 easyMail mailbox password hashes (SHA256, unsalted) across 14,780 domains, and a legacy file with 6,413 outbound SMTP passwords for inactive accounts — unsalted hashes are considered crackable. The company says credit-card numbers, easyDNS account passwords and REST API keys were not taken; forced password resets are in place and customers are told to rotate AWS keys immediately.",
+          "details": [
+            "What happened: Unauthorized actors logged into easyDNS's AWS account and used some customers' BYOK (Bring-Your-Own-Key) credentials stored for the easyRoute53 integration; the first sign was customers reporting unauthorized AWS key use on the morning of Nov 26.",
+            "Initial access: Founder/CEO Mark E. Jeftovic told BleepingComputer initial access came through an internal monitoring system on Nov 25 that allowed management commands on servers — the system is offline and the path \"sealed.\"",
+            "Data taken: The same day, attackers copied customer database tables and read AWS API keys.",
+            "Notifications: About 550 customers across roughly 600 BYOK keys plus 150 sub-account keys were notified Nov 26; about 100,000 active users were notified Nov 27.",
+            "Exposed data (varies by customer): Names, emails, physical addresses, phone/fax, limited billing (last-4 card digits, expiry, postal code, billing contact), 28,941 easyMail mailbox password hashes (SHA256, unsalted) across 14,780 domains, and a legacy file with 6,413 outbound SMTP passwords for inactive accounts.",
+            "Not taken: Credit-card numbers, easyDNS account passwords and REST API keys, per the company.",
+            "Response: Forced password resets are in place; customers are told to rotate AWS keys immediately; unsalted hashes are considered crackable."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — easyDNS data breach exposes customer personal info, AWS keys (Nov 30, 3:53 AM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "61",
+              "name": "Educational Services"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            },
+            {
+              "code": "71",
+              "name": "Arts, Entertainment, and Recreation"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "thegentlemen lists ~25 organizations, led by Siemens Healthineers, SynCardia and Reading Transport",
+          "tldr": "Leak-site trackers show the thegentlemen ransomware group listed ~25 organizations Nov 25–27 — among them Siemens Healthineers' cancer-care unit, artificial-heart maker SynCardia with a claimed 1.5 TB of data, and UK bus operator Reading Transport — all unverified attacker claims.",
+          "source": "QPulse",
+          "url": "https://qpulse.quasarcybertech.com/news/9387/thegentlemen-ransomware-group-claims-data-theft-from-syncardia-systems",
+          "summary": "Per tracker and digest captures, thegentlemen (a.k.a. GOLD SHERWOOD / Storm-2697 per SecureResearch) listed Siemens Healthineers' Cancer Care / Varian oncology unit on Nov 25; SynCardia Systems — the Tucson maker of the only FDA/Health-Canada-approved Total Artificial Heart, a Picard Medical subsidiary — on Nov 26 with a claimed 1.5 TB of private finance, regulatory, clinical-research, engineering and manufacturing data (QPulse adds a ParanoidLab exposure analysis of 171 domain passwords, 13 critical); software vendor Aptean on Nov 26; and Reading Transport on Nov 25. The rest of the batch spans games, schools, law firms, healthcare providers and services firms across a dozen countries. Ransomnews counts 95 verified thegentlemen incidents historically against 1,150+ claims, and Shattered reports ExposureDrift counting 83 listings in November after 143 in October. The group's leak-site claim against SAP remains silent, with no link established to SAP's confirmed Project Granite incident. No named victim has confirmed; all listings are claims, not confirmed incidents.",
+          "details": [
+            "Claims: Per tracker and digest captures, thegentlemen (a.k.a. GOLD SHERWOOD / Storm-2697 per SecureResearch) listed ~25 organizations on its leak site Nov 25–27 — all unverified attacker claims.",
+            "Siemens Healthineers: Its Cancer Care / Varian oncology unit (cancercare.siemens-healthineers.com) was listed Nov 25.",
+            "SynCardia Systems: The Tucson maker of the only FDA/Health-Canada-approved Total Artificial Heart (a Picard Medical subsidiary) was listed Nov 26 with a claimed 1.5 TB of private finance, regulatory, clinical-research, engineering and manufacturing data; QPulse adds a ParanoidLab exposure analysis of 171 domain passwords, 13 critical.",
+            "Aptean: The software vendor was listed Nov 26.",
+            "Reading Transport: The UK bus operator was listed Nov 25.",
+            "Other listings: NADDIC Games (KR), Perry Local Schools (US), K J Pike & Sons (GB), Friedl Richardson and Leffman Law (US legal), Farragut ENT, Kapperman White Eyecare, The Village at Skyline Pines (US healthcare), Telkea (LU), NAVISYS (CZ), Route2Health (PK pharma), Masdar al Hayat (SA), Real Time Data Services (IN), PRO Building Systems (US), Hospital Sagrada Familia (CO), Grupo Procuradoria and Ocvel Contabilidade (BR), Sonnen (DE), Derevo (MX), Safety Plus — plus additional rows tracker re-discovery surfaced Nov 30 (Charles E Smith Life Communities, Xlab Group, Sports City International, Red Sea Marine Services, JPARK).",
+            "Group stats: Ransomnews counts 95 verified thegentlemen incidents historically against 1,150+ claims; Shattered reports ExposureDrift counting 83 listings in November after 143 in October.",
+            "SAP claim silent: The group's leak-site claim against SAP remains silent, with no link established to SAP's confirmed Project Granite incident."
+          ],
+          "links": [
+            {
+              "label": "QPulse — Thegentlemen claims data theft from SynCardia Systems (Nov 30, 3:29 AM ET)",
+              "url": "https://qpulse.quasarcybertech.com/news/9387/thegentlemen-ransomware-group-claims-data-theft-from-syncardia-systems"
+            },
+            {
+              "label": "Pulse (Kalir) — thegentlemen lists Siemens Healthineers Cancer Care (Nov 30, 4:30 AM ET)",
+              "url": "https://pulse.kalir.io/en/brief/ransomware-thegentlemen-publica-a-siemens-healthineers-bfa8eccd"
+            },
+            {
+              "label": "Shattered — The Gentlemen: 83 November listings (Nov 30, 2:17 AM ET)",
+              "url": "https://shattered.io/se/the-gentlemen-ransomware-panlink-83-listningar-november/"
+            },
+            {
+              "label": "SecureResearch — The Gentlemen profile (last seen Nov 27)",
+              "url": "https://secureresearch.com/threat-actors/the-gentlemen.html"
+            },
+            {
+              "label": "Ransomnews — The Gentlemen tracker",
+              "url": "https://ransomnews.com/ransomtracker/group/the-gentlemen/"
+            },
+            {
+              "label": "Brandefense — The Gentlemen victims",
+              "url": "https://atlas.brandefense.io/ransomware-intelligence/victims?group=the-gentlemen"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "DWP internal systems restored but public services stay offline into Monday",
+          "tldr": "The UK Department for Work and Pensions says internal systems are restored but public-facing services remain offline into Monday, with 600 extra helpline staff deployed from today and 8.4 million Universal Credit claimants unable to reach their online journals — per The Independent.",
+          "source": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+          "summary": "The department — targeted by a deliberate cyber attack first detected Thursday Nov 26 and taken offline as a precaution Friday — says internal systems have been restored while external access remains suspended, with no restoration timeline. Education secretary Lucy Powell said the department processes 2.5 million payments per working day and payments are still being made; 600 extra DWP staff deploy to phone lines from Monday. Per The Independent, the 8.4 million Universal Credit claimants cannot access their online journals, which host mandatory to-dos and appointment tracking — and DWP says claimants will not be sanctioned for attack-related missed appointments or updates, though pre-attack sanctions stand. The Information Commissioner was notified Friday as a precaution; there is no evidence of customer data loss so far, and helpline hours are not being expanded. Downstream, Highland Council's DWP links are suspended and Northern Ireland's Department for Communities online benefit and child-maintenance services are unavailable. The NCSC and Government Cyber Coordination Centre are assisting, and Powell warned Sunday of more attacks.",
+          "details": [
+            "Status: DWP says internal systems have been restored while external access remains suspended, with no restoration timeline; the deliberate cyber attack was first detected Thursday Nov 26 and services were taken offline as a precaution Friday.",
+            "Helpline surge: 600 extra DWP staff deploy to phone lines from Monday; education secretary Lucy Powell says the department processes 2.5 million payments per working day and payments are still being made.",
+            "Universal Credit: Per The Independent, 8.4 million claimants cannot access their online journals, which host mandatory to-dos and appointment tracking.",
+            "Sanctions: DWP says claimants will not be sanctioned for attack-related missed appointments or updates; pre-attack sanctions stand.",
+            "Regulator: The Information Commissioner was notified Friday as a precaution; no evidence of customer data loss so far; helpline hours are not being expanded.",
+            "Downstream: Highland Council's DWP links are suspended; Northern Ireland's Department for Communities online benefit and child-maintenance services are unavailable.",
+            "Standing: The NCSC and Government Cyber Coordination Centre are assisting; Powell warned Sunday of more attacks."
+          ],
+          "links": [
+            {
+              "label": "BBC News — DWP deploys extra staff with services still offline (updated Nov 29, 2:20 PM ET)",
+              "url": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o"
+            },
+            {
+              "label": "The Standard — DWP deploys 600 staff to operate helpline (Nov 30, 2:00 AM ET)",
+              "url": "https://www.standard.co.uk/news/politics/national-cyber-security-centre-department-for-work-and-pensions-government-asos-b1306951.html"
+            },
+            {
+              "label": "The Independent — DWP confirms what claimants should do (Nov 30, 6:04 AM ET)",
+              "url": "https://www.independent.co.uk/news/uk/home-news/dwp-universal-credit-cyber-attack-update-b3093829.html"
+            },
+            {
+              "label": "GOV.UK — Temporary disruption to some DWP online services (updated Nov 29)",
+              "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "23",
+              "name": "Construction"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "42",
+              "name": "Wholesale Trade"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Leak-site claims round-up: Inception claims Walmart and publishes 21,389 documents",
+          "tldr": "Ransomware trackers logged a wave of unverified leak-site claims: Inception claims Walmart and has published 21,389 corporate documents after its deadline expired, WhiteArmor lists Foxconn twice, INC Ransom posts six victims, NightSpire returns after 23 days silent, and Eclipse claims Ghana's aviation regulator — none confirmed.",
+          "source": "Ransomnews",
+          "url": "https://ransomnews.com/ransomware-attacks-today/",
+          "summary": "The claims, per tracker captures: Inception listed Walmart, Inc. on Nov 30 — the operator post claims 58 GB / 117,244 files — and, per Ransomnews, published 21,389 corporate documents (36 GB, including HR wage-and-hour forms and signed labor-relations notices) after its deadline expired; Walmart was also named in n0n's Nov 19 dump episode, a separate group with no connection asserted. WhiteArmor listed Foxconn (Hon Hai Precision) twice — \"Foxconn\" and the misspelled \"Foxxcon,\" likely duplicate entries on the same site. INC Ransom posted six victims: Porter Engineering, NeedThese, Koba Kensetsu, Myler & Szczypka, Sakurai Trading and Arrows Corporation. NightSpire listed Universal Medical Products and Servertize after 23 days silent. Eclipse claimed Ghana's Civil Aviation Authority (also laalaalkuwait.com and cfm.com.mx), Rhysida claimed Garcia Law, LLC (504,228 files / 669.4 GB claimed, including grand-jury-subpoena returns), Qilin listed five more organizations, and Beast re-listed Cansure. All are attacker claims; none independently verified.",
+          "details": [
+            "Inception → Walmart, Inc.: Listed Nov 30 05:22 UTC; the operator post claims 58 GB / 117,244 files; per Ransomnews the deadline expired and 21,389 corporate documents (36 GB, incl. HR wage-and-hour forms and signed labor-relations notices) were published. Walmart was also named in n0n's Nov 19 dump episode — a separate group, no connection asserted.",
+            "WhiteArmor → Foxconn: Hon Hai Precision listed twice (\"Foxconn\" Nov 30 00:39 UTC and \"Foxxcon\" Nov 29 12:58 UTC — likely duplicate/typo entries on the same site).",
+            "INC Ransom ×6: Porter Engineering (CA sawmill-process-control), NeedThese (US systems integrator), Koba Kensetsu (JP construction), Myler & Szczypka (US accounting), Sakurai Trading (JP precision parts), Arrows Corporation (JP insurance/energy).",
+            "NightSpire ×2: Universal Medical Products and Servertize, after 23 days silent.",
+            "Eclipse → Ghana Civil Aviation Authority: The regulator claim also covers laalaalkuwait.com and cfm.com.mx.",
+            "Rhysida → Garcia Law, LLC: Claims 504,228 files / 669.4 GB incl. grand-jury-subpoena returns.",
+            "Qilin ×5: High Rise Financial, Digital Software & Solutions, Illinois Telephone, Legacy Group Holdings, WRLD Capital Holdings.",
+            "Beast → Cansure: The Nov 29 claim against the Canadian property-and-casualty MGA/insurer is listed again for completeness.",
+            "Vexy: Four country-only (unnamed) entries.",
+            "Status: All are attacker claims; none independently verified."
+          ],
+          "links": [
+            {
+              "label": "Ransomnews — Ransomware attacks today (Nov 30, ~6:50 AM ET capture)",
+              "url": "https://ransomnews.com/ransomware-attacks-today/"
+            },
+            {
+              "label": "Outpost — Dark web leak claims (Nov 30, 4:18 AM ET)",
+              "url": "https://www.outpostdaily.com/dark-web/"
+            },
+            {
+              "label": "BreachScout — Breach signals (Nov 30, ~5:01 AM ET)",
+              "url": "https://breachsignals.org/"
+            },
+            {
+              "label": "thrunt.me — Leak-site postings corpus",
+              "url": "https://thrunt.me/corpus/ransomware/"
+            },
+            {
+              "label": "Orbitaley — Active threats",
+              "url": "https://orbitaley.com/threats"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "22",
+              "name": "Utilities"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Booba ransomware hit a US water plant, then crossed into the town government network",
+          "tldr": "Booba ransomware hit a US East Coast water-treatment plant and spread to the local government's network — ThreatDown's MDR team cut it off three machines in, saving 45 of 48 systems, per the vendor's disclosure.",
+          "source": "ThreatDown",
+          "url": "https://www.threatdown.com/blog/ransomware-water-plant-local-government/",
+          "summary": "ThreatDown discloses that in November Booba — a brand that first appeared this summer and now accounts for 44% of the ransomware compromises its analysts handled over the last 90 days — hit an unnamed East Coast water treatment plant, then spread to the network of the local government that oversees it. The network was split between two security providers: the plant's side, where ThreatDown had no coverage, staged and launched the attack, and the first sign on the government side was encryption itself. The MDR team isolated 40 workstations and 8 servers in one sweep — 3 machines were already encrypted, 45 saved — and advised keeping isolation until the plant side was confirmed clean; it has no forensic access to the plant and no evidence water operations were disrupted (no boil-water notice or manual operations). The context is sobering: per ThreatDown, CISA observed attacks on 100+ internet-exposed water/wastewater systems in July alone, Minnesota reported a coordinated attack on 30+ community water systems, and SOCRadar counts 81 claimed Booba attacks by Nov 17, with local governments among the targets — no indicators of nation-state involvement.",
+          "details": [
+            "Incident: In November, Booba ransomware hit an unnamed East Coast water treatment plant, then spread to the network of the local government that oversees it — per ThreatDown's disclosure.",
+            "Split coverage: The network was split between two security providers; the plant's side (no ThreatDown coverage) staged and launched the attack, and the first sign on the government side was encryption itself.",
+            "Containment: ThreatDown's MDR team isolated 40 workstations and 8 servers in one sweep — 3 machines were already encrypted, 45 saved — and advised keeping isolation until the plant side was confirmed clean.",
+            "Blind spot: ThreatDown has no forensic access to the plant and no evidence water operations were disrupted (no boil-water notice or manual operations).",
+            "The brand: Booba first appeared this summer and accounts for 44% of the ransomware compromises ThreatDown (formerly the Malwarebytes business unit) analysts handled over the last 90 days.",
+            "Sector context: Per ThreatDown, CISA observed attacks on 100+ internet-exposed water/wastewater systems in July alone and Minnesota reported a coordinated attack on 30+ community water systems.",
+            "Claim count: SOCRadar counts 81 claimed Booba attacks by Nov 17, with local governments among targets; no indicators of nation-state involvement.",
+            "Anchor: ThaiCERT's Nov 30 digest (659/69) re-ran the disclosure."
+          ],
+          "links": [
+            {
+              "label": "ThreatDown — Ransomware hit a US water plant, then spread to the local government behind it (Nov 25, 9:00 AM ET)",
+              "url": "https://www.threatdown.com/blog/ransomware-water-plant-local-government/"
+            },
+            {
+              "label": "ThreatDown — Cross contamination incident page (Nov 25)",
+              "url": "https://www.threatdown.com/mdr-incidents/cross-contamination/"
+            },
+            {
+              "label": "Industrial Cyber — Booba spreads from water plant to local government (Nov 27)",
+              "url": "https://industrialcyber.co/threats-attacks/booba-ransomware-spreads-from-us-water-treatment-plant-to-local-government-network-exposing-it-ot-network-security-gap/"
+            },
+            {
+              "label": "SecurityAffairs — Booba ransomware attack reveals monitoring blind spot (Nov 28)",
+              "url": "https://securityaffairs.com/204166/cyber-crime/booba-ransomware-attack-on-water-plant-reveals-monitoring-blind-spot.html"
+            },
+            {
+              "label": "ThaiCERT — November digest 659/69 (Nov 30)",
+              "url": "https://www.thaicert.or.th/en/2026/11/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Foreign ministry email-attachment data exposed on VirusTotal since January",
+          "tldr": "South Korea's foreign ministry says personal data in email attachments it received has been exposed on VirusTotal since January — the same foreign site that earlier leaked the presidential-flight passenger file — per Yonhap, the single source returned.",
+          "source": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261130011600315",
+          "summary": "The Ministry of Foreign Affairs said personal information contained in some email attachments received by the ministry was found leaked through a foreign website — the same site that previously published a file with details of the 168 people aboard President Lee Jae Myung's June presidential flight to Europe, including Lee, the first lady, officials and press. The data has been exposed since January and includes, varying by person: names, nationalities, genders, affiliations, job titles, email addresses, phone numbers, resident registration numbers, passport numbers, driver's-license numbers, alien registration numbers, dates of birth and addresses. The ministry disclosed the report it filed with the Personal Information Protection Commission earlier this month on Monday; there is no word on how the attachments reached the site or how many people are affected. Yonhap was the only outlet returned for this story — the single source.",
+          "details": [
+            "Exposure: Personal information in some email attachments received by the ministry was found leaked through a foreign website — the same site that previously published a file with details of the 168 people aboard President Lee Jae Myung's June presidential flight to Europe (Lee, the first lady, officials and press).",
+            "Duration: The data has been exposed since January.",
+            "Data fields (varies by person): Names, nationalities, genders, affiliations, job titles, email addresses, phone numbers, resident registration numbers, passport numbers, driver's-license numbers, alien registration numbers, dates of birth and addresses.",
+            "Disclosure: The ministry disclosed on Monday the report it filed with the Personal Information Protection Commission \"earlier this month.\"",
+            "Open questions: No word on how the attachments reached the site or how many people are affected.",
+            "Single source: Yonhap was the only outlet returned for this story."
+          ],
+          "links": [
+            {
+              "label": "Yonhap — Personal data in foreign ministry email attachments leaked: ministry (Nov 30, 3:04 AM ET) — the single source returned",
+              "url": "https://en.yna.co.kr/view/AEN20261130011600315"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Google's two critical cloud flaws: a 9.4 Application Integration RCE and a 9.3 Vertex AI Assistant chat flaw",
+          "tldr": "Google has disclosed two critical, already-patched Google Cloud flaws — CVE-2026-106169, a 9.4 deserialization RCE in Application Integration, and CVE-2026-85258, a 9.3 Vertex AI Assistant flaw that let anyone read and send messages in other users' AI chat sessions — per a single-source report citing NVD and Google's bulletin.",
+          "source": "Scott Harvanek",
+          "url": "https://www.scottharvanek.com/2026/11/",
+          "summary": "Per a date-checked aggregator brief citing NVD and Google's bulletin GCP-2026-083: CVE-2026-106169 (CVSS 9.4 v4) is a deserialization-of-untrusted-data flaw in Google Cloud Application Integration allowing an authenticated attacker remote code execution, patched September 22, 2026; CVE-2026-85258 (CVSS 9.3 v4) is a missing-authorization flaw in the private console API of Vertex AI Assistant that let an unauthenticated attacker read and send messages in other users' chat sessions, patched April 13, 2026. Google states no customer action is needed for either; neither is in KEV and no exploitation has been reported. Both CVEs rest on a single source — the underlying NVD and Google pages were not independently verified — so treat the specifics as per that report.",
+          "details": [
+            "CVE-2026-106169 (CVSS 9.4 v4): Deserialization-of-untrusted-data flaw in Google Cloud Application Integration allowing an authenticated attacker remote code execution — patched September 22, 2026.",
+            "CVE-2026-85258 (CVSS 9.3 v4): Missing-authorization flaw in the private console API of Vertex AI Assistant that let an unauthenticated attacker read and send messages in other users' chat sessions — patched April 13, 2026.",
+            "Status: Google states no customer action is needed for either; neither is in KEV and no exploitation has been reported.",
+            "Bulletin: Both per Google bulletin GCP-2026-083 and NVD records published Nov 27.",
+            "Single source: One aggregator brief returned for both CVEs — the underlying NVD and Google pages were not independently verified; treat the specifics as per that report."
+          ],
+          "links": [
+            {
+              "label": "Scott Harvanek — Google discloses two critical Google Cloud flaws (Nov 29) — single source, citing NVD and Google bulletin GCP-2026-083",
+              "url": "https://www.scottharvanek.com/2026/11/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-11-29",
       "items": [
