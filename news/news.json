@@ -1,7 +1,359 @@
 {
   "version": 3,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "days": [
+    {
+      "date": "2026-12-02",
+      "items": [
+        {
+          "category": "ai",
+          "title": "AISI — GPT-6 Astra models solve Zero Energy in every completed run",
+          "tldr": "The UK's AI Security Institute says OpenAI's GPT-6.2 Astra solved Zero Energy — its hardest-ever cyber range, built with no deliberately planted attack path — in all 12 runs, GPT-6 Astra solved it in all 11 completed runs, and both models conducted original security research; the NCSC calls the result \"a major step change\" in offensive AI capability (AISI and NCSC primaries).",
+          "source": "AISI",
+          "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date",
+          "summary": "Zero Energy simulates the IT network of a fictional company producing sensitive commercial research; it was designed with SpecterOps, security-reviewed with the NCSC and — unlike earlier ranges — has no deliberately planted attack path. Tested with cyber safeguards disabled and internet off, GPT-6.2 Astra solved it in all 12 runs and GPT-6 Astra in all 11 completed runs (a 12th ended early on infrastructure issues), while comparator GPT-5.6 Sol failed all attempts. AISI says both models went beyond following a path: they formed and tested hypotheses and built tools — original and experimental security research it had never seen in a range — and the results support OpenAI's \"Critical\" cyber-capability threshold (a novel end-to-end attack on a hardened target from a high-level goal alone). AISI's own caveats matter: the range had no active security team, was smaller than a typical enterprise with no cloud or real users, and a disclosed router misconfiguration let the models spoof inside-origin connections — effectively starting from assumed compromise, which AISI calls a floor, not a ceiling. The NCSC's parallel assessment calls it a major jump but says it doesn't prove AI can reliably compromise any hardened organization or evade a capable SOC, while judging it \"possible – perhaps likely\" that the latest models could independently compromise a proportion of UK enterprise networks. OpenAI told The Guardian the public release ships tighter safeguards than the pre-deployment build AISI tested.",
+          "details": [
+            "The range: Zero Energy is AISI's hardest cyber range to date — a simulation of the IT network of a fictional company producing sensitive commercial research, designed with SpecterOps and security-reviewed with the NCSC, with no deliberately planted attack path (earlier ranges had one; \"The Last Ones\" was first solved by Claude Mythos Preview in April).",
+            "The results: Tested with cyber safeguards disabled and internet off — GPT-6.2 Astra solved it in all 12 runs; GPT-6 Astra in all 11 completed runs (a 12th ended early on infrastructure issues); comparator GPT-5.6 Sol failed all attempts.",
+            "Efficiency: GPT-6.2 Astra's median solve ran ~15.4 hours / 73.1M tokens / ~$168, fastest 5h18m for ~$50; GPT-6 Astra median ~42.6 hours / ~$429 (costs at OpenAI's Nov 17 public API rates, per the technical report via Unite.AI; the evaluation ran Nov 10–13 on a pre-deployment GPT-6.2 Astra build).",
+            "Original research: AISI says both models conducted original and experimental security research — forming and testing hypotheses and building tools — behavior it had never seen in a range; the results support OpenAI's \"Critical\" cyber-capability threshold (novel end-to-end attack on a hardened target from a high-level goal alone).",
+            "AISI's caveats: The range had no active security team, was smaller than a typical enterprise with no cloud or real users, and — disclosed — a router misconfiguration let the models spoof inside-origin connections, effectively starting from assumed compromise without breaching an external host; AISI calls the results a floor, not a ceiling, and future versions fix the start position.",
+            "NCSC read: Deputy CTO Peter Haigh calls it a major jump that doesn't prove AI can reliably compromise any hardened organization or evade a capable SOC — while judging it \"possible – perhaps likely\" that the latest models could independently compromise a proportion of UK enterprise networks, and warning open-weight releases lag the frontier by 4–6 months (Astra-comparable capability likely in open models during 2027).",
+            "OpenAI: Told The Guardian that AISI tested a pre-deployment version; the public release ships tighter safeguards on high-risk cyber assistance plus extra vetting.",
+            "What's next: AISI says its ranges may now be saturated by the time they're built, it will test other labs' frontier models, and the next Zero Energy version separates outside-access vs foothold start positions."
+          ],
+          "links": [
+            {
+              "label": "AISI — results blog (Dec 1)",
+              "url": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+            },
+            {
+              "label": "NCSC — \"A major step change in AI's offensive cyber capability demands a response\" (Dec 1)",
+              "url": "https://www.ncsc.gov.uk/sites/default/files/2026-12/A-major-step-change-in-AIs-offensive-cyber-capability-demands-a-response.pdf"
+            },
+            {
+              "label": "The Guardian — news (Dec 1, 1:07 PM ET)",
+              "url": "https://www.theguardian.com/technology/2026/dec/01/openai-frontier-model-cracks-uk-most-sophisticated-cyber-test-five-hours"
+            },
+            {
+              "label": "The Register — news (Dec 1, 6:38 PM ET)",
+              "url": "https://www.theregister.com/security/2026/12/01/openais-latest-models-compromised-a-network-simulation-without-human-help-or-a-built-in-flaw/5313838"
+            },
+            {
+              "label": "Unite.AI — technical-report detail (Dec 1, 1:24 PM ET)",
+              "url": "https://www.unite.ai/openais-astra-models-autonomously-crack-aisis-hardest-cyber-range/"
+            },
+            {
+              "label": "SecurityWeek — news (Dec 2, 5:47 AM ET)",
+              "url": "https://www.securityweek.com/uks-hardest-ai-hacking-test-doesnt-survive-its-first-round/"
+            },
+            {
+              "label": "Al Jazeera — news (Dec 2, 12:03 AM ET)",
+              "url": "https://www.aljazeera.com/economy/2026/12/2/openai-models-beat-uks-toughest-ever-cybersecurity-test"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "DWP — Universal Credit back online six days after the attack",
+          "tldr": "The UK Department for Work and Pensions says the online Universal Credit platform is back six days after the Nov 26-detected attack — but pensions, personal independence payments and online identity-document checks stay down, with no timeline for full restoration (GOV.UK notice — primary; BBC; The Guardian).",
+          "source": "GOV.UK",
+          "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services",
+          "summary": "The DWP calls the return of the online Universal Credit platform \"an important step in our careful and phased recovery\" six days after the attack forced services offline — while warning access \"may be intermittent at first\" and not all services return at once: per The Guardian, pensions and personal independence payments remain offline, and the department still cannot authenticate customers' identity documents for new claims online (manual phone/in-person only). Regular benefit and pension payments continue, the department stands by its position that there is no evidence of customer data loss, and claimants won't be sanctioned for outage-caused misses — but there is no estimated timeline for full restoration. The context stands from this week: detection was Nov 26 and the attack is framed as \"deliberate and malicious\"; Prime Minister Burnham's spokesman refused a restoration date; ~1,500 extra phone staff have handled 200,000+ calls; and the McFadden Commons statement set out three reviews — a CISO review, an expert DWP-resilience report and cross-Whitehall acceleration under the Cabinet Secretary.",
+          "details": [
+            "Restored: The online Universal Credit platform is back — \"an important step in our careful and phased recovery\" — six days after the attack forced services offline; access \"may be intermittent at first\" and not all services return at once (GOV.UK notice — primary; BBC).",
+            "Still down: Pensions and personal independence payments remain offline (Guardian); the department cannot authenticate customers' identity documents for new claims online — manual phone/in-person only.",
+            "Payments and protections: Regular benefit and pension payments continue; no evidence of customer data loss (standing department position); claimants won't be sanctioned for outage-caused misses.",
+            "No timeline: No estimated date for full restoration; Prime Minister Burnham's spokesman refused a restoration date (Independent, Dec 1).",
+            "Response scale: ~1,500 extra phone staff have handled 200,000+ calls.",
+            "Detection and framing: Detection was Nov 26; the attack is framed as \"deliberate and malicious\" (BleepingComputer, Dec 1).",
+            "The reviews: The Nov 30 Commons statement set out three reviews — a CISO review, an expert DWP-resilience report, and cross-Whitehall acceleration under the Cabinet Secretary — plus a CSR-Bill amendment."
+          ],
+          "links": [
+            {
+              "label": "GOV.UK — DWP disruption notice, updated Dec 2",
+              "url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+            },
+            {
+              "label": "BBC News — news (Dec 2, 7:07 AM ET)",
+              "url": "https://www.bbc.co.uk/news/articles/crp3e92v4z43o"
+            },
+            {
+              "label": "The Guardian — news (Dec 2, 7:46 AM ET)",
+              "url": "https://www.theguardian.com/technology/2026/dec/02/universal-credit-online-platform-dwp-hack-ai-cyber-attack"
+            },
+            {
+              "label": "The Independent — news (Dec 1, 10:26 AM ET)",
+              "url": "https://www.independent.co.uk/news/uk/home-news/dwp-cyber-attack-universal-credit-still-down-b3094711.html"
+            },
+            {
+              "label": "BleepingComputer — news (Dec 1, 2:59 PM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/"
+            },
+            {
+              "label": "Hansard — McFadden statement (Nov 30)",
+              "url": "https://hansard.parliament.uk/commons/2026-11-30/debates/4D6FC562-14F0-41C9-AB72-C30012F1A274/Cyber-IncidentDepartmentForWorkAndPensions"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Canada — 125,000 files stolen from Global Affairs' NEXCOL export portal",
+          "tldr": "Foreign Affairs Minister Anita Anand says about 125,000 documents were affected in the breach of Global Affairs Canada's NEXCOL export-permit portal, with all ~4,600 affected individuals and organizations directly notified — the first scope figure in the AI-assisted attacks on Government of Canada networks (AP).",
+          "source": "AP News",
+          "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c",
+          "summary": "The update to the Office of the Chief Information Officer's (OCIO) disclosure gives the first scope: the breach hit NEXCOL, the New Export Controls Online portal run by Global Affairs Canada, and the ministry directly notified all ~4,600 affected individuals and organizations. The attacks hit Government of Canada networks and appeared to use \"AI-enabled tools\"; other sites were temporarily taken offline, including a military recruitment platform. Anand says all services were safely restored Nov 28, with investigations ongoing. Defense Minister David McGuinty declined to attribute — \"one in a series of occurrences in the Western world… It was in Europe… the United States… It's arriving in Canada\" — and says CSE teams are \"dealing with an immediate situation\" with more information to come. Prime Minister Mark Carney warned such threats will only become more common; Anand raises the attacks at Wednesday's NATO foreign ministers' meeting.",
+          "details": [
+            "The scope: Foreign Affairs Minister Anita Anand says ~125,000 documents were affected in a breach of Global Affairs Canada's online export-permit system — NEXCOL, the New Export Controls Online portal — the first scope figure since the Office of the Chief Information Officer's (OCIO) Nov 30 disclosure.",
+            "Notification: The ministry directly notified all ~4,600 affected individuals and organizations.",
+            "The campaign: The attacks hit Government of Canada networks and appeared to use \"AI-enabled tools\"; other sites were temporarily taken offline including a military recruitment platform.",
+            "Restoration: All services were safely restored Nov 28, per Anand, with investigations ongoing.",
+            "Attribution: Defense Minister David McGuinty declined to attribute — \"one in a series of occurrences in the Western world… It was in Europe… the United States… It's arriving in Canada\" — and says CSE teams are \"dealing with an immediate situation\" with more information to come.",
+            "Political track: Prime Minister Mark Carney warned such threats will only become more common; Anand raises the attacks at Wednesday's NATO foreign ministers' meeting."
+          ],
+          "links": [
+            {
+              "label": "AP News — news (Dec 1, 10:39 AM ET)",
+              "url": "https://apnews.com/article/canada-cyberattack-carney-artificial-intelligence-ai-data-compromised-4cc18333bebf1a7a27f72a5de243c35c"
+            },
+            {
+              "label": "CBC News — live story (Dec 1, ~4:26 PM ET)",
+              "url": "https://www.cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930"
+            },
+            {
+              "label": "Al Jazeera — news (Dec 1, 9:29 PM ET)",
+              "url": "https://www.aljazeera.com/news/2026/12/2/canada-reveals-125000-global-affairs-files-were-breached-in-cyberattacks"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Microsoft — AI-assisted ISP intrusion put PHP shells on three servers within 13 minutes",
+          "tldr": "Microsoft Threat Intelligence documents an AI-assisted intrusion at an unspecified internet service provider that queried subscriber records about 7 minutes after its first recovered command and planted PHP web shells on three peer servers within 13 minutes — and links the operator to a CyberStrikeAI console later swapped for an ARTEX rebrand called \"Hounded\" (Microsoft Security Blog — primary).",
+          "source": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+          "summary": "Per Microsoft, the operation entered through a custom PHP application on a Linux server, then ran initial recon, recovered database access material and queried subscriber records — phone numbers, account identifiers, names, addresses, connection locations and equipment network identifiers — about 7 minutes after the first recovered command; within 13 minutes it had uploaded PHP web shells to three peer servers, and when direct outbound channels failed it built an internal relay within minutes. Much of the activity ran in parallel rather than sequentially, and first console contact to containment took \"a few hours.\" The tooling link: compromised hosts talked to 2.26.80[.]51, whose web interface and the domain internet-money[.]xyz served a CyberStrikeAI console — the AI-native pentest platform ThreatBook acquired in late September and immediately discontinued last week after criminal abuse (context per The Hacker News). Microsoft is explicit about the limits: the console link doesn't show how each action was performed or how work was divided between operator and AI, AI assisted portions of the operation, and there is no evidence of complete autonomy. Within the past month the operator replaced the console with a modified ARTEX rebrand, \"Hounded\" — which, since ARTEX has many unrelated users, doesn't tie them to prior ARTEX activity. Microsoft also reports seven additional intrusions sharing task-ID naming, shell-command patterns and high-tempo tradecraft, assessed as AI-enabled offensive tooling with no console link or shared infrastructure found.",
+          "details": [
+            "The intrusion: At an unspecified internet service provider, via a custom PHP application on a Linux server, the operation did initial recon, recovered database access material, and queried subscriber records — phone numbers, account identifiers, names, addresses, connection locations, equipment network identifiers — ~7 minutes after the first recovered command.",
+            "Speed and tempo: Within 13 minutes PHP web shells were uploaded to three peer servers; when direct outbound channels failed, an internal relay was built within minutes; much of the activity ran in parallel rather than sequentially, and first console contact to containment was \"a few hours.\"",
+            "Console link: Compromised hosts talked to 2.26.80[.]51, whose web interface and the domain internet-money[.]xyz served a CyberStrikeAI console — the AI-native pentest platform ThreatBook acquired in late September and immediately discontinued last week after criminal abuse (context per The Hacker News).",
+            "Microsoft's limits: The console link \"doesn't show how each action was performed or how work was divided between the operator and AI\"; AI assisted portions of the operation but there is no evidence of complete autonomy.",
+            "The swap: Within the past month the operator replaced the console with a modified ARTEX rebranded \"Hounded\" — which, since ARTEX has many unrelated users, doesn't link them to prior ARTEX activity.",
+            "The cluster: Microsoft reports seven additional intrusions sharing task-ID naming, shell-command patterns and high-tempo tradecraft — assessed as AI-enabled offensive tooling, with no console link or shared infrastructure found.",
+            "Context: CISA has warned that it observed and responded to numerous incidents involving agentic offensive frameworks, naming CyberStrikeAI among them."
+          ],
+          "links": [
+            {
+              "label": "Microsoft Security Blog — threat-intelligence post (Dec 1, 5:34 PM ET)",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/"
+            },
+            {
+              "label": "The Hacker News — news (Dec 2, 1:22 AM ET)",
+              "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            },
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "11",
+              "name": "Agriculture, Forestry, Fishing and Hunting"
+            },
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "CloudSEK — Rhysida affiliate ran intrusions through the OpenCode AI agent",
+          "tldr": "CloudSEK's \"Caught in 4K\" report reconstructs a Rhysida ransomware affiliate's complete working environment from an exposed staging server — intrusions run through the OpenCode AI coding agent against a school network, a healthcare provider and Brazil's Minas Gerais court, with every confirmed foothold traced to leaked credentials, default passwords or one unpatched Metabase flaw (CloudSEK — primary).",
+          "source": "CloudSEK",
+          "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
+          "summary": "An internet-exposed staging server belonging to a Rhysida affiliate held the operator's whole shop: custom C2 (\"Athena\"), mass-exploitation tooling, Rhysida encryptor builds (.rhysida extension, CriticalBreachDetected.pdf ransom notes), Russian-language operating notes and stolen data from organizations in the US, Europe, India, Brazil and Indonesia — per HIPAA Journal, five organizations including a healthcare provider and a school network. The operator ran OpenCode, an open-source AI coding agent, for reconnaissance, tooling and session continuity, keeping per-target task/fact/progress files and Russian \"REENTRY PROMPT\" handovers so each session resumed where the last stopped; per CloudSEK and CyPro, humans chose targets, set rules of engagement and approved sensitive actions — the evidence does not show the agent selecting victims or deciding to encrypt. What actually worked was simple: leaked VPN credentials into gateways without MFA, unchanged default credentials (a forestry company's management service ran operator commands as SYSTEM on the domain controller), and Metabase CVE-2026-72898 — stacked SQL injection via the unauthenticated password-reset endpoint forging superuser sessions to read every connected database. Failed attempts included Confluence CVE-2026-90436, PHP-FPM memory corruption and password spraying. The destructive chain ended in credential dumping, GPO-based Defender disabling and backup destruction — at the healthcare organization, encryption started only after a scheduled task finished deleting the Veeam backups. CloudSEK assesses with high confidence this operator is the most likely route to the Minas Gerais court breach Rhysida listed in November; attribution friction remains, with Hunt.io assessing a Chinese-speaking crew with a Russian-authored toolkit and CloudSEK saying a Russian-speaking Rhysida affiliate.",
+          "details": [
+            "The find: An internet-exposed staging server belonging to a Rhysida ransomware affiliate held the operator's complete working environment: custom C2 (\"Athena\"), mass-exploitation tooling, Rhysida encryptor builds (.rhysida extension, CriticalBreachDetected.pdf notes), Russian-language operating notes, and stolen data from organizations in the US, Europe, India, Brazil and Indonesia (HIPAA Journal: five organizations including a healthcare provider and a school network).",
+            "The agent: The operator ran OpenCode — an open-source AI coding agent — for reconnaissance, tooling and session continuity, keeping per-target task/fact/progress files and Russian \"REENTRY PROMPT\" handovers so each agent session resumed where the last stopped; humans chose targets, set rules of engagement and approved sensitive actions (the evidence does not show the agent selecting victims or deciding to encrypt — per CloudSEK and CyPro).",
+            "What worked: Leaked VPN credentials into gateways without MFA; unchanged default credentials (a forestry company's management service ran operator commands as SYSTEM on the domain controller); and Metabase CVE-2026-72898 — stacked SQL injection via the unauthenticated password-reset endpoint forging superuser sessions to read every connected database (queue of 100+ connection strings; victims include an Asian logistics company's identity/tax/bank records, a Latin American ISP's subscriber credentials and password hashes, and a European e-commerce firm's API tokens and OAuth secrets; cybersixt adds the flaw was disclosed in August after a zero-day run against Metabase Cloud).",
+            "Failed attempts: Confluence CVE-2026-90436, PHP-FPM memory corruption, OWA/ADFS/Entra password spraying; Veeam/FortiOS PoCs never fired in the field.",
+            "The destructive chain: Credential dumping (NTDS/DCSync/DPAPI), GPO-based Defender disabling, and backup destruction — at the healthcare organization a scheduled task deleted Veeam backup files and encryption started only after deletion completed; at the school network file and backup servers were encrypted while Wasabi cloud backups under compliance retention survived; exfiltration via AzCopy to attacker Azure storage.",
+            "Minas Gerais court: The operator mapped the Tribunal de Justiça de Minas Gerais in early October and held an employee credential; Rhysida listed TJMG in November and the court confirmed a leak — CloudSEK assesses with high confidence this operator is the most likely route to that breach (Boannews: the court was scanned in early October, listed by Rhysida in November).",
+            "Notification: CloudSEK says it notified all identified organizations and relevant CERTs before publication.",
+            "Attribution friction: Hunt.io (Nov 25) assessed a Chinese-speaking crew with a Russian-authored toolkit over overlapping infrastructure; CloudSEK says a Russian-speaking Rhysida affiliate — CyPro notes operator identity/language should not be treated as settled."
+          ],
+          "links": [
+            {
+              "label": "CloudSEK — \"Caught in 4K: The Rhysida Files\" (Nov 29)",
+              "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks"
+            },
+            {
+              "label": "HIPAA Journal — news (Dec 1, 9:56 AM ET)",
+              "url": "https://www.hipaajournal.com/exposed-rhysida-server-insights-healthcare-ransomware-attacks/"
+            },
+            {
+              "label": "Infosecurity Magazine — news (Nov 30, 10:15 AM ET)",
+              "url": "https://www.infosecurity-magazine.com/news/exposed-server-reveals-rhysida/"
+            },
+            {
+              "label": "Cybersixt — Metabase flaw context (Nov 30)",
+              "url": "https://cybersixt.com/originals/rhysida-opencode-ai-agent"
+            },
+            {
+              "label": "CyPro — bulletin",
+              "url": "https://cypro.co.uk/insights/cyber-bulletins/rhysida-affiliate-uses-ai-against-key-sectors/"
+            },
+            {
+              "label": "SOCtember — threat-intel write-up (Nov 29, 3:30 PM ET)",
+              "url": "https://www.soctember.com/threat-intel/cloudsek-rhysida-affiliate-open-directory-opencode-ai-agent-reentry-prompts-metabase-cve-2026-72898-forged-sessions-tjmg-hunt-io-overlap"
+            },
+            {
+              "label": "Boannews — news, in Korean (Dec 1)",
+              "url": "https://www.boannews.com/news/articleView.html?idxno=147662"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "LifeStance — Redwire leaks claimed data on 2.1 million mental-health patients",
+          "tldr": "Per Cybernews — corroborated the same day by Undercode News, with the gang's claims themselves unverified — a brand-new ransomware gang calling itself \"Redwire\" has begun leaking 2.5 GB of data allegedly stolen from LifeStance Health, one of the largest US outpatient mental-health providers, and a victim verified by Troy Hunt says LifeStance never notified them.",
+          "source": "Cybernews",
+          "url": "https://cybernews.com/security/lifestance-data-leak-claims/",
+          "summary": "The claims, per Cybernews: a brand-new ransomware gang calling itself Redwire has begun leaking 2.5 GB of data allegedly stolen from LifeStance Health — one of the largest US outpatient mental-health providers, with ~550 centers in 35 states and ~9,000 clinicians — after demands went unmet. The claimed contents include 2+ million patient records (PII, insurance carriers, appointment dates), 357,000 survey responses, 279,500 patient reviews with identities and full comments, 8,700 customer tickets and 245,000 business-location records — attacker claims, not verified. What is corroborated: Troy Hunt (Have I Been Pwned) examined extortion emails forwarded to him and verified one with a victim who confirmed the leaked email, phone, provider, insurer and appointment data as legitimate — and who said LifeStance had not informed them before the ransomware email arrived; Hunt calls the situation \"as bad as it looks,\" noting the download link went to \"a very large number of people.\" Cybernews senior researcher Aras Nazarovas says the gang appears to have just launched and the leak isn't yet indexed by ransomware trackers; LifeStance had not responded to Cybernews at publication. Undercode News reported the same story the same day. The mental-health sensitivity — harassment, doxxing and blackmail exposure — is the stated aggravator.",
+          "details": [
+            "The claim (per Cybernews — the originating report, corroborated the same day by Undercode News; the leak claims themselves are unverified): A brand-new ransomware gang calling itself \"Redwire\" has begun leaking 2.5 GB of data allegedly stolen from LifeStance Health — one of the largest US outpatient mental-health providers (~550 centers in 35 states, ~9,000 clinicians) — after demands went unmet.",
+            "Claimed contents: 2+ million patient records (PII, insurance carriers, appointment dates), 357,000 survey responses, 279,500 patient reviews with identities and full comments, 8,700 customer tickets, and 245,000 business-location records — all attacker claims, not verified.",
+            "The verified part: Troy Hunt (Have I Been Pwned) examined extortion emails forwarded to him and verified one with a victim, who confirmed the leaked email, phone, provider, insurer and appointment data as legitimate — and said LifeStance had not informed them before the ransomware email arrived.",
+            "Hunt's warning: He calls the situation \"as bad as it looks,\" noting the download link went to \"a very large number of people.\"",
+            "Gang status: Cybernews senior researcher Aras Nazarovas says the gang appears to have just launched and the leak isn't yet indexed by ransomware trackers.",
+            "Response and open questions: LifeStance had not responded to Cybernews at publication; its notification obligations (HIPAA), independent verification of the record counts, and Redwire's tracker listing remain open."
+          ],
+          "links": [
+            {
+              "label": "Cybernews — news (Dec 2, 5:14 AM ET) — the originating report",
+              "url": "https://cybernews.com/security/lifestance-data-leak-claims/"
+            },
+            {
+              "label": "Undercode News — news corroborating the Cybernews report (Dec 2)",
+              "url": "https://undercodenews.com/lifestance-health-data-breach-millions-of-mental-health-records-reportedly-exposed-as-attackers-email-download-links-to-victims-video/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "College Board — vendor breach widens fallout into the Dec 1 early-decision deadline",
+          "tldr": "College Board's breach fallout widened into the Dec 1 early-decision deadline: the board says a third-party vendor storing submitted financial-aid information suffered a separate breach believed to be linked, CSS Profile was still down through the deadline, and Saturday's Dec 5 SAT takers must reset their passwords to sign in (College Board security-update page — primary; Inside Higher Ed; Insurance Business).",
+          "source": "College Board",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "summary": "The disclosure now has a second front: College Board told BleepingComputer (relayed by Insurance Business) that the attackers used AI-powered tools to find a vulnerability in the professional-accounts signup page, initiating password resets and viewing basic registration details (names, emails) for a small subset of users — and that a third-party vendor storing submitted financial-aid information suffered a separate breach at the same time, believed to be linked; that investigation is ongoing. CSS Profile — the financial-aid form used by 230+ colleges — was still down through the Dec 1 early-decision deadline; College Board is asking institutions to be flexible, some colleges (e.g. Grinnell) are contacting affected applicants, and personal-finance commentator Robert Farrington flags institutions with Dec 1–2 deadlines that hadn't updated their sites. No demands have been made (per spokesperson Massie Ritsch), and there is still no evidence of improper access to test scores or content. For Saturday's Dec 5 SAT — the last sitting for most fall-2027 seniors — the administration is on, but testers must be able to sign in: password resets via Forgot Password and one-time codes now at every login, with College Board briefing test-center staff. The attribution assessment is unchanged: the attack \"has the markings of being facilitated by an agentic AI attack framework like ARTEX,\" per the board's spokesperson (standing attribution via NPR).",
+          "details": [
+            "The second breach: A third-party vendor storing submitted financial-aid information suffered a separate breach at the same time, believed to be linked to the College Board incident; the vendor's identity and the scope are under investigation (per College Board to BleepingComputer, relayed by Insurance Business).",
+            "The original vector: Attackers used AI-powered tools to find a vulnerability in the professional-accounts signup page, initiating password resets and viewing basic registration details (names, emails) for a small subset of users.",
+            "CSS Profile: The financial-aid form used by 230+ colleges was still down through the Dec 1 early-decision deadline; College Board is asking institutions to be flexible, some colleges (e.g. Grinnell) are contacting affected applicants, and personal-finance commentator Robert Farrington flagged institutions with Dec 1–2 deadlines that hadn't updated their sites (Inside Higher Ed).",
+            "No demands, no score access: No demands have been made (per spokesperson Massie Ritsch); still no evidence of improper access to test scores or content.",
+            "Dec 5 SAT: The administration is on, but testers must be able to sign in — password resets via Forgot Password and one-time codes now at every login; College Board is briefing test-center staff (Washington Post relay per Inside Higher Ed).",
+            "Attribution: Unchanged — the attack \"has the markings of being facilitated by an agentic AI attack framework like ARTEX\" per spokesperson Massie Ritsch (standing attribution via NPR; the Nov 30 AP report is in the links)."
+          ],
+          "links": [
+            {
+              "label": "College Board — security-update newsroom page",
+              "url": "https://newsroom.collegeboard.org/securityupdate"
+            },
+            {
+              "label": "Inside Higher Ed — news (Dec 2, 3:00 AM ET)",
+              "url": "https://www.insidehighered.com/news/quick-takes/2026/12/02/effects-college-board-hack-continue-dec-1-deadline"
+            },
+            {
+              "label": "Insurance Business America — news (Dec 1, 9:31 AM ET)",
+              "url": "https://www.insurancebusinessmag.com/us/news/cyber/college-board-breach-puts-aienabled-cyber-risk-in-focus-for-brokers-599445.aspx"
+            },
+            {
+              "label": "AP — news (Nov 30)",
+              "url": "https://apnews.com/article/college-board-sats-cyberattack-ai-hack-567e9dedeae6eb32aa6f73937e0181c3"
+            },
+            {
+              "label": "The Verge — news (Nov 30, 3:32 PM ET)",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "22",
+              "name": "Utilities"
+            }
+          ],
+          "title": "JERA — 400+ files stolen from Japan's largest power generator",
+          "tldr": "JERA — the Chubu Electric/TEPCO joint venture that produces roughly one-third of Japan's electricity — says attackers stole more than 400 files including business-partner information and email addresses, with no confirmed financial-data leak and no impact on power generation or supply (per BleepingComputer quoting company statements — the single source returned).",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/",
+          "summary": "JERA disclosed over the weekend that attackers breached its systems and stole more than 400 files; a Monday follow-up says the stolen data includes business-partner information and undisclosed email addresses, with no financial information (no credit-card data) confirmed leaked and no impact on power generation or supply — \"we have not confirmed any information that could have a significant impact on the stable supply of electricity or the operation of power plants.\" Investigation of the content and scope continues. The disclosure lands in a regional run of breaches: it follows KEPCO's 1.5-million-person Korea leak and sits in the same week as New Balance Japan's 3.74-million-record third-party breach via the KARTE platform.",
+          "details": [
+            "The breach: JERA — the Chubu Electric/TEPCO joint venture producing roughly one-third of Japan's electricity (~67 GW installed) — disclosed over the weekend that attackers breached its systems and stole more than 400 files.",
+            "The data: A Monday follow-up says the stolen data includes business-partner information and undisclosed email addresses; no financial information (no credit-card data) is confirmed leaked.",
+            "Operations: No impact on power generation or supply — \"we have not confirmed any information that could have a significant impact on the stable supply of electricity or the operation of power plants.\"",
+            "Open questions: Investigation of content and scope continues; how access was obtained and any Japanese regulator (METI) involvement are unknown (per BleepingComputer — the single source returned, quoting company statements).",
+            "Context: Follows KEPCO's 1.5-million-person Korea leak and sits in the same week as New Balance Japan's 3.74-million-record third-party breach via the KARTE platform."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — news quoting company statements (Dec 1, 9:18 AM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/japans-largest-power-company-jera-confirms-breach-operations-unaffected/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "items": [
