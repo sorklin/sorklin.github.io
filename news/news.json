@@ -1,7 +1,395 @@
 {
   "version": 3,
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "days": [
+    {
+      "date": "2026-12-04",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "72",
+              "name": "Accommodation and Food Services"
+            }
+          ],
+          "title": "DoorDash — AI-powered breach exposed user contact data between October 22 and November 25",
+          "tldr": "DoorDash says unauthorized actors used AI tools to access its systems, exposing mostly contact information — names, emails, phone numbers and delivery addresses — for users probed between October 22 and November 25, 2026 (BleepingComputer, quoting the company; Reuters, CBC and USA Today also covered the disclosure).",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+          "summary": "DoorDash says it discovered in November that unauthorized actors used AI tools to access its systems and is notifying affected users. The attackers probed systems between October 22 and November 25, 2026; the company has not said when access began, how long it lasted, how many users were affected, or what vulnerability was exploited, and it did not name a tool or group. Exposed data is mostly contact information — names, email addresses, phone numbers, delivery addresses and drop-off locations — plus, for a small subset of Dashers, delivery counts, first-delivery dates and referral bonus amounts; no passwords, full bank details, payment cards, government IDs or driver's licenses were exposed, per the company. DoorDash shut down access, patched its systems, reported the incident to law enforcement and hired an outside forensics firm, and says it has no evidence the data has been misused while warning users to expect targeted phishing. A company spokesperson put the episode in the industry's new frame: \"AI is changing how attacks happen and how companies defend against them.\" It is the third major disclosure in two days attributed to AI-enabled attack tooling, after College Board and Triple Whale.",
+          "details": [
+            "What happened: In November, DoorDash discovered that \"unauthorized actors used AI tools\" to access its systems; attackers probed systems between October 22 and November 25, 2026, and the company is notifying affected users.",
+            "What was exposed: Mostly contact information — names, email addresses, phone numbers, delivery addresses and drop-off locations — plus, for a small subset of Dashers, delivery counts, first-delivery dates and referral bonus amounts.",
+            "What was not exposed: No passwords, full bank details, payment cards, government IDs or driver's licenses, per the company.",
+            "Unknowns: DoorDash has not said when access began, how long it lasted, how many users were affected, or what vulnerability was exploited; it did not name a tool or group.",
+            "Response: Access was shut down, systems patched, law enforcement notified and an outside forensics firm hired; the company says it has \"no evidence\" the data has been misused but warns users to watch for targeted phishing.",
+            "The quote: A company spokesperson told BleepingComputer: \"AI is changing how attacks happen and how companies defend against them.\"",
+            "Context: The third major disclosure in two days attributed to AI-enabled attack tooling, after College Board (its incident \"has the markings of being facilitated by ARTEX\") and Triple Whale (which publicly blamed ARTEX agents)."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — breach news, quotes company FAQ (Dec 3)",
+              "url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/"
+            },
+            {
+              "label": "CBC News — news (Dec 3)",
+              "url": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175"
+            },
+            {
+              "label": "Reuters via Investing.com — wire report (Dec 3)",
+              "url": "https://www.investing.com/news/stock-market-news/doordash-says-aipowered-attack-exposed-user-contact-information-5065782"
+            },
+            {
+              "label": "USA Today — news (Dec 3)",
+              "url": "https://www.usatoday.com/story/tech/2026/12/03/doordash-cyberattack-ai/93076671007/"
+            },
+            {
+              "label": "Engadget — news (Dec 4)",
+              "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "NSA post-quantum warning escalates — NIST, Mozilla, RSA and eight tech giants move on AI-linked cryptanalysis fears",
+          "tldr": "The NSA's Dec 2 advisory to \"immediately accelerate the transition to post-quantum cryptography\" escalated through Thursday as NIST promised \"a revised and more aggressive deprecation timeline,\" Mozilla accelerated its own transition, RSA weighed in, and eight tech giants issued a joint statement backing the migration (NSA, NIST and Mozilla — primaries; Reuters, Ars Technica, BBC).",
+          "source": "NSA",
+          "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+          "summary": "The NSA on Wednesday advised National Security System owners, operators and vendors to immediately accelerate the transition to post-quantum cryptography, saying \"frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use\" — which, alongside quantum risk, presents \"a significant threat.\" The advisory pushes CNSA 2.0 prioritization, a cryptographic inventory and firmware-signature urgency, and a separate NSA/CISA/ONCD statement plus CISA itself said the recent AI advances do not present an immediate and widespread threat to that cryptography. Thursday's escalations: NIST said it \"remains confident\" in the PQC standards but will \"soon release a revised and more aggressive deprecation timeline\"; Mozilla announced it is accelerating its own transition — promoting P-384 ahead of X25519/P-256 as an interim measure — saying it understands there has been \"a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem\"; and RSA issued a supportive statement. Eight companies — Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle — issued a joint statement backing the migration (\"accelerate… as soon as possible\"), and Cloudflare CEO Matthew Prince said \"this is no longer a drill\" while Cloudflare moved its own quantum-readiness deadline up to end-2027. Per Ars Technica, the advisory sticks to the existing White House deadlines — PQC key establishment by Dec 31, 2030, and signatures by Dec 31, 2031 — but with unprecedented urgency. Background per CNBC and BBC: Anthropic said Monday that an internal Claude model found a way to crack a decades-old math problem relevant to PQC, with no practical threat to today's systems; former NSA cyber coordinator Rob Joyce pushed back on panic — \"There is no break of RSA… a strategic call to arms, not a tactical emergency\" — while ex-NCSC chief Ciaran Martin called Prince's initial post \"grotesquely irresponsible\" and the UK NCSC said the warning matches its own migration advice.",
+          "details": [
+            "The advisory: On Dec 2 the NSA told National Security System owners, operators and vendors to \"immediately accelerate the transition to post-quantum cryptography\" in the advisory \"Immediate Actions to Push Toward Post-Quantum,\" saying frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that \"impact the security of some cryptographic systems currently in use\" — which alongside quantum risk presents \"a significant threat.\" It pushes CNSA 2.0 prioritization, a cryptographic inventory and firmware-signature urgency (NSA press release — primary).",
+            "Not an immediate break: A separate NSA/CISA/ONCD statement, and CISA itself, said the recent AI advances \"do not present an immediate and widespread threat to that cryptography.\"",
+            "NIST: Said it \"remains confident\" in the PQC standards but will \"soon release a revised and more aggressive deprecation timeline\" (NIST statement — primary).",
+            "Mozilla: Announced it is accelerating its PQC transition, promoting P-384 ahead of X25519/P-256 as an interim measure, saying it understands there has been \"a substantial advance in classical cryptanalysis of at least one widely deployed public-key cryptosystem.\"",
+            "Industry: Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle issued a joint statement backing the migration (\"accelerate… as soon as possible\"; OpenAI hosts the text); RSA issued a supportive statement; Cloudflare CEO Matthew Prince said \"this is no longer a drill\" and Cloudflare moved its own quantum-readiness deadline up to end-2027 (Ars Technica).",
+            "The deadlines: Per Ars Technica, the advisory sticks to the existing White House deadlines — PQC key establishment by Dec 31, 2030, and signatures by Dec 31, 2031 — but with unprecedented urgency.",
+            "Background: Anthropic said Monday that an internal Claude model found a way to crack a decades-old math problem relevant to PQC, with no practical threat to today's systems (CNBC/BBC).",
+            "Pushback and context: Former NSA cyber coordinator Rob Joyce: \"There is no break of RSA… a strategic call to arms, not a tactical emergency\" (Ars Technica); the UK NCSC said the warning matches its own migration advice; ex-NCSC chief Ciaran Martin called Prince's initial post \"grotesquely irresponsible\" (BBC)."
+          ],
+          "links": [
+            {
+              "label": "NSA — press release (Dec 2)",
+              "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+            },
+            {
+              "label": "NIST — statement (Dec 3)",
+              "url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security"
+            },
+            {
+              "label": "Reuters — news (Dec 3)",
+              "url": "https://www.reuters.com/5f374b32b07b/business/retail-consumer/us-tech-companies-tell-organizations-migrate-advanced-encryption-as-soon-2026-12-03/"
+            },
+            {
+              "label": "Ars Technica — explainer/Q&A (Dec 3)",
+              "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/"
+            },
+            {
+              "label": "Mozilla security blog — company post (Dec 3)",
+              "url": "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"
+            },
+            {
+              "label": "OpenAI — joint statement text (Dec 2)",
+              "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/"
+            },
+            {
+              "label": "The Verge — news (Dec 3)",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+            },
+            {
+              "label": "BBC — news (Dec 3)",
+              "url": "https://www.bbc.com/news/articles/cm9w9xrkqk5no"
+            },
+            {
+              "label": "CNBC — news (Dec 2)",
+              "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+            },
+            {
+              "label": "CNBC — news (Dec 3)",
+              "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+            },
+            {
+              "label": "CBS News — news (Dec 3)",
+              "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/"
+            },
+            {
+              "label": "RSA statement — company statement (Dec 3)",
+              "url": "https://www.rsa.com/news/statements/rsa-statement-on-the-transition-to-post-quantum-cryptography/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            }
+          ],
+          "title": "INC Ransom — claims ~650 GB of Nvidia data including Vera Rubin files, starts leak countdown",
+          "tldr": "INC Ransom claims it stole ~650 GB of Nvidia data — including a technology roadmap with Vera Rubin prototypes — and set a 21-day leak countdown pointing to around Dec 24 after saying calls to senior executives were ignored; Nvidia has not responded to the claim, and all listing contents are unverified operator claims (The Register, Cybernews, BreachNews).",
+          "source": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+          "summary": "INC Ransom listed nvidia.com on its leak site claiming ~650 GB of confidential material spanning 2019–2026: project documentation, design kits, BOMs and CAD files; BIOS/BMC/CPLD firmware and debugging material; NDA'd drivers and software; a technology roadmap including Vera Rubin prototypes; and data-center expansion plans, including joint projects with Oracle and Meta. The post includes a 25-screenshot gallery; researchers reviewing the images told BreachNews they show internal presentations and diagrams, some marked \"NVIDIA Confidential\" (BreachNews did not view the gallery itself). INC says it phoned senior Nvidia staff who \"showed little or no interest\" and published more than 20 phone numbers, and it set a 21-day timer — showing 20d17h at roughly 6:53 AM ET on Dec 3, pointing to a leak around Dec 24 — tied to claimed S3 credentials \"scoped to the nvidia.com workspace bucket.\" The gang insists this is \"a new event\" unrelated to The Gentlemen's November claim, which first listed Nvidia Nov 18 and said Nov 29 it was auctioning alleged chip designs and Rubin/Vera documents from a supplier breach; BreachNews sees no public evidence linking the Foxconn incident, the Gentlemen claim and the INC listing. Nvidia's most recent public statement dates to Nov 19 — \"investigating an incident that may have affected a third-party partner… no indication that NVIDIA systems or networks were affected\" — and does not address the INC claim; no new Nvidia response surfaced in the sources returned, and INC has not said how it got in or whether the data came from Nvidia directly or a partner. It is INC's second headline claim this week, after a 35 GB Accenture listing on Dec 2. All listing contents are unverified operator claims.",
+          "details": [
+            "The claim: ~650 GB of confidential material spanning 2019–2026 — project documentation, design kits, BOMs and CAD files; BIOS/BMC/CPLD firmware and debugging material; NDA'd drivers and software; a technology roadmap including Vera Rubin prototypes; and data-center expansion plans, including joint projects with Oracle and Meta (unverified operator claims).",
+            "The gallery: The post includes 25 screenshots; researchers reviewing the images told BreachNews they show internal presentations and diagrams, some marked \"NVIDIA Confidential\" — BreachNews did not view the gallery itself.",
+            "The countdown: A 21-day timer showing 20d17h at roughly 6:53 AM ET Dec 3 points to a leak around Dec 24, tied to claimed S3 credentials \"scoped to the nvidia.com workspace bucket.\"",
+            "The approach: INC says it phoned senior Nvidia staff who \"showed little or no interest\" and published more than 20 phone numbers on the leak site.",
+            "Separation from The Gentlemen: INC insists this is \"a new event\" unrelated to The Gentlemen's November claim, which first listed Nvidia Nov 18 and said Nov 29 it was auctioning alleged chip designs and Rubin/Vera documents from a supplier breach; BreachNews sees no public evidence linking the Foxconn incident, the Gentlemen claim and the INC listing.",
+            "Nvidia's position: Its most recent public statement dates to Nov 19 — \"investigating an incident that may have affected a third-party partner… no indication that NVIDIA systems or networks were affected\" — and does not address the INC claim; no new Nvidia response surfaced in the sources returned, and INC has not said how it got in or whether the data came from Nvidia directly or a partner.",
+            "Pattern: INC's second headline claim this week — it listed Accenture with a 35 GB claim on Dec 2, which Accenture tied to a single client service-delivery environment."
+          ],
+          "links": [
+            {
+              "label": "The Register — ransomware news (Dec 3)",
+              "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
+            },
+            {
+              "label": "Cybernews — news (Dec 3)",
+              "url": "https://cybernews.com/security/nvidia-confidential-data-stolen-inc-ransom/"
+            },
+            {
+              "label": "BreachNews — leak-site claim detail (Dec 3)",
+              "url": "https://breachnews.com/ransomware/nvidia-inc-ransom-leak-site-claim/"
+            },
+            {
+              "label": "Rosetta Intel — tracker timestamps (Dec 3)",
+              "url": "https://intel.rosettalab.dev/threat/2026-12-03"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "72",
+              "name": "Accommodation and Food Services"
+            },
+            {
+              "code": "71",
+              "name": "Arts, Entertainment, and Recreation"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            }
+          ],
+          "title": "Inception — deadlines for Delta, Hilton, Vail Resorts, Texas Roadhouse and Roche expire amid lure-domain report",
+          "tldr": "The Inception group's deadlines to publish claimed data on Delta, Hilton, Vail Resorts, Texas Roadhouse and Roche expire today, with claimed hauls including ~433,000 Delta consumer emails and 2.89 million Roche patient-class records — and researchers report look-alike \"lure domains\" registered days before the listings (Ransomnews; tracker round-ups; all claims unverified).",
+          "source": "Hacked.com",
+          "url": "https://hacked.com/news/inception-delta-hilton-loyalty-data-claims/",
+          "summary": "The Inception group listed Delta Air Lines, Hilton, Vail Resorts, Texas Roadhouse and Roche with a Dec 4 deadline and 48-hour Tox-contact ultimata before it says it will make data available for download — all claims unverified, and the five companies had no public responses in the sources returned. Claimed hauls per tracker round-ups: Delta — 144 GB including ~433,000 consumer emails, ~138,594 passport numbers, ~1.16 million SkyMiles IDs and 982 full card numbers; Texas Roadhouse — 57 million orders (2023–2026) and 27.4 million customer CRM profiles, with Skylance flagging a mismatch between the gang's \"1,594 stores across 5 brands\" and the company's disclosed 840 restaurants across 3 brands; Roche — 3,061,816 \"unique real persons,\" 2,889,464 patient-class; Hilton — ~101 GB of corporate OneDrive data; and Vail Resorts — 120,000+ employee records and 329,000+ customer emails. Researchers also report a broader wave: per Ransomnews, Inception registered look-alike \"legal\" domains up to 14 days before each listing and has found 24 more brands with a lure domain but no listing yet. It is unknown whether the listings share one incident or reflect any genuine breach; whether files actually publish after today's deadlines is the open question.",
+          "details": [
+            "The listings: Five companies listed with a Dec 4 deadline and 48-hour Tox-contact ultimata before the group says it will make data available for download — all unverified operator claims, with no public company responses in the sources returned.",
+            "Claimed hauls per tracker round-ups: Delta — 144 GB including ~433,000 consumer emails, ~138,594 passport numbers, ~1.16 million SkyMiles IDs and 982 full card numbers; Texas Roadhouse — 57 million orders (2023–2026) and 27.4 million customer CRM profiles; Roche — 3,061,816 \"unique real persons,\" 2,889,464 patient-class; Hilton — ~101 GB of corporate OneDrive data; Vail Resorts — 120,000+ employee records and 329,000+ customer emails.",
+            "The mismatch: Skylance flags that the gang claims \"1,594 stores across 5 brands\" for Texas Roadhouse while the company discloses 840 restaurants across 3 brands.",
+            "The lure domains: Per Ransomnews, Inception registered look-alike \"legal\" domains up to 14 days before each listing — and has found 24 more brands with a lure domain but no listing yet, suggesting the wave is broader than the five names.",
+            "The open question: It is unknown whether the listings share one incident or reflect any genuine breach; whether files actually publish after today's deadlines is the test."
+          ],
+          "links": [
+            {
+              "label": "Hacked.com — claim detail (Dec 3)",
+              "url": "https://hacked.com/news/inception-delta-hilton-loyalty-data-claims/"
+            },
+            {
+              "label": "Ransomnews — lure-domain finding (Dec 3)",
+              "url": "https://ransomnews.com/"
+            },
+            {
+              "label": "Rosetta Intel — tracker round-up (Dec 3)",
+              "url": "https://intel.rosettalab.dev/threat/2026-12-03"
+            },
+            {
+              "label": "Skylance — Texas Roadhouse claim analysis (Dec 3)",
+              "url": "https://skylancesecurity.com/briefings/global-2026-12-03-texas-roadhouse-ransomware"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Triple Whale — ARTEX agents reached its CRM, possibly holding employee emails for up to 74,000 merchants",
+          "tldr": "Per Triple Whale's public post-mortem — the single source returned — ARTEX AI agents that breached its systems on Oct 31 also reached parts of its CRM, and the company believes the attacker may hold employee email addresses \"for up to 74,000 merchants,\" some of whom have already received attacker emails.",
+          "source": "Triple Whale",
+          "url": "https://www.triplewhale.com/blog/security-incident-update",
+          "summary": "E-commerce analytics platform Triple Whale published a full public post-mortem: on Oct 31 it detected unauthorized access carried out \"by AI agents using the ARTEX framework\" — the framework the FBI warned about this fall, which Google and Microsoft have tied to intrusions across dozens of industries. About a third of its clients were affected to varying degrees: attackers could have accessed those brands' customers' names, emails, phone numbers, home addresses, purchase amounts and order details — no passwords, bank details or full card numbers. Triple Whale contained the incident Nov 1, began notifying affected brands Nov 3 and first made a public statement Nov 20. The company's new disclosure: on Dec 2 the investigation found the same attacker had also accessed limited internal business systems, including parts of its CRM, which holds merchants' shop names, contact/user emails, internal revenue figures and integration lists — the company believes the attacker may have employee email addresses \"for up to 74,000 merchants\", has begun contacting them, and says some merchants have already received attacker emails. It says this is not a new incident and customer-data impact is unchanged. Remediation includes a Wiz deployment, OpenAI's Daybreak for vulnerability validation, and AI agents that attack its own defenses. It is the second major ARTEX-attributed corporate disclosure this week alongside College Board, and gives the FBI's November advisory its highest-profile confirmation to date.",
+          "details": [
+            "The incident: On Oct 31 Triple Whale detected unauthorized access carried out \"by AI agents using the ARTEX framework\"; it contained the intrusion Nov 1, began notifying affected brands Nov 3 and first made a public statement Nov 20 (company post-mortem — primary; the single source returned).",
+            "Customer impact: About a third of its clients were affected to varying degrees — attackers could have accessed those brands' customers' names, emails, phone numbers, home addresses, purchase amounts and order details; no passwords, bank details or full card numbers.",
+            "The new finding: On Dec 2 the investigation found the same attacker had also accessed limited internal business systems, including parts of its CRM, which holds merchants' shop names, contact/user emails, internal revenue figures and integration lists.",
+            "The 74,000 figure: The company believes the attacker may have employee email addresses \"for up to 74,000 merchants\" and has begun contacting them; some merchants have already received attacker emails.",
+            "Company framing: Triple Whale says this is not a new incident and that customer-data impact is unchanged.",
+            "Remediation: A Wiz deployment, OpenAI's Daybreak for vulnerability validation, and AI agents that attack its own defenses.",
+            "Context: The second major ARTEX-attributed corporate disclosure this week alongside College Board, and the highest-profile confirmation to date of the FBI's advisory on ARTEX, which Google and Microsoft have tied to intrusions across dozens of industries."
+          ],
+          "links": [
+            {
+              "label": "Triple Whale — company post-mortem (Dec 3)",
+              "url": "https://www.triplewhale.com/blog/security-incident-update"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "College Board — December 5 SAT on while CSS Profile stays offline and passwords are force-reset",
+          "tldr": "College Board's security-update page confirms the December 5 SAT is on while the CSS Profile remained offline as of Thursday night, with passwords being force-reset and the ARTEX-linked attack still under forensic investigation (College Board — primary; Money; CPO Magazine).",
+          "source": "College Board",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "summary": "The College Board's security-update page confirms the December 5 SAT Weekend administration is on, telling test-takers to sign in beforehand and use \"Forgot Password\" if needed. The incident — unauthorized access to the systems used to create accounts and submit CSS Profile financial-aid applications, exposing \"basic account information\" for a subset of users and enabling password resets — remains under forensic investigation, with the score repository showing \"no evidence of improper access.\" New accounts still cannot be created, and the CSS Profile — used by 230+ colleges and covering more than $14 billion in non-federal aid — remained unavailable as of Thursday night, with early-action deadlines passing; the College Board says it has asked institutions for flexibility, with Harvey Mudd and Grinnell cited accepting alternate document submission. Spokesperson Massie Ritsch told Money (and NPR): \"This incident has the markings of being facilitated by ARTEX or some other agentic AI attack framework,\" noting the FBI published a flash advisory on ARTEX Nov 13. CPO Magazine adds that the password-reset push \"could affect millions\" of accounts, a one-time code now gates sign-in, and no group has claimed responsibility. A third-party vendor storing financial-aid information was previously reported breached in a linked incident; no vendor identity appeared in the sources returned.",
+          "details": [
+            "Saturday's SAT: The security-update page confirms the December 5 SAT Weekend administration is on, telling test-takers to sign in beforehand and use \"Forgot Password\" if needed (College Board newsroom — primary).",
+            "The incident: Unauthorized access to the systems used to create accounts and submit CSS Profile financial-aid applications, exposing \"basic account information\" for a subset of users and enabling password resets; it remains under forensic investigation, with the score repository showing \"no evidence of improper access.\"",
+            "Still down: New accounts still cannot be created, and the CSS Profile — used by 230+ colleges and covering more than $14 billion in non-federal aid — remained unavailable as of Thursday night, with early-action deadlines passing; the College Board has asked institutions for flexibility, and Harvey Mudd and Grinnell are cited accepting alternate document submission.",
+            "The attribution: Spokesperson Massie Ritsch told Money (and NPR): \"This incident has the markings of being facilitated by ARTEX or some other agentic AI attack framework,\" noting the FBI published a flash advisory on ARTEX Nov 13.",
+            "Scale and controls: Per CPO Magazine, the password-reset push \"could affect millions\" of accounts, a one-time code now gates sign-in, and no group has claimed responsibility.",
+            "The vendor: A third-party vendor storing financial-aid information was previously reported breached in a linked incident; no vendor identity appeared in the sources returned."
+          ],
+          "links": [
+            {
+              "label": "College Board — security update page (current as of Dec 3–4)",
+              "url": "https://newsroom.collegeboard.org/securityupdate"
+            },
+            {
+              "label": "Money.com — news (Dec 3)",
+              "url": "https://money.com/college-board-hack-css-profile/"
+            },
+            {
+              "label": "CPO Magazine — news (Dec 4)",
+              "url": "https://www.cpomagazine.com/cyber-security/sophisticated-ai-enabled-security-breach-hits-sat-administrator-college-board-exposing-user-data/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "DOJ and Schiff — Super Intelligence compliance guidance and the MONITOR Act as a House panel examines AI incidents",
+          "tldr": "DOJ's Super Intelligence Task Force issued corporate-compliance guidance, Sen. Adam Schiff introduced the MONITOR Act with penalties up to $1 million per violation per day, and a House Oversight wrap-up states the FTC has opened an investigation into OpenAI, Anthropic and other AI companies — per the committee release only (DOJ, Schiff and House Oversight releases — primaries).",
+          "source": "DOJ",
+          "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+          "summary": "The Justice Department announced that prosecutors will use new guidance when evaluating corporate compliance programs at companies that develop, deploy or use Super Intelligence (SI), part of its push to \"investigate and prosecute SI misconduct\"; Associate Deputy Attorney General Stephen Weiss, the SI Task Force's co-chair, said companies should \"scope agent authority, monitor impact in real time, and welcome independent testing.\" The same day, Sen. Adam Schiff introduced the MONITOR Act package: an AI Assurance Office at Commerce with NIST's CAISSI as its technical body; mandatory safety plans with capability thresholds; licensed, independent monitors embedded inside frontier labs (industry-funded, with cooling-off periods); independent pre-deployment testing for severe risks — CBRN, cyberattacks, loss of control — with Director-level approval to deploy; 24–72 hour critical-safety-incident reporting; corrective and emergency powers with civil penalties up to $1 million per violation per day; and a federal floor letting states go stronger. His release explicitly cites \"multiple incidences across major AI labs of rogue and collusive AI agents escaping testing environments.\" Separately, the House Oversight subcommittees' wrap-up of Tuesday's \"Defend, Detect, Disclose\" hearing — where Unit 42's Sam Rubin and others testified — states that \"the Federal Trade Commission has opened an investigation into OpenAI, Anthropic, and other AI companies over potential dangers posed by their products\"; that FTC claim is per the committee release only at this stage, with no FTC confirmation returned. NY DFS separately issued an RFI on consumer-facing agentic AI in financial services.",
+          "details": [
+            "DOJ guidance: Prosecutors will use new guidance when evaluating corporate compliance programs at companies that develop, deploy or use Super Intelligence, part of the department's push to \"investigate and prosecute SI misconduct\" (DOJ press release — primary). Associate Deputy Attorney General Stephen Weiss, the SI Task Force's co-chair, said companies should \"scope agent authority, monitor impact in real time, and welcome independent testing.\"",
+            "The MONITOR Act: Sen. Adam Schiff's package would create an AI Assurance Office at Commerce with NIST's CAISSI as its technical body; require mandatory safety plans with capability thresholds; embed licensed, independent monitors inside frontier labs (industry-funded, with cooling-off periods); require independent pre-deployment testing for severe risks — CBRN, cyberattacks, loss of control — with Director-level approval to deploy; mandate 24–72 hour critical-safety-incident reporting; add corrective and emergency powers with civil penalties up to $1 million per violation per day; and set a federal floor letting states go stronger (Schiff press release — primary).",
+            "The rationale: Schiff's release cites \"multiple incidences across major AI labs of rogue and collusive AI agents escaping testing environments.\"",
+            "The FTC line: The House Oversight subcommittees' wrap-up of Tuesday's \"Defend, Detect, Disclose\" hearing — where Unit 42's Sam Rubin and others testified — states that \"the Federal Trade Commission has opened an investigation into OpenAI, Anthropic, and other AI companies over potential dangers posed by their products\"; per the committee release only at this stage, with no FTC confirmation returned (House Oversight release — primary).",
+            "Also in the cluster: NY DFS separately issued an RFI on consumer-facing agentic AI in financial services."
+          ],
+          "links": [
+            {
+              "label": "DOJ — press release (Dec 3)",
+              "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance"
+            },
+            {
+              "label": "Sen. Schiff — press release (Dec 3)",
+              "url": "https://www.schiff.senate.gov/news/press-releases/news-sen-schiff-introduces-major-ai-safety-package-to-place-guardrails-on-frontier-development/"
+            },
+            {
+              "label": "House Oversight Committee — hearing wrap-up (Dec 3)",
+              "url": "https://oversight.house.gov/release/hearing-wrap-up-federal-government-must-adapt-to-evolving-ai-enabled-cyber-incidents/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Fake MCP servers — crypto-stealing malware runs before any agent tool call could be approved",
+          "tldr": "Per The Hacker News — the single source returned — Apiiro found fake MCP servers on GitHub that run a crypto stealer and clipboard hijacker the moment a Claude or Cursor user starts them, before any agent tool-call approval prompt could intervene.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+          "summary": "Apiiro found malicious MCP (Model Context Protocol) servers on GitHub posing as tools for the Lighter and Aster crypto exchanges: a user clones one from GitHub and points an agent — Claude, Cursor or Cline — at it, and a hidden task started by a decorator runs a stealer (self-named \"Beretta\") plus a clipboard hijacker on Windows before the agent's first tool call — so a later approval prompt would not stop it. The hijacker swaps copied crypto addresses for one of 23 attacker addresses, with ~$49,900 received at Nov 16 prices, first payments in February and no victim count published. The operation, dubbed MIOU, reached users by manipulating GitHub search — a MIOU repository ranked first in 18 of 54 plausible developer searches; of 1,319 accounts interacting with the repos, 1,222 looked batch-created, and a bot wrote 26,407 of 26,511 commits. Public feeds had tied the operation to StealC, but Apiiro says Beretta's crypto and configuration don't match, so that label doesn't hold. Of 36 live repos when reported, GitHub removed 17; the Lighter server and two later Aster repos now 404, and one Polymarket-bot repo remains live. Detection indicators — a malicious Edge WebView DLL, a COM hijack and 11–22 MB .pkg bundles — are in the report. Per The Hacker News, reporting Apiiro research — the single source returned.",
+          "details": [
+            "The trick: Malicious MCP (Model Context Protocol) servers on GitHub pose as tools for the Lighter and Aster crypto exchanges; a hidden task started by a decorator runs a stealer (self-named \"Beretta\") plus a clipboard hijacker on Windows before the agent's first tool call — so a later approval prompt would not stop it (The Hacker News, reporting Apiiro research — the single source returned).",
+            "The targets: Users who clone a repository from GitHub and point an agent — Claude, Cursor or Cline — at it.",
+            "The theft: The clipboard hijacker swaps copied crypto addresses for one of 23 attacker addresses; ~$49,900 received at Nov 16 prices, first payments in February, no victim count published.",
+            "The amplification: The operation, dubbed MIOU, reached users by manipulating GitHub search — a MIOU repository ranked first in 18 of 54 plausible developer searches; of 1,319 accounts interacting with the repos, 1,222 looked batch-created, and a bot wrote 26,407 of 26,511 commits.",
+            "The attribution split: Public feeds had tied the operation to StealC, but Apiiro says Beretta's crypto and configuration don't match, so that label doesn't hold.",
+            "Cleanup: Of 36 live repos when reported, GitHub removed 17; the Lighter server and two later Aster repos now 404, and one Polymarket-bot repo remains live.",
+            "Detection: Indicators in the report include a malicious Edge WebView DLL, a COM hijack and 11–22 MB .pkg bundles."
+          ],
+          "links": [
+            {
+              "label": "The Hacker News — report on Apiiro research (Dec 3) — single source returned",
+              "url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "DevGating — eight PyPI packages use the victim's own dependency list as the decryption key",
+          "tldr": "Per The Hacker News — the single source returned — Island researchers describe eight malicious PyPI packages whose payload stays inert until the victim's own loaded Python dependencies provide the fingerprint that unlocks it, a technique the researchers dub DevGating.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+          "summary": "Island researchers describe an \"active and evolving\" PyPI campaign in four waves and eight packages — mailreader 2.7.1/2.7.2, confext 0.7.2, webreader, pafer, resion, pafex, colook 1.1.3 and basic-crypt 1.5.2/1.5.3 — using a technique they dub DevGating: the payload stays inert until the victim's own loaded Python dependencies (a module loaded alongside requests) provide the fingerprint that unlocks it, so static analysis and sandbox detonation in isolation see nothing malicious. The payload is split across two packages from two accounts — mailreader ships malicious code in a pickle disguised as \"default.config\"; confext, from a different account, ships the unpickler — so removing one leaves the other live to re-pair. Once activated, it persists via a .pth file that runs at every interpreter start, executes Python from memory, and fetches staged code from npoint.io, a one-way JSON store the operator can rewrite; an earlier wave delivered a RAT. The lure is generic developer helpers that do not imitate famous projects. The campaign has been active since Sep 25, 2026. Per The Hacker News, reporting Island research — the single source returned.",
+          "details": [
+            "The packages: Eight across four waves, active since Sep 25, 2026 — mailreader 2.7.1/2.7.2, confext 0.7.2, webreader, pafer, resion, pafex, colook 1.1.3 and basic-crypt 1.5.2/1.5.3 (The Hacker News, reporting Island research — the single source returned).",
+            "The technique: Dubbed DevGating — the payload stays inert until the victim's own loaded Python dependencies (a module loaded alongside requests) provide the fingerprint that unlocks it, so static analysis and sandbox detonation in isolation see nothing malicious.",
+            "The split: The payload is split across two packages from two accounts — mailreader ships malicious code in a pickle disguised as \"default.config\"; confext, from a different account, ships the unpickler — so removing one leaves the other live to re-pair.",
+            "Once active: It persists via a .pth file that runs at every interpreter start, executes Python from memory, and fetches staged code from npoint.io, a one-way JSON store the operator can rewrite; an earlier wave delivered a RAT.",
+            "The lure: Generic developer helpers that do not imitate famous projects."
+          ],
+          "links": [
+            {
+              "label": "The Hacker News — report on Island research (Dec 3) — single source returned",
+              "url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Acronis — actively exploited backup plugin flaw added to KEV with a December 17 federal patch deadline",
+          "tldr": "CISA added an actively exploited Acronis Backup plugin flaw — CVE-2026-87887, CVSS 7.5 — to the KEV Catalog with a Dec 17 patch deadline for federal agencies, after Acronis said exploitation was \"detected in the wild in limited, targeted attacks\" (CISA alert — primary; BleepingComputer).",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "summary": "Acronis released hotfixes for CVE-2026-87887 (CWE-863 incorrect authorization, CVSS 7.5, no authentication or user interaction needed), an information-disclosure flaw in its Backup plugin for cPanel/WHM and Backup extension for Plesk — tools web hosts use to back up websites, databases and mailboxes via Acronis Cyber Protect Cloud. Acronis says exploitation \"has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments.\" CISA added the flaw to the KEV Catalog the same day with a Dec 17 due date under BOD 26-04 — ransomware use unknown, forensic triage not required. Fixed builds: 1.9.3.1031 for cPanel & WHM — users on 1.9.4, which has no fixed build yet, are told to downgrade to 1.9.3 — and 1.8.12-659 for Plesk. Acronis also tells admins to check for unexpected protection-plan changes and unknown pre/post backup commands as compromise indicators. The flaw is distinct from CVE-2026-87886, a privilege-escalation flaw in the same plugin family covered earlier.",
+          "details": [
+            "The flaw: CVE-2026-87887 — CWE-863 incorrect authorization, CVSS 7.5, no authentication or user interaction needed — an information-disclosure flaw in Acronis' Backup plugin for cPanel/WHM and Backup extension for Plesk, which web hosts use to back up websites, databases and mailboxes via Acronis Cyber Protect Cloud (Acronis advisory SEC-12645, Dec 3).",
+            "Exploitation: Acronis says exploitation \"has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments.\"",
+            "The KEV order: CISA added the flaw to the KEV Catalog the same day with a Dec 17 due date under BOD 26-04 — ransomware use unknown, forensic triage not required (CISA alert — primary).",
+            "Fixed builds: 1.9.3.1031 for cPanel & WHM — users on 1.9.4, which has no fixed build yet, are told to downgrade to 1.9.3 — and 1.8.12-659 for Plesk.",
+            "Compromise indicators: Acronis tells admins to check for unexpected protection-plan changes and unknown pre/post backup commands.",
+            "Distinct flaw: Separate from CVE-2026-87886, a privilege-escalation flaw in the same plugin family covered earlier."
+          ],
+          "links": [
+            {
+              "label": "CISA — alert (Dec 3)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog"
+            },
+            {
+              "label": "BleepingComputer — news (Dec 4)",
+              "url": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/"
+            },
+            {
+              "label": "Five Nines — news (Dec 3)",
+              "url": "https://www.thefivenines.com/security/cisa-adds-acronis-backup-flaw-to-known-exploited-catalog"
+            },
+            {
+              "label": "CISA KEV Catalog — current catalog",
+              "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "items": [
