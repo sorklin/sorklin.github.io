@@ -1,7 +1,242 @@
 {
   "version": 3,
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "days": [
+    {
+      "date": "2026-12-06",
+      "items": [
+        {
+          "category": "ai",
+          "title": "OpenAI and Anthropic confirm the weaknesses and pull post-quantum migrations forward to 2027",
+          "tldr": "In a joint statement Saturday, OpenAI and Anthropic confirmed that unreleased models separately found weaknesses \"in recent months\" in some of the systems that protect sensitive data — the companies' own confidential research that triggered the NSA's warning — and say they are moving their own post-quantum migrations up from several years out to the first half of 2027 (per AP, Reuters and BBC).",
+          "source": "AP",
+          "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592",
+          "summary": "The two labs said in a joint statement Saturday that unreleased models separately found weaknesses in recent months in some of the systems that protect sensitive data, reported them to the U.S. government, and said the weaknesses sit in the underlying mathematics and \"have always existed\" — confirming that the companies' own confidential research triggered the NSA's warning. They \"strongly support\" the move to post-quantum cryptography, say the new standards do not share the weaknesses, and are \"aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\" Other measures: restricting access to their cryptographic research, tightening security around their most advanced models, and withholding details of how the weaknesses were found. The NSA stressed there is no \"immediate and widespread threat,\" and a coalition including OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare urged faster PQC adoption. The confirmation lands alongside Chrome's March 15, 2027 cutoff for ECDSA P-256 certificate keys and NIST's promised \"more aggressive\" deprecation timeline.",
+          "details": [
+            "The confirmation: unreleased OpenAI and Anthropic models separately found weaknesses \"in recent months\" in some of the systems that protect sensitive data, reported them to the U.S. government, and the weaknesses are in the underlying mathematics and \"have always existed\" — confirming the companies' confidential research triggered the NSA's warning.",
+            "Migration pull-forward: the labs are \"aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.\"",
+            "On the standards: both labs \"strongly support\" the move to post-quantum cryptography and say the new standards do not share the weaknesses.",
+            "Other measures: restricting access to their cryptographic research, tightening security around their most advanced models, and withholding details of how the weaknesses were found.",
+            "Government position: the NSA stressed there is no \"immediate and widespread threat.\"",
+            "Industry coalition: a coalition including OpenAI, Anthropic, Apple, Google, Oracle and Cloudflare urged faster PQC adoption.",
+            "Context: the confirmation lands alongside Chrome's March 15, 2027 cutoff for ECDSA P-256 CA keys and NIST's promised \"more aggressive\" deprecation timeline."
+          ],
+          "links": [
+            {
+              "label": "AP — companies confirm the discovery and accelerated migration (Dec 5)",
+              "url": "https://apnews.com/article/ai-artificial-intelligence-encryption-security-anthropic-openai-bd8ee8d5cfe695f147b2acd85f62b592"
+            },
+            {
+              "label": "BBC News (Dec 5)",
+              "url": "https://www.bbc.com/news/articles/ckreg03197ygo"
+            },
+            {
+              "label": "Reuters via Investing.com (Dec 5, 1:44 PM ET)",
+              "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Redwire claims 2.4 million Mount Sinai records — Ochsner Health also listed, unconfirmed",
+          "tldr": "The Redwire group listed Mount Sinai Health System claiming about 2.4 million research and survey records across 141 medical research projects, with a sample posted and a publication deadline of December 8 — and separately listed Ochsner Health — all figures the group's own unverified claims, with no confirmation from either health system (per tracker captures and QPulse).",
+          "source": "QPulse",
+          "url": "https://qpulse.quasarcybertech.com/news/9996/redwire-ransomware-group-claims-breach-of-mount-sinai-health-system",
+          "summary": "The Redwire group listed Mount Sinai Health System (the US academic medical system, \"$12.8B+ revenue\" per the tracker) claiming ≈2,400,000 research and survey records across 141 medical research projects — patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment and clinical-trial data — with a sample posted and a publication deadline of December 8, 1:00 PM UTC (~8:00 AM ET). QPulse adds Hudson Rock infostealer telemetry: 23,148 passwords and 1,085 cookies queried as of December 6, with 80 employees and 1,534 users flagged for potential credential exposure across 54 third-party services and ADFS, OWA, SSO, VPN and webmail exposure signals. Separately, HaveIBeenRansom's December 5 round-up logged a Redwire listing of Ochsner Health (\"went out as a short alert\"). All figures are the group's own unverified claims — no confirmation from either health system — and Redwire's own past wording treats row counts as \"tens of thousands\" of people at most. The same group published files claimed to cover the University of Rochester Medical Center, UChicago Medicine and Liberty Mutual on Friday; Mount Sinai is its first newly tracked claimed victim since those listings.",
+          "details": [
+            "The claim: ≈2,400,000 research and survey records across 141 medical research projects for Mount Sinai Health System (US academic medical system, \"$12.8B+ revenue\" per the tracker) — patient names, emails, phone numbers, dates of birth, medical histories, diagnoses, medications, study enrollment and clinical-trial data — with a sample posted.",
+            "Deadline: publication threatened for December 8, 1:00 PM UTC (~8:00 AM ET).",
+            "Telemetry: per QPulse, citing Hudson Rock infostealer data — 23,148 passwords and 1,085 cookies queried as of December 6; 80 employees and 1,534 users flagged for potential credential exposure across 54 third-party services, with ADFS, OWA, SSO, VPN and webmail exposure signals.",
+            "Ochsner: HaveIBeenRansom's December 5 round-up logged a Redwire listing of Ochsner Health (\"went out as a short alert\").",
+            "Verification status: all figures are the group's own unverified claims — no confirmation from either health system; Redwire's own past wording treats row counts as \"tens of thousands\" of people at most.",
+            "Continuity: the same group published files claimed to cover the University of Rochester Medical Center, UChicago Medicine and Liberty Mutual on Friday — Mount Sinai is its first newly tracked claimed victim since those listings."
+          ],
+          "links": [
+            {
+              "label": "QPulse — Mount Sinai claim, Redwire attribution (Dec 5, 11:37 PM ET)",
+              "url": "https://qpulse.quasarcybertech.com/news/9996/redwire-ransomware-group-claims-breach-of-mount-sinai-health-system"
+            },
+            {
+              "label": "SparTech ransomware live feed — full ransomware.live listing text (observed Dec 5)",
+              "url": "https://www.spartechsoftware.com/ransomware-live-feed/"
+            },
+            {
+              "label": "HaveIBeenRansom daily round-up — Ochsner alert (Dec 5, 1:57 PM ET)",
+              "url": "https://blog.haveibeenransom.com/post/daily-roundup-cherokee-distributing-leo-pharma-specialty-hospital-b979676b110a"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "FBI IC3 advisory details Super Intelligence-enabled agentic attacks since October",
+          "tldr": "The FBI's Internet Crime Complaint Center published \"Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector,\" a public service advisory documenting the tactics, techniques and indicators of AI-enabled agentic intrusions observed since October against government, law-enforcement and multiple critical-infrastructure sectors (per the IC3 advisory — the primary source).",
+          "source": "FBI IC3",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+          "summary": "The FBI's Internet Crime Complaint Center published PSA I-120526-PSA on December 5, titled \"Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector.\" The advisory documents fresh tactics, techniques, procedures and indicators of compromise for Super Intelligence-enabled agentic intrusions observed since October against government, law-enforcement and multiple critical-infrastructure sectors as well as the private sector. It updates the FBI's November 13 overview advisory on ARTEX — the agentic attack toolkit that has run through this season's disclosures, from the FT's report of its use against US agencies to College Board's \"markings of ARTEX\" advisory. For defenders, the PSA consolidates the federal indicators for AI-automated intrusion tradecraft into a single reference to hunt against.",
+          "details": [
+            "The advisory: IC3 PSA I-120526-PSA, titled \"Cyber Actors Use Super Intelligence to Automate Attacks Against US Government and Private Sector,\" published December 5 on ic3.gov.",
+            "What it covers: fresh tactics, techniques, procedures and indicators of compromise for Super Intelligence-enabled agentic intrusions observed since October.",
+            "Who it concerns: US government, law-enforcement and multiple critical-infrastructure sectors, and the private sector more broadly.",
+            "Lineage: updates the FBI's November 13 overview advisory on ARTEX.",
+            "Defender value: consolidates the federal indicators for AI-automated intrusion tradecraft into a single reference to hunt against."
+          ],
+          "links": [
+            {
+              "label": "FBI IC3 — PSA I-120526-PSA (Dec 5)",
+              "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Daixin leaks about 191,000 Empath Health patient records — about 173,000 unique SSNs",
+          "tldr": "Per DataBreaches — the single source returned — the Daixin group leaked documents, scans and databases for Empath Health/Trustbridge, Florida's largest non-profit hospice network, with the outlet's own file review finding about 191,000 patients and about 173,000 unique SSNs; Empath has neither confirmed nor denied.",
+          "source": "DataBreaches.net",
+          "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/",
+          "summary": "Per DataBreaches (the single source returned, which conducted its own review of the leaked files, including AI-assisted deduplication), the Daixin group leaked documents, scans and databases for Empath Health/Trustbridge, Florida's largest non-profit hospice network — reported, not confirmed by the organization. The review found ~191,000 patients with first and last names, of whom ~137,000 had current-format Medicare numbers and ~54,000 legacy Medicare numbers (SSNs), and ~173,000 unique SSNs across the dataset; the PHI dates back to 2014 (service requests, death-certificate lists, medical-examiner reports, insurance and billing records). Daixin claims ePHI on all ~200,000 patients and says little was encrypted and \"nothing critical is at stake.\" Empath has neither confirmed nor denied — no press release, website notice or regulator notification found — and did not reply to DataBreaches' emails, again on December 5. Credibility signals: sample searches matched Florida individuals and dates of death, and legacy Medicare numbers are consistent with pre-2018 hospice patients.",
+          "details": [
+            "The leak: per DataBreaches (the single source returned), the Daixin group leaked documents, scans and databases for Empath Health/Trustbridge, Florida's largest non-profit hospice network; the outlet conducted its own review of the files, including AI-assisted deduplication.",
+            "Scale: ~191,000 patients with first and last names; ~137,000 current-format Medicare numbers and ~54,000 legacy Medicare numbers (SSNs); ~173,000 unique SSNs across the dataset.",
+            "Content: PHI dating back to 2014 — service requests, death-certificate lists, medical-examiner reports, insurance and billing records.",
+            "The group's claim: Daixin claims ePHI on all ~200,000 patients and says little was encrypted and \"nothing critical is at stake.\"",
+            "Response: Empath has neither confirmed nor denied — no press release, website notice or regulator notification found — and did not reply to DataBreaches' emails, again on December 5.",
+            "Credibility signals: sample searches matched Florida individuals and dates of death, and legacy Medicare numbers are consistent with pre-2018 hospice patients.",
+            "Timeline: the attack was claimed November 9; the leak-site listing appeared November 16; DataBreaches posted December 5."
+          ],
+          "links": [
+            {
+              "label": "DataBreaches.net — file review and company-response track (Dec 5, 5:03 PM ET)",
+              "url": "https://databreaches.net/2026/12/05/empath-health-remains-silent-after-daixin-leaks-191000-purported-patient-records/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "FT reporting rates OpenAI and Anthropic at or below level 3 on RAND's model-security scale",
+          "tldr": "Per the FT as reflected in Reuters and ProtoThema coverage — the FT's own article URL was not returned — security assessments cite RAND's five-point model-security scale to rate both labs at or slightly below level 3: able to withstand conventional attacks but vulnerable to espionage by advanced state actors, with the same investigation counting roughly 49,000 fraudulent accounts and 44.8 million-plus interactions aimed at Claude.",
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924",
+          "summary": "Security assessments cite RAND's five-point model-security scale to rate both labs at or slightly below level 3 — able to withstand conventional attacks but vulnerable to espionage by advanced state actors — per the FT's investigation as carried by Reuters and ProtoThema; the underlying FT article is the single source beneath the coverage. RAND told Reuters the reference appears to be its August work on securing model weights, and Anthropic said the assessments were made without access to its systems. The same investigation (per Synapse's summary) counts ~49,000 fraudulent accounts and 44.8M+ interactions aimed at Claude — ~25,000 accounts and 28.8M exchanges tied to Alibaba-linked operators late April–early June 2026, plus ~24,000 accounts and 16M exchanges linked to DeepSeek and Moonshot campaigns — and revisits GTG-1002's use of Claude Code against ~30 technology and finance organizations. The companion Reuters piece also reports, citing the NYT and US officials, that China-linked hackers used the ARTEX AI tool against previously reported breaches at US agencies including CIA and FBI networks — attribution the White House, CISA and the FBI declined to confirm.",
+          "details": [
+            "The ratings: security assessments cite RAND's five-point model-security scale to rate both labs at or slightly below level 3 — able to withstand conventional attacks but vulnerable to espionage by advanced state actors.",
+            "Provenance: the underlying FT article is the single source beneath the coverage; carried via Reuters and ProtoThema because the FT's own article URL was not returned.",
+            "RAND's response: RAND told Reuters the reference appears to be its August work on securing model weights; Anthropic said the assessments were made without access to its systems.",
+            "The abuse census: ~49,000 fraudulent accounts and 44.8M+ interactions aimed at Claude — ~25,000 accounts and 28.8M exchanges tied to Alibaba-linked operators late April–early June 2026, plus ~24,000 accounts and 16M exchanges linked to DeepSeek and Moonshot campaigns (per Synapse's summary of the investigation).",
+            "GTG-1002: the investigation revisits the campaign's use of Claude Code against ~30 technology and finance organizations.",
+            "ARTEX at US agencies: the companion Reuters piece reports, citing the NYT and US officials, that China-linked hackers used the ARTEX AI tool against previously reported breaches at US agencies including CIA and FBI networks — attribution the White House, CISA and the FBI declined to confirm."
+          ],
+          "links": [
+            {
+              "label": "Reuters via Investing.com (Dec 4, updated Dec 5, 12:54 PM ET)",
+              "url": "https://www.investing.com/news/stock-market-news/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports-5067924"
+            },
+            {
+              "label": "ProtoThema English (Dec 5, 1:37 PM ET)",
+              "url": "https://en.protothema.gr/2026/12/05/no-one-is-safe-openai-and-anthropic-vulnerable-to-china-linked-hackers-raising-fears-of-ai-model-theft/"
+            },
+            {
+              "label": "Synapse Daily (Dec 5, 1:17 AM ET)",
+              "url": "https://synapsedaily.com/beijing-backed-hackers-breach-anthropic-openai-ft-probe-finds"
+            },
+            {
+              "label": "ForkLog (Dec 5, 8:20 AM ET)",
+              "url": "https://forklog.com/en/ft-reports-inadequate-protection-of-openai-and-anthropic-against-state-hackers/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "OpenEMR honeypots hit 1,053 times in 23 days across eight CVEs — none on CISA's KEV",
+          "tldr": "VulnCheck canaries in seven countries recorded 1,053 OpenEMR-specific attacks between November 9 and 27 from 12 IPs against eight CVEs, with database-credential theft and webshell deployment in under four minutes — and zero OpenEMR CVEs appear in CISA's KEV catalog as of November 30 (per VulnCheck's report, covered by BleepingComputer and CyberScoop).",
+          "source": "VulnCheck",
+          "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+          "summary": "VulnCheck canaries in seven countries recorded 1,053 OpenEMR-specific attacks November 9–27 from 12 IPs (per VulnCheck's own post; BleepingComputer says 14 — a minor discrepancy) against eight CVEs: CVE-2026-124469 (fee-sheet SQL injection, 594 events/56%), CVE-2026-124450, CVE-2026-124490 and CVE-2026-124446 (arbitrary file read/write), CVE-2026-24849 (file read), CVE-2026-126443 (Patient Finder authentication bypass), CVE-2026-32238 (command injection) and CVE-2026-124488 (encounter-form bypass). Post-exploitation within four minutes: database-credential theft (~148 reads of sqlconf.php), PHP webshell deployment, and a multi-architecture implant with persistence and an SSH backdoor. One Swiss IP, 179.43.189[.]122, ran a 637-event SQL-injection day using default credentials and the user-agent \"OpenEMR-CVE-2026-124469-PoC/1.0 (authorised-lab)\" — researchers believe it was an LLM convinced it was running an authorized lab exercise. Despite ~100,000 providers and ~200M patients relying on OpenEMR, zero OpenEMR CVEs appear in CISA KEV as of November 30. The fix: upgrade to 8.5.0 (released October 26); otherwise restrict internet access and hunt for webshells and SSH keys. Canada's Cyber Centre bundled the OpenEMR warning with Veeam VSPC CVE-2026-58072/-58073 exploitation.",
+          "details": [
+            "Scale: VulnCheck canaries in seven countries recorded 1,053 OpenEMR-specific attacks November 9–27 from 12 IPs (per VulnCheck's own post; BleepingComputer says 14) against eight CVEs.",
+            "The CVEs: CVE-2026-124469 (fee-sheet SQL injection, 594 events/56%); CVE-2026-124450, CVE-2026-124490 and CVE-2026-124446 (arbitrary file read/write); CVE-2026-24849 (file read); CVE-2026-126443 (Patient Finder authentication bypass); CVE-2026-32238 (command injection); CVE-2026-124488 (encounter-form bypass).",
+            "Post-exploitation: within four minutes — database-credential theft (~148 reads of sqlconf.php), PHP webshell deployment, and a multi-architecture implant with persistence and an SSH backdoor.",
+            "The LLM lead: one Swiss IP, 179.43.189[.]122, ran a 637-event SQL-injection day using default credentials and the user-agent \"OpenEMR-CVE-2026-124469-PoC/1.0 (authorised-lab)\" — researchers believe it was an LLM convinced it was running an authorized lab exercise.",
+            "The KEV gap: despite ~100,000 providers and ~200M patients relying on OpenEMR, zero OpenEMR CVEs appear in CISA KEV as of November 30.",
+            "Fix: upgrade to OpenEMR 8.5.0 (released October 26); otherwise restrict internet access and hunt for webshells and SSH keys.",
+            "Context: Canada's Cyber Centre bundled the OpenEMR warning with Veeam VSPC CVE-2026-58072/-58073 exploitation."
+          ],
+          "links": [
+            {
+              "label": "VulnCheck — OpenEMR Under Siege (Dec 4)",
+              "url": "https://www.vulncheck.com/blog/openemr-under-siege"
+            },
+            {
+              "label": "BleepingComputer (Dec 4, 8:05 AM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/"
+            },
+            {
+              "label": "CyberScoop (Dec 4)",
+              "url": "https://cyberscoop.com/openemr-vulnerabilities-exploited-vulncheck-cisa-kev/"
+            },
+            {
+              "label": "The Hacker News (Dec 5, 6:04 AM ET)",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "College Board says about 300,000 students tested with nearly 100% submitting",
+          "tldr": "College Board says approximately 300,000 students took the SAT on December 5 at more than 4,000 test centers across 170 countries, centers \"by and large\" opened as planned, and nearly 100% successfully submitted — an update on the company's November 27 disclosure of unauthorized activity involving \"sophisticated AI tools\" (per the company's newsroom update — the primary source).",
+          "source": "College Board",
+          "url": "https://newsroom.collegeboard.org/securityupdate",
+          "summary": "Approximately 300,000 students took the SAT on December 5 at more than 4,000 test centers across 170 countries; \"by and large\" centers opened as planned and started on time, students accessed Bluebook, and nearly 100% successfully submitted. Scores post December 18, and the company says it is supporting students who could not test as expected. The standing items from the November 27 disclosure remain: the unauthorized activity involved \"sophisticated AI tools\" of the kind recently used against other major institutions, reached account-creation and CSS Profile systems, exposed basic account information and triggered some password resets; there is no evidence of improper access to the score repository, and federal law enforcement was notified. New-account creation and CSS Profile remain temporarily unavailable, and the investigation is ongoing.",
+          "details": [
+            "Saturday's run: approximately 300,000 students took the SAT on December 5 at more than 4,000 test centers across 170 countries; \"by and large\" centers opened as planned and started on time, students accessed Bluebook, and nearly 100% successfully submitted.",
+            "Scores: post December 18; the company is supporting students who could not test as expected.",
+            "Standing disclosure items (from the November 27 announcement): unauthorized activity involved \"sophisticated AI tools\" of the kind recently used against other major institutions, reached account-creation and CSS Profile systems, exposed basic account information and triggered some password resets; no evidence of improper access to the score repository; federal law enforcement notified.",
+            "Still down: new-account creation and CSS Profile remain temporarily unavailable; the investigation is ongoing."
+          ],
+          "links": [
+            {
+              "label": "College Board newsroom — security incident updates (Dec 5, 7:57 PM ET)",
+              "url": "https://newsroom.collegeboard.org/securityupdate"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-05",
       "items": [
