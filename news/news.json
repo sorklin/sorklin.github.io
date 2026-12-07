@@ -1,7 +1,180 @@
 {
   "version": 3,
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "days": [
+    {
+      "date": "2026-12-07",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "22",
+              "name": "Utilities"
+            },
+            {
+              "code": "21",
+              "name": "Mining"
+            }
+          ],
+          "title": "CISA KEV deadline day — Azure API Management CVE-2026-139934 (CVSS 9.8) and two PingIDM flaws due today; Acronis Dec 17",
+          "tldr": "CISA added three critical flaws to its KEV catalog on December 4 with a December 7 federal remediation deadline — CVE-2026-139934 (CVSS 9.8) in Azure API Management Classic tiers and two Ping Identity PingIDM flaws — after Microsoft silently mitigated the APIM flaw on November 19 following exploitation against Norwegian energy companies including Equinor and Skagerak Energi; an exploited Acronis backup-plugin flaw (CVE-2026-87887) joined the catalog with a December 17 deadline (per BleepingComputer, SecurityWeek and SC Media).",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+          "summary": "CISA added three critical flaws to the Known Exploited Vulnerabilities catalog on December 4 with a December 7 remediation deadline under BOD 22-01, directing BOD 26-04 forensic triage for the new entries. The headline entry is CVE-2026-139934 (CVSS 9.8) — incorrect authorization in Azure API Management Classic tiers letting an unauthenticated remote attacker perform administrative operations \"including secrets management\": secrets in Named Values, identity-provider and OIDC client secrets, subscription keys, and direct-management-API tokens. Microsoft silently mitigated the flaw on November 19 after exploitation against Norwegian energy companies including Equinor and Skagerak Energi (per Norway's NSM), publicly assigned the CVE only on December 3, and advises rotating all APIM/Key Vault secrets not already rotated after the November Service Health notices (Tracking ID MZK9-GH0). Public analysis from Storebrand's Anders Kristiansen, per SecurityWeek, points at the retired, Entra-ID-bypassing direct Management API endpoint whose calls skip ARM Activity Log. The two Ping Identity PingIDM flaws — CVE-2026-80325 (CVSS ~9.3–9.9, authenticated arbitrary script execution via policy-object validation) and CVE-2026-80326 (CVSS ~8.8–9.3, field-level ACL bypass on copied managed objects) — affect 7.5.x/8.0.x/8.1.x, and per CyberWorldOps installations upgraded to 8.1.2/8.0.3/7.5.4 still need a configuration change: the version number alone is not remediation. Also added last week: Acronis CVE-2026-87887 (CVSS 7.5, improper-authorization information disclosure) in the Backup plugin for cPanel & WHM (before 1.9.3.1031 — 1.9.4 users are told to downgrade — and the Plesk extension before 1.8.12.659), exploited in limited, targeted attacks on cPanel/WHM deployments, with a federal deadline of December 17.",
+          "details": [
+            "The additions: CISA added CVE-2026-139934 (Azure API Management) and PingIDM CVE-2026-80325 and CVE-2026-80326 to the KEV catalog on December 4, with a federal remediation deadline of December 7 under BOD 22-01; CISA directs BOD 26-04 forensic triage for the new entries.",
+            "The APIM flaw: CVSS 9.8, incorrect authorization in Azure API Management Classic tiers letting an unauthenticated remote attacker perform administrative operations \"including secrets management\" — secrets in Named Values, identity-provider and OIDC client secrets, subscription keys, and direct-management-API tokens.",
+            "The exploitation: Microsoft silently mitigated the flaw on November 19 after attacks on Norwegian energy companies including Equinor and Skagerak Energi (per Norway's NSM); the CVE was publicly assigned only on December 3.",
+            "What Microsoft advises: rotate all APIM/Key Vault secrets not already rotated after the November Service Health notices (Tracking ID MZK9-GH0).",
+            "Public analysis: Storebrand's Anders Kristiansen, per SecurityWeek, points at the retired, Entra-ID-bypassing direct Management API endpoint whose calls skip ARM Activity Log.",
+            "The PingIDM flaws: CVE-2026-80325 (CVSS ~9.3–9.9, authenticated arbitrary script execution via policy-object validation) and CVE-2026-80326 (CVSS ~8.8–9.3, field-level ACL bypass on copied managed objects), affecting 7.5.x/8.0.x/8.1.x; per CyberWorldOps, installations upgraded to 8.1.2/8.0.3/7.5.4 still need a configuration change — the version number alone is not remediation.",
+            "Also KEV'd last week: Acronis CVE-2026-87887 (CVSS 7.5, improper-authorization information disclosure) in the Backup plugin for cPanel & WHM (before 1.9.3.1031 — 1.9.4 users are told to downgrade) and the Plesk extension (before 1.8.12.659) — exploited in limited, targeted attacks on cPanel/WHM deployments (per Root2Sec and Daily CISO); federal deadline December 17. Help Net Security's underlying piece URL was not returned.",
+            "Ransomware flag: none of the six November 30–December 6 KEV additions is flagged ransomware-associated (per CyberWorldOps' weekly table — an AI-generated source)."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — CISA warns of actively exploited Microsoft Azure vulnerability (Dec 7, 4:34 AM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/"
+            },
+            {
+              "label": "SecurityWeek — CISA Adds Exploited Azure API Management Vulnerability to KEV (Dec 7, 6:03 AM ET)",
+              "url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/"
+            },
+            {
+              "label": "SC Media — CISA adds Microsoft Azure and Ping Identity flaws to KEV (Dec 6)",
+              "url": "https://www.scworld.com/brief/cisa-adds-microsoft-azure-and-ping-identity-flaws-to-known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "Root2Sec — Acronis Backup KEV addition (Dec 5, 8:01 PM ET)",
+              "url": "https://root2sec.com/cves/u-s-cisa-adds-acronis-backup-flaw-to-its-known-exploited-vulnerabilities-catalog/"
+            },
+            {
+              "label": "CyberWorldOps — 6 new KEV entries Nov 30–Dec 6 (Dec 7, 2:07 AM ET; AI-generated)",
+              "url": "https://cyberworldops.eu/en/exploited-vulnerabilities-this-week-6-new-cisa-kev-entries-nov-30dec-6"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Woolworths — data on 10.3 million customers listed for $100,000–$200,000, unverified by the company",
+          "tldr": "The personal data of 10.3 million Woolworths customers is being advertised for sale on a dark-web forum by a user named \"KrimCo\" for US$100,000–$200,000, three days after the retailer disclosed to the ASX that criminals accessed a 14-million-record Everyday Rewards customer database — the company says a sample of claimed customer data has appeared online and that the data has not been verified (per ABC News, Reuters and Australian outlets).",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870",
+          "summary": "The multi-source reporting — ABC first, then Reuters, Nine and AAP — says the personal data of 10.3 million Woolworths customers is being advertised for sale on a dark-web forum by a user named \"KrimCo\" for US$100,000–$200,000 (A$152,000–304,000); per Brisbane Times the ad seeks \"1xx,xxx–2xx,xxx\" buyers, claims the original file was 93 GB compressed, and pairs emails with phone numbers for the 10.3 million users — \"one of the worst data breaches to happen to Australia\" in a country of just under 28 million. Woolworths Group disclosed to the ASX on Friday December 4 that cyber criminals gained unauthorized access overnight to a database of 14 million Everyday Rewards customers — stolen data per the company: first/last names, dates of birth, addresses, emails, phone numbers and Rewards card numbers, with no credit-card information, bank details, passwords, transaction history or government-ID documents; New Zealand and business customers are unaffected, and no ransom demand had been received (CEO Amanda Bardwell, Friday). On the listing itself, the company says its investigation \"identified that a sample of data claimed to relate to our customers has been published online. The data has not been verified\" — Bardwell's late-night customer email says the company established \"certain customer data had been stolen following unauthorised external access,\" that the database \"has now been contained and will remain offline\" while it works with government agencies and external cybersecurity experts, and that she has ruled out paying a ransom (per Canberra Times/AAP). Customers remain logged out of Rewards accounts (\"Server error. Unable to load Rewards\"), the app and website stay restricted as a precaution — gift cards cannot be viewed or redeemed in-app and \"Bank for Christmas\" reward dollars are unusable until restoration — while in-store and online shopping continue. NSB Cyber's Evan Vougdis told ABC the post \"does appear to be a legitimate sale\" — it has a backstory, file tree, sample and price, and KrimCo has prior sales — while Rapid7's Christian Beek and Huntress's Justin Allen warn the no-passwords dataset is still \"a scammer's starter kit.\" The company has not said how many of the 14 million records were taken, and Cybersecurity Minister Tony Burke was contacted for comment.",
+          "details": [
+            "The listing: a dark-web forum user named \"KrimCo\" advertises personal data of 10.3 million Woolworths customers for US$100,000–$200,000 (A$152,000–304,000), claiming the records pair emails with phone numbers and the original file was 93 GB compressed; per Brisbane Times the ad seeks \"1xx,xxx–2xx,xxx\" buyers. All listing claims are unverified — the company says the published data \"has not been verified.\"",
+            "The disclosure: Woolworths Group told the ASX on Friday December 4 that cyber criminals gained unauthorized access overnight to a database of 14 million Everyday Rewards customers.",
+            "The stolen data (per the company): first/last names, dates of birth, addresses, emails, phone numbers and Rewards card numbers — no credit-card information, bank details, passwords, transaction history or government-ID documents; New Zealand and business customers are unaffected; no ransom demand had been received (CEO Amanda Bardwell, Friday).",
+            "The company's position on the listing: its investigation \"identified that a sample of data claimed to relate to our customers has been published online. The data has not been verified\" (statement to Nine/Brisbane Times); Bardwell's late-night customer email says the company established \"certain customer data had been stolen following unauthorised external access,\" that the database \"has now been contained and will remain offline\" while it works with government agencies and external cybersecurity experts, and that she has ruled out paying a ransom (per Canberra Times/AAP).",
+            "Customer impact: Rewards accounts remain logged out (\"Server error. Unable to load Rewards\"); the app and website stay restricted as a precaution — gift cards cannot be viewed or redeemed in-app and \"Bank for Christmas\" reward dollars are unusable until restoration; in-store and online shopping continue.",
+            "Expert reads: NSB Cyber's Evan Vougdis told ABC the post \"does appear to be a legitimate sale\" — it has a backstory, file tree, sample and price, and KrimCo has prior sales; Rapid7's Christian Beek and Huntress's Justin Allen warn the no-passwords dataset is still \"a scammer's starter kit.\"",
+            "Open questions: the company has not said how many of the 14 million records were taken; Cybersecurity Minister Tony Burke was contacted for comment (Nine); the ad's framing — \"one of the worst data breaches to happen to Australia\" in a country of just under 28 million — is the seller's own claim."
+          ],
+          "links": [
+            {
+              "label": "ABC News — Hackers advertise personal data of 10.3 million Woolworths customers on dark web (Dec 6, 6:49 PM ET, updated 11:17 PM ET)",
+              "url": "https://www.abc.net.au/news/2026-12-07/woolworths-hack-customer-data-on-dark-web/107468870"
+            },
+            {
+              "label": "Reuters via StreetInsider — Woolworths says customer data sample published online (Dec 6, 8:46 PM ET)",
+              "url": "https://www.streetinsider.com/Reuters/Australias+Woolworths+says+customer+data+sample+published+online+after+cyber+attack/27441156.html"
+            },
+            {
+              "label": "Brisbane Times — Woolworths customer data allegedly published in dark web ad after hack (Dec 6, 8:56 PM ET)",
+              "url": "https://www.brisbanetimes.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html"
+            },
+            {
+              "label": "news.com.au — Cyber criminals leak stolen Woolworths customer details (Dec 6, 8:57 PM ET)",
+              "url": "https://www.news.com.au/technology/online/hacking/cyber-criminals-leak-stolen-woolworths-customer-details-online-following-massive-database-hack/news-story/d7523284c961aa3a66184592c5cf2456"
+            },
+            {
+              "label": "Canberra Times/AAP — Woolworths warns customer details could be on dark web (Dec 6, 8:43 PM ET)",
+              "url": "https://www.canberratimes.com.au/story/9404493/woolworths-warns-customer-details-could-be-on-dark-web/"
+            },
+            {
+              "label": "Nine.com.au (Dec 6, 8:41 PM ET)",
+              "url": "https://www.nine.com.au/business-news/woolworths-hack-data-sale-dark-web-20261207-p61keh.html"
+            },
+            {
+              "label": "Sydney Morning Herald (Dec 7, 2:32 AM ET)",
+              "url": "https://www.smh.com.au/national/data-of-millions-of-woolworths-customers-on-the-dark-web-20261207-p61kj6.html"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "NSA weighs restrictions on AI-powered cryptography research; Google, OpenAI and Anthropic paused such work",
+          "tldr": "Per Reuters — the single source beneath the report, carried via CNBC — the NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies: US government-issued security clearances for sensitive cryptography work, limits on commercial AI users' ability to find weaknesses in cryptographic algorithms, and an NSA \"first look\" at significant findings in AI-backed code-breaking; Google, OpenAI and Anthropic have already paused such work at the agency's request.",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+          "summary": "Per Reuters, which cites two anonymous sources, the NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies amid concern over AI's ability to find weaknesses in the encryption underpinning the digital economy. The potential rules under discussion include US government-issued security clearances for sensitive cryptography work by AI-industry personnel, steps to limit commercial AI users' ability to find weaknesses in cryptographic algorithms, and an NSA first look at any significant findings in AI-backed code-breaking work. Google, OpenAI and Anthropic have already paused AI-powered cryptography research at the NSA's request — Google effectively stood its work down in November, and Anthropic has been in a holding pattern since October. Reuters could not determine whether the proposals would become formal requirements, how they would be imposed, which agency would police them, or how widely they would apply, and notes a clearance requirement would be a rare restriction on theoretical science. The report lands directly on the OpenAI and Anthropic joint statement carried Sunday — unreleased models found the encryption weaknesses, and post-quantum migrations are being pulled forward to the first half of 2027 — alongside the NSA's \"no immediate and widespread threat\" stance.",
+          "details": [
+            "The report: per Reuters, citing two anonymous sources and carried via CNBC — the single source beneath the report — the NSA is weighing sweeping restrictions on AI-powered cryptography research by AI companies.",
+            "The potential rules: US government-issued security clearances for sensitive cryptography work by AI-industry personnel; steps to limit commercial AI users' ability to find weaknesses in cryptographic algorithms; and an NSA first look at any significant findings in AI-backed code-breaking work.",
+            "Already paused: Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request — Google effectively stood its work down in November, and Anthropic has been in a holding pattern since October.",
+            "Open questions: Reuters could not determine whether the proposals would become formal requirements, how they would be imposed, which agency would police them, or how widely they would apply; it notes a clearance requirement would be a rare restriction on theoretical science.",
+            "Context: the report lands directly on the OpenAI and Anthropic joint statement (unreleased models found the crypto weaknesses; post-quantum migrations pulled to the first half of 2027) and the NSA's \"no immediate and widespread threat\" stance."
+          ],
+          "links": [
+            {
+              "label": "CNBC — Reuters wire: NSA is weighing restrictions on AI-powered cryptography work (Dec 6, 5:41 PM ET)",
+              "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Officials increasingly confident China-linked hackers used the ARTEX AI tool against CIA, FBI and USDA systems",
+          "tldr": "US officials are increasingly confident — though the attribution is not confirmed — that China-linked hackers are most likely behind several recent breaches of US government networks, including systems used by the CIA, the FBI's National Crime Information Center and a Department of Agriculture network, attacks that used the AI-powered pentest framework ARTEX (per the New York Times' reporting as carried by Reuters and The Next Web), while SpyCloud research concludes with high confidence that the Agriculture Department and Charter Communications are among the victims.",
+          "source": "FBI IC3",
+          "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+          "summary": "Per the New York Times' reporting by Dustin Volz, Julian E. Barnes and Glenn Thrush as carried by Reuters and The Next Web, US officials now believe China-linked hackers are most likely behind several recent breaches of US government networks — including systems used by the CIA, the FBI's National Crime Information Center and a Department of Agriculture network — attacks that used ARTEX, the AI-powered pentest framework. The framework has no model of its own; its developer pulled public code in October, but modified copies circulate per the FBI. Severity is unclear, and officials say AI likely enabled several intrusions in quick succession. SpyCloud shared research with the Times from a server the hackers appeared to rent, concluding with high confidence that victims include the Agriculture Department and Charter Communications — Charter declined comment. FBI Cyber Branch operations director Brett Leatherman said the ARTEX activity on federal networks looks similar to what industry is tracking, and the FBI has not directly attributed a critical-infrastructure attack to the tool (per Nextgov/FCW). China's embassy rejected the claims, while House Homeland Security ranking member Bennie Thompson called the attribution \"a call to action\" to rebuild CISA (per Reuters). The FBI's weekend PSA I-120526-PSA supplies the tradecraft layer — \"artex\" in user agents and file names, seconds-fast account creation with sequential markers, and spoofed \"authorized\"/\"security-scan\" agents.",
+          "details": [
+            "The attribution: US officials now believe China-linked hackers are most likely behind several recent breaches of US government networks — including systems used by the CIA, the FBI's National Crime Information Center and a Department of Agriculture network — per the New York Times (Dustin Volz, Julian E. Barnes, Glenn Thrush) as carried by Reuters/Yahoo and The Next Web; officials are increasingly confident, but the attribution is not confirmed.",
+            "The tool: the attacks used ARTEX, the AI-powered pentest framework — it has no model of its own; its developer pulled public code in October, but modified copies circulate (per the FBI). Severity is unclear; officials say AI likely enabled several intrusions in quick succession (Atlantic Council's Dakota Cary: China's services \"are often some of the first hackers to deploy\" a better tool).",
+            "SpyCloud's addition: research shared with the Times, drawn from a server the hackers appeared to rent, concludes with high confidence that victims include the Agriculture Department and Charter Communications (Charter declined comment).",
+            "The FBI's position: Cyber Branch operations director Brett Leatherman said the ARTEX activity on federal networks looks similar to what industry is tracking; the FBI has not directly attributed a critical-infrastructure attack to the tool (per Nextgov/FCW).",
+            "The tradecraft layer: the FBI's PSA I-120526-PSA (December 5) documents the TTPs and indicators — \"artex\" in user agents and file names, seconds-fast account creation with sequential markers, and spoofed \"authorized\"/\"security-scan\" agents — with Decipher's write-up tying the PSA to the Times' attribution.",
+            "Reactions: China's embassy (Liu Chang) rejected the claims; House Homeland Security ranking member Bennie Thompson called the attribution \"a call to action\" to rebuild CISA (per Reuters)."
+          ],
+          "links": [
+            {
+              "label": "The Next Web — China-linked hackers used AI tool Artex to breach US agencies, NYT reports (Dec 6, 10:59 AM ET)",
+              "url": "https://thenextweb.com/news/artex-hackers-china-cia-fbi-breaches-nyt"
+            },
+            {
+              "label": "Yahoo News — Reuters relay (Dec 6, 6:30 AM ET)",
+              "url": "https://finance.yahoo.com/technology/ai/articles/china-linked-hackers-suspected-using-113000170.html"
+            },
+            {
+              "label": "Decipher — FBI warns of AI-driven cyberattacks using ARTEX framework (Dec 6, 7:50 PM ET)",
+              "url": "https://decipher.sc/2026/12/06/fbi-warns-of-ai-driven-cyberattacks-using-artex-framework/"
+            },
+            {
+              "label": "FBI IC3 — PSA I-120526-PSA (Dec 5)",
+              "url": "https://www.ic3.gov/PSA/2026/PSA261205"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-06",
       "items": [
