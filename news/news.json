@@ -1,7 +1,306 @@
 {
   "version": 3,
-  "updated": "2026-12-07",
+  "updated": "2026-12-08",
   "days": [
+    {
+      "date": "2026-12-08",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "CISA orders feds to mitigate an actively exploited Microsoft Exchange OWA zero-day (CVE-2026-145693) by Thursday",
+          "tldr": "CISA added the actively exploited Microsoft Exchange zero-day CVE-2026-145693 (CVSS 9.3) to its KEV catalog on Monday with a Thursday federal remediation deadline — a cross-site scripting flaw in Outlook Web Access that lets an unauthenticated attacker run JavaScript in a victim's browser session; no patch exists yet, so the only protection is the Exchange Emergency Mitigation Service re-enabling the same CSP-based mitigation Microsoft used for the June zero-day (per Microsoft's advisory and BleepingComputer).",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+          "summary": "Microsoft disclosed CVE-2026-145693 (CVSS 9.3) on Saturday December 6 and confirmed exploitation in its weekend advisory (\"Exploitation has been detected\"); CISA added it to the Known Exploited Vulnerabilities catalog on Monday December 7, setting the federal remediation deadline at Thursday, December 10 under BOD 26-04 with forensic-triage requirements, and urging all organizations to mitigate. The flaw is an improper-neutralization/cross-site scripting bug in Outlook Web Access on on-premises Exchange Server Subscription Edition and earlier (Exchange 2016/2019 are also affected but out of support; Exchange Online is not affected). An unauthenticated attacker can send a specially crafted email that, when opened in OWA under certain interaction conditions, executes attacker-controlled JavaScript in the victim's browser session — enough to read or send mail as that user; Microsoft has not detailed the extra conditions required. No security update exists yet — a permanent fix is coming with no date — so the immediate protection is the Exchange Emergency Mitigation Service (EEMS) re-enabling the same CSP-based mitigation Microsoft used for the June zero-day CVE-2026-42897; servers that still have the June mitigation in place are already protected. The catch: after the July update Microsoft told admins to remove that mitigation, and EEMS will not restore it where admins blocked it — those servers must check status or apply the EOMT script manually. Per BleepingComputer, CISA notes it has flagged 21 Exchange Server flaws as exploited in the wild over the last five years, 14 of them also abused by ransomware gangs.",
+          "details": [
+            "The flaw: improper-neutralization/cross-site scripting in Outlook Web Access on on-premises Exchange Server Subscription Edition and earlier; Exchange 2016/2019 are also affected but out of support, and Exchange Online is not affected; CVSS 9.3.",
+            "The attack: an unauthenticated attacker sends a specially crafted email that, when opened in OWA under certain interaction conditions, executes attacker-controlled JavaScript in the victim's browser session — enough to read or send mail as that user; Microsoft has not detailed the extra conditions required.",
+            "No patch yet: Microsoft says a permanent fix is coming with no date; the immediate protection is the Exchange Emergency Mitigation Service (EEMS) re-enabling the same CSP-based mitigation Microsoft used for the June zero-day CVE-2026-42897 — servers that still have the June mitigation in place are already protected.",
+            "The catch: after the July update Microsoft told admins to remove that mitigation, and EEMS will not restore it where admins blocked it — affected servers must check status (Get-ExchangeServer | Format-List Name,MitigationsApplied,MitigationsBlocked) or apply the EOMT script manually (air-gapped environments use .\\EOMT.ps1 -CVE \"CVE-2026-42897\").",
+            "Known side effects: OWA's Print Calendar stops working, published calendars may return HTTP 500, and inline images may not appear; the mitigation does not protect OWA sessions opened in Internet Explorer or Edge's IE mode (no CSP support).",
+            "The deadline: CISA added the flaw to the KEV catalog on Monday December 7, setting the FCEB remediation deadline at Thursday, December 10 under BOD 26-04 with forensic-triage requirements, and urging all organizations to mitigate.",
+            "Context: per BleepingComputer, CISA notes it has flagged 21 Exchange Server flaws as exploited in the wild over the last five years, 14 of them also abused by ransomware gangs.",
+            "Status: a single-vendor advisory plus the CISA catalog — no independent attack reporting has been returned."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — security news, most complete write-up (Dec 8, 6:35 AM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/"
+            },
+            {
+              "label": "SecurityAffairs — KEV addition coverage (Dec 7, 2:07 PM ET)",
+              "url": "https://securityaffairs.com/204892/hacking/u-s-cisa-adds-microsoft-exchange-server-flaw-to-its-known-exploited-vulnerabilities-catalog.html"
+            },
+            {
+              "label": "CISA alert — KEV addition (Dec 7)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
+            },
+            {
+              "label": "DarkBase — KEV entry details (Dec 7)",
+              "url": "https://darkbase.cc/news/cisa-kev-1-actively-exploited-vulnerability-microsoft-exchange-server"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Redwire claims 8.3M records at URMC, UChicago Medicine and Mount Sinai, lists Liberty Mutual data",
+          "tldr": "The emerging extortion gang Redwire — which published ~2.1 million LifeStance patient records on December 1 — named new claimed victims on Monday: insurer Liberty Mutual and researchers at the University of Rochester Medical Center and University of Chicago Medicine, collectively 8.3 million claimed records across 894 projects, plus a threat to publish 2.4 million Mount Sinai research records unless a ransom is paid by Tuesday at 1:00 PM UTC; Liberty Mutual confirms a third-party vendor incident, class actions have been filed, and all leak-site figures remain the gang's own unverified listings (per BankInfoSecurity/ISMG and WXXI).",
+          "source": "BankInfoSecurity/ISMG",
+          "url": "https://www.bankinfosecurity.com/redwire-extortion-gang-claims-more-data-theft-victims-a-33631",
+          "summary": "Redwire, the emerging extortion gang that published ~2.1 million LifeStance patient records on December 1, named new claimed victims on Monday: insurer Liberty Mutual (47 GB compressed, allegedly 165,014 insurance project records with names, addresses, property details, conditions and claim information, plus 257,063 customer home photos); University of Rochester Medical Center (allegedly 3,421,361 research and survey records from 521 projects — patient names, emails, phones, dates of birth, medical histories, diagnoses, medications, study enrollment and clinical-trial data); University of Chicago Medicine (allegedly 2.5 million records from 232 projects); and a threat to publish 2.4 million Mount Sinai research records (141 projects) unless a ransom is paid by Tuesday at 1:00 PM UTC — collectively 8.3 million records across 894 projects at the three academic medical centers, with individual counts unclear. The confirmable layer is the victims' own statements: Liberty Mutual confirms a third-party incident — \"a situation affecting a third-party vendor used for photo submission in our mobile app's homeowners claims experience,\" limited to app photo submissions, with vendor access suspended and no operational impact; UChicago Medicine confirms it is aware and investigating, with no system disruption; URMC confirms \"suspicious activity involving a server that runs research-related software from a university with which we collaborate,\" secured with outside experts and law enforcement — and, per a federal lawsuit, initially said it knew of no unusual activity on its REDCap research system apart from a weeklong outage after a November 23 issue took the server offline. Federal and state class actions were filed Sunday and Friday–Monday by patients who received direct extortion emails (one at 11:15 PM Friday), and a university researcher initially characterized the matter as \"extortion spam\" (per the lawsuit). First Health Advisory's Andrew Mahler (per ISMG) says the group \"appears to be targeting third-party vendors in particular, with a focus on contact lists, research and survey data\" — and Redwire is also contacting patients directly. All victim and claim figures remain the gang's own unverified listings — no publication has been independently verified.",
+          "details": [
+            "The gang: Redwire, an emerging extortion group, published ~2.1 million LifeStance patient records on December 1 and named new claimed victims on Monday December 7.",
+            "The claims — all unverified gang listings: Liberty Mutual, 47 GB compressed, allegedly 165,014 insurance project records (names, addresses, property details, conditions, claim information) plus 257,063 customer home photos; URMC, allegedly 3,421,361 research and survey records from 521 projects (patient names, emails, phones, DOBs, medical histories, diagnoses, medications, study enrollment, clinical-trial data); UChicago Medicine, allegedly 2.5 million records from 232 projects; and a threatened publication of 2.4 million Mount Sinai research records (141 projects) unless a ransom is paid by Tuesday December 8 at 1:00 PM UTC.",
+            "The aggregate: collectively 8.3 million records across 894 projects at the three academic medical centers, with individual counts unclear.",
+            "Liberty Mutual's response: confirms a third-party incident — \"a situation affecting a third-party vendor used for photo submission in our mobile app's homeowners claims experience,\" limited to app photo submissions, with vendor access suspended and no operational impact.",
+            "UChicago Medicine's response: confirms it is aware and investigating, with no system disruption.",
+            "URMC's response: confirms \"suspicious activity involving a server that runs research-related software from a university with which we collaborate,\" secured with outside experts and law enforcement; per a federal lawsuit, URMC initially said it knew of no unusual activity on its REDCap research system apart from a weeklong outage after a November 23 issue took the REDCap server offline.",
+            "The lawsuits: federal and state class actions were filed Sunday and Friday–Monday by patients who received direct extortion emails (one at 11:15 PM Friday); a university researcher initially characterized the matter as \"extortion spam\" (per the lawsuit).",
+            "Expert read: First Health Advisory's Andrew Mahler (per ISMG): the group \"appears to be targeting third-party vendors in particular, with a focus on contact lists, research and survey data\"; Redwire is also contacting patients directly.",
+            "The hedge: victim and claim figures remain the gang's own unverified listings — no publication has been independently verified."
+          ],
+          "links": [
+            {
+              "label": "BankInfoSecurity/ISMG — health-data trade press with victim statements (Dec 7)",
+              "url": "https://www.bankinfosecurity.com/redwire-extortion-gang-claims-more-data-theft-victims-a-33631"
+            },
+            {
+              "label": "WXXI News — local reporting including the lawsuits and URMC's statement (Dec 7, 4:28 PM ET)",
+              "url": "https://www.wxxinews.org/local-news/2026-12-07/group-claims-massive-hack-release-of-urmc-patient-research-data"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Australia Post — hackers accessed about 5 million customer records and data on 335,000 current and former staff",
+          "tldr": "Australia Post says unknown criminals who broke into its website on Friday December 4 accessed data on about 5 million customers — sender and receiver details such as names, addresses and contact information — plus employment information for 335,000 current and former staff including dates of birth and contact details; the government-owned postal service says no banking, credit-card or identification-document data was involved and the incident is contained (per ABC News and the Sydney Morning Herald).",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284",
+          "summary": "The government-owned postal service says unknown criminals broke into its website and on Friday December 4 accessed data on ~5 million customers — sender and receiver details such as names, addresses and contact information — plus employment information for 335,000 current and former staff. Per an internal email seen by the ABC, the staff data included dates of birth, gender, work and personal emails, home addresses, phone numbers, and emergency contacts for some staff, and potentially salary information and superannuation funds; whether customers' records included the same sensitivity is unclear. Australia Post says there was \"no data relating to banking, credit card details, or identification documents,\" that the incident is contained and operations, products and services are unaffected, that the OAIC and other agencies have been notified, that affected customers and team members are being contacted \"as a priority,\" and that recipients are being warned about scams. The confirmation came Tuesday, with ABC News posting at 7:34 PM AEDT and the Sydney Morning Herald at 8:47 PM AEDT — a multi-source disclosure in which the figures are the company's own.",
+          "details": [
+            "The intrusion: unknown criminals broke into Australia Post's website and on Friday December 4 accessed data on ~5 million customers — sender and receiver details such as names, addresses and contact information.",
+            "The staff data: employment information for 335,000 current and former staff; per an internal email seen by the ABC, this included dates of birth, gender, work and personal emails, home addresses, phone numbers, and emergency contacts for some staff, and potentially salary information and superannuation funds.",
+            "The open question: whether customers' records included the same sensitivity as the staff data is unclear.",
+            "What the company says was not involved: \"no data relating to banking, credit card details, or identification documents.\"",
+            "The response: the incident is contained and operations, products and services are unaffected; the OAIC and other agencies have been notified; affected customers and team members are being contacted \"as a priority,\" and recipients are being warned about scams.",
+            "The sourcing: multi-source — ABC News (Dec 8, 7:34 PM AEDT) and Sydney Morning Herald/Fairfax (Dec 8, 8:47 PM AEDT); the figures are the company's own."
+          ],
+          "links": [
+            {
+              "label": "ABC News — national broadcaster, first confirmation (Dec 8)",
+              "url": "https://www.abc.net.au/news/2026-12-08/australia-post-hack-exposes-data-of-5-million-australians/107477284"
+            },
+            {
+              "label": "Sydney Morning Herald — Australia Post confirms hackers accessed 5 million customer records (Dec 8)",
+              "url": "https://www.smh.com.au/business/companies/australia-post-confirms-hackers-accessed-5-million-customer-records-20261208-p61kvg.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "NHN PAYCO says a cyberattack leaked personal data of some 5.7 million users and 360,000 merchants",
+          "tldr": "Per Yonhap — the single source returned — NHN PAYCO, the digital-wallet arm of Korea's NHN, says an unauthorized user installed malware that compromised a server and leaked personal data of ~5.7 million users and 360,000 affiliated merchants, including for some users resident registration numbers and ID photos; the company says key information was leaked in encrypted form and the encryption keys were not compromised.",
+          "source": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261208005352320",
+          "summary": "Per Yonhap — the single source returned, and per standing precedent Korean disclosures can repeat across affiliates for days, so this warrants verification — NHN PAYCO says an unauthorized user installed malware that compromised a server, leaking personal information of ~5.7 million users and 360,000 affiliated merchants: names, addresses, phone numbers, account numbers and nationalities, with some users' resident registration numbers and ID photos also compromised. The company says key information was leaked in encrypted form and the encryption keys were not compromised. PAYCO says it immediately blocked the compromised server, removed the malware and patched software vulnerabilities, reported the incident to financial authorities and the Personal Information Protection Commission, and is determining the exact circumstances and checking for additional damage — \"Safeguarding the valuable information that our customers have entrusted to us is our most fundamental responsibility... we deeply regret our failure to fulfill this responsibility.\" The breach was detected Sunday December 6 and reported Tuesday. No returned source links the PAYCO breach to the NHN Cloud Gwangju incident (story 8 below) — both are NHN-group disclosures inside 24 hours, and they should be treated as related only if a source confirms it.",
+          "details": [
+            "The disclosure: per Yonhap — the single source returned (Korean disclosures can repeat across affiliates for days; verify before treating as confirmed) — NHN PAYCO says an unauthorized user installed malware that compromised a server; the breach was detected Sunday December 6 and reported Tuesday December 8.",
+            "The leaked data: names, addresses, phone numbers, account numbers and nationalities of ~5.7 million users and 360,000 affiliated merchants, with some users' resident registration numbers and ID photos also compromised.",
+            "The company's hedge: key information was leaked in encrypted form and the encryption keys were not compromised.",
+            "The response: the compromised server was blocked immediately, the malware removed and software vulnerabilities patched; the incident was reported to financial authorities and the Personal Information Protection Commission; the company is determining the exact circumstances and checking for additional damage (\"Safeguarding the valuable information that our customers have entrusted to us is our most fundamental responsibility... we deeply regret our failure to fulfill this responsibility\").",
+            "No established link: no returned source connects the PAYCO breach to the NHN Cloud Gwangju incident (story 8) — both are NHN-group disclosures inside 24 hours; treat them as related only if a source confirms."
+          ],
+          "links": [
+            {
+              "label": "Yonhap News Agency — Korean wire (Dec 8; single source returned — verify before running)",
+              "url": "https://en.yna.co.kr/view/AEN20261208005352320"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Woolworths shuts down online shopping and Everyday Rewards after a second cyberattack within days",
+          "tldr": "Days after confirming a breach of its 14-million-record customer database, Woolworths Group says it detected potential unauthorized activity across additional systems and shut down online shopping and Everyday Rewards across Australia and New Zealand as a precaution — while in-store shopping continues and the company works with the Australian Signals Directorate and other agencies (per The Guardian and Reuters); hours later, Australia Post disclosed its own 5-million-record breach (story 3 above).",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack",
+          "summary": "Days after confirming a breach of its ~14-million-record Everyday Rewards customer database and the dark-web advertisement of a claimed 10.3-million-record customer sample that the company says remains unverified, Woolworths Group says it detected \"potential further unauthorised activity\" across additional systems and isolated them as a precaution: online shopping and Everyday Rewards are temporarily shut down for Woolworths Supermarkets in Australia and New Zealand, BIG W, and Milkrun; in-store shopping continues. CEO Amanda Bardwell apologised for \"the impacts of our difficult but necessary decision to shut down our online retail operations.\" The company has not specified which additional systems were affected, whether more customer data was accessed, or how long the outages will last, and is working with the Australian Signals Directorate, the National Office of Cyber Security, other agencies and external specialists. Shares fell 2.04% to A$40.87 — the lowest since November 5 — underperforming a rising ASX 200 (per Reuters). In its earlier Monday statements, the company said the dark-web sample remains \"unverified\" and the incident is now an \"active criminal investigation with the NSW Police Force-Cybercrime Squad\" alongside the ACSC.",
+          "details": [
+            "The new incident: days after confirming a breach of its ~14-million-record Everyday Rewards customer database and the dark-web advertisement of a claimed 10.3-million-record customer sample, Woolworths Group says it detected \"potential further unauthorised activity\" across additional systems and isolated them as a precaution.",
+            "The shutdown: online shopping and Everyday Rewards are temporarily shut down for Woolworths Supermarkets in Australia and New Zealand, BIG W, and Milkrun; in-store shopping continues.",
+            "The CEO: Amanda Bardwell apologised for \"the impacts of our difficult but necessary decision to shut down our online retail operations.\"",
+            "The unknowns: the company has not specified which additional systems were affected, whether more customer data was accessed, or how long the outages will last.",
+            "The agencies: the company is working with the Australian Signals Directorate, the National Office of Cyber Security, other agencies and external specialists.",
+            "The market reaction: shares fell 2.04% to A$40.87 — the lowest since November 5 — underperforming a rising ASX 200 (per Reuters).",
+            "The earlier Monday statements: the dark-web sample remains \"unverified\" per the company, and the incident is an \"active criminal investigation with the NSW Police Force-Cybercrime Squad\" alongside the ACSC."
+          ],
+          "links": [
+            {
+              "label": "The Guardian — report on the shutdown and second incident (Dec 8, 4:27 AM UTC)",
+              "url": "https://www.theguardian.com/business/2026/dec/08/woolworths-online-shopping-shut-down-across-australia-and-new-zealand-after-second-cyberattack"
+            },
+            {
+              "label": "Investing.com — relay of Reuters (Dec 7, 11:31 PM ET)",
+              "url": "https://www.investing.com/news/stock-market-news/woolworths-shuts-online-shopping-rewards-services-after-further-cyber-incident-5072471"
+            },
+            {
+              "label": "Mediaweek — Woolworths' \"unverified\" statement plus AFR/Cyber Daily context (Dec 7)",
+              "url": "https://www.mediaweek.com.au/unverified-woolworths-denies-hackers-advertised-personal-data-of-10-3-million-customers"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "CrowdStrike details an LLM-assisted hacking campaign against Apereo CAS — ~9,000 TOTP seeds taken from an insurer",
+          "tldr": "Per CrowdStrike's Counter Adversary Operations team, an unidentified actor used LLM assistance across three successive compromises of the open-source single-sign-on software Apereo CAS between October 4 and October 9, 2026 — hitting a US logistics company and two insurance companies, exfiltrating roughly 9,000 TOTP seeds from one insurer's Oracle MFA database, and moving at machine speed with \"no refusal or safety leakage\" observed.",
+          "source": "CyberScoop",
+          "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/",
+          "summary": "CrowdStrike observed an unidentified actor using LLM assistance across three successive compromises of Apereo CAS, the open-source single-sign-on platform, between October 4 and October 9, 2026 — each intrusion faster and more complex than the last, with commands issued at machine speed and \"no refusal or safety leakage\" observed. The likely initial vector was an unauthenticated Spring Expression Language injection in CAS (remote code execution matching CAS's September 8, 2026 disclosure; no CVE has been assigned, and CrowdStrike recommended one). The unnamed victims: a US-based logistics company; a multinational insurance company attacked October 5, from which the actor exfiltrated ~9,000 TOTP seeds from an Oracle MFA database plus Kerberos keytabs, SAML signing keys and OAuth/JWT material — enough to forge tokens and bypass MFA across CAS-federated systems; and a US insurance company attacked October 9, where in a single 74-minute session the actor reverse-engineered the firm's proprietary encryption class to decrypt stored credentials, pivoted into Active Directory, Kerberoasted six service accounts, extracted the LAPS password and exfiltrated a wildcard TLS certificate private key. A container-escape attempt using the Ubuntu 24.04 kernel LPE CVE-2026-52910 failed. Artifacts suggest a Turkish-speaking operator, but time-zone analysis cuts against it and CrowdStrike makes no formal attribution; it moderately assesses the operator likely used a custom version of the Chinese open-source model GLM rather than a frontier model (per CyberScoop). Follow-on activity was consistent with an initial access broker pre-positioning access for ransomware. This is a single vendor's research — CrowdStrike is the source for the whole campaign, with CyberScoop corroborating the report's contents.",
+          "details": [
+            "The campaign: CrowdStrike Counter Adversary Operations observed an unidentified actor using LLM assistance across three successive compromises of open-source SSO software Apereo CAS between October 4 and October 9, 2026 — each intrusion faster and more complex than the last, with commands issued at machine speed and \"no refusal or safety leakage\" observed.",
+            "The initial vector: likely an unauthenticated Spring Expression Language injection in CAS (remote code execution matching the September 8, 2026 CAS disclosure; no CVE assigned — CrowdStrike recommended one).",
+            "Victim 1: a US-based logistics company (unnamed).",
+            "Victim 2: a multinational insurance company, attacked October 5 — the actor exfiltrated ~9,000 TOTP seeds from an Oracle MFA database plus Kerberos keytabs, SAML signing keys and OAuth/JWT material, enough to forge tokens and bypass MFA across CAS-federated systems.",
+            "Victim 3: a US insurance company, attacked October 9 — in one 74-minute session the actor reverse-engineered the firm's proprietary encryption class to decrypt stored credentials, pivoted into Active Directory, Kerberoasted six service accounts, extracted the LAPS password, and exfiltrated a wildcard TLS certificate private key.",
+            "The failed escape: the actor attempted a container escape using the Ubuntu 24.04 kernel LPE CVE-2026-52910 (failed).",
+            "Attribution: artifacts suggest a Turkish-speaking operator, but time-zone analysis (activity Monday/Friday/Sunday outside Turkish business hours) cuts against it; CrowdStrike makes no formal attribution.",
+            "The model: CrowdStrike moderately assesses that the operator likely used a custom version of the Chinese open-source model GLM rather than a frontier model (per CyberScoop).",
+            "The follow-on: activity consistent with an initial access broker pre-positioning access for ransomware.",
+            "The hedge: a single vendor's research — CrowdStrike is the source for the whole campaign; CyberScoop corroborates the report's contents."
+          ],
+          "links": [
+            {
+              "label": "CyberScoop — exclusive coverage of the CrowdStrike report (Dec 7, 9:00 AM ET)",
+              "url": "https://cyberscoop.com/crowdstrike-apereo-hacks-open-source-ai-tools/"
+            },
+            {
+              "label": "CrowdStrike blog — full technical write-up (Dec 7)",
+              "url": "https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Hackers ran credential-stealing workflows across 12 HashiCorp repositories, likely stealing release-signing keys",
+          "tldr": "Per Aikido's report as carried by BleepingComputer, two HashiCorp GitHub bot accounts pushed malicious GitHub Actions workflows to 12 HashiCorp repositories on December 5, stealing CI/CD secrets and cloud identity tokens from at least six of them — including production and staging release keys and the credentials of HashiCorp's Signore signing service — so future signed releases should not be automatically trusted until credentials are rotated.",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+          "summary": "On December 5, two HashiCorp bot accounts — hc-github-team-secure-vault-core and hashibot-web — pushed branches with malicious GitHub Actions workflows and Go tests to 12 HashiCorp repositories, stealing CI/CD secrets and cloud identity tokens (per Aikido's report, carried by BleepingComputer and kyber.today). Aikido says credentials were exfiltrated from at least six repositories: HashiCorp Vault, Packer, the developer portal, and the Terraform providers for AWS, Google Cloud and Azure — including production and staging release keys, credentials for Signore (HashiCorp's signing service), an Artifactory token, a Terraform Registry synchronization token, multiple GitHub tokens, and a Vercel API token that could be used to alter download links and installation instructions on HashiCorp's developer site. The workflows masqueraded as routine doc-checking jobs, sent stolen secrets to external webhooks, and defeated GitHub's log masking by Base64/hex-encoding secrets before printing them in public job logs; most malicious branches were deleted and PRs closed shortly afterward. Aikido found no malicious code on any default branch, release branch, published release or the production website — but because release-signing credentials were taken, it warns future signed releases should not be automatically trusted, recommending pinning versions, suspending automatic upgrades, keeping Terraform lock files, and avoiding new installs until HashiCorp confirms rotation. HashiCorp/IBM had made no public statement as of BleepingComputer's write-up (comment requests went unanswered); kyber.today attributes pause-upgrades advice to HashiCorp citing advisory HCSEC-2026-64. HashiCorp — an IBM company since February 2025 — has 4,800+ customers including 85% of the Fortune 500.",
+          "details": [
+            "What happened: on December 5 two HashiCorp bot accounts — hc-github-team-secure-vault-core and hashibot-web — pushed branches with malicious GitHub Actions workflows and Go tests to 12 HashiCorp repositories, stealing CI/CD secrets and cloud identity tokens (per Aikido's report, carried by BleepingComputer and kyber.today).",
+            "What was exfiltrated (per Aikido, from at least six repositories): production and staging release keys, credentials for Signore (HashiCorp's signing service), an Artifactory token, a Terraform Registry synchronization token, multiple GitHub tokens — and a Vercel API token that could be used to alter download links and installation instructions on HashiCorp's developer site; the affected repositories include Vault, Packer, the developer portal, and the Terraform providers for AWS, Google Cloud and Azure.",
+            "The technique: the workflows masqueraded as routine doc-checking jobs, sent stolen secrets to external webhooks, and defeated GitHub's log masking by Base64/hex-encoding secrets before printing them in public job logs; most malicious branches were deleted and PRs closed shortly afterward.",
+            "Current safety: Aikido found no malicious code on any default branch, release branch, published release or the production website — but because release-signing credentials were taken, future signed releases should not be automatically trusted.",
+            "The advice: pin versions, suspend automatic upgrades, keep Terraform lock files, and avoid new installs until HashiCorp confirms rotation (Aikido); kyber.today (Dec 8) attributes pause-upgrades advice to HashiCorp citing advisory HCSEC-2026-64.",
+            "The gap: HashiCorp/IBM had made no public statement as of BleepingComputer's write-up (\"safety uncertain\"; requests for comment went unanswered).",
+            "The scale: HashiCorp — an IBM company since February 2025 — has 4,800+ customers including 85% of the Fortune 500."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — security news, first full write-up (Dec 7, 1:25 PM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+            },
+            {
+              "label": "kyber.today — supply-chain tag round-up citing The Register, Aikido and HCSEC-2026-64 (Dec 8)",
+              "url": "https://kyber.today/tags/supply-chain-attack/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "NHN Cloud's Gwangju national AI datacenter — hypervisor compromised via an unpatched Nvidia driver",
+          "tldr": "Per The Register — the single source returned — NHN Cloud says unknown attackers accessed its Gwangju-region cluster, the facility designated as South Korea's national AI datacenter, apparently through unpatched Nvidia drivers, compromised a hypervisor, leaked data (not personal information) and used customer VMs as attack relay points; NHN is warning customers that traffic to two specific IPs signals compromise.",
+          "source": "The Register",
+          "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179",
+          "summary": "Per The Register — the single source returned, reporting on NHN Cloud's own incident disclosure — NHN Cloud (South Korea) says unknown attackers accessed its systems, installed malware, and compromised a hypervisor at its Gwangju-region cluster, the facility designated as South Korea's national AI datacenter, a sovereign resource for training domestic models. The compromise apparently happened because the outfit had not updated Nvidia drivers \"known to be insecure\" (per The Register). Customer VMs sent traffic to the open internet for unknown reasons; data leaked, though not personal information, and customers are being informed. NHN deleted leaked credentials, powered off and isolated nodes \"used as attack relay points,\" and warned customers that traffic from their cloud resources to 84.32.70.155 or 66.165.226.43 signals compromise. NHN believes the attack happened early November 29; details are still being nailed down, and whether credentials were stolen during the raids or before is unclear. No returned source links this incident to the NHN PAYCO breach disclosed a day earlier (story 4 above) — both are NHN-group disclosures inside 24 hours, to be treated as related only if a source confirms.",
+          "details": [
+            "The disclosure: per The Register — the single source returned, reporting on NHN Cloud's own incident disclosure (posted Sunday December 7) — NHN Cloud says unknown attackers accessed its systems, installed malware, and compromised a hypervisor at its Gwangju-region cluster, the facility designated as South Korea's national AI datacenter.",
+            "The cause: apparently the outfit had not updated Nvidia drivers \"known to be insecure\" (per The Register); NHN believes the attack happened early November 29, 2026.",
+            "The impact: customer VMs sent traffic to the open internet for unknown reasons; data leaked, though not personal information, and customers are being informed.",
+            "The response: NHN deleted leaked credentials, powered off and isolated nodes \"used as attack relay points,\" and warned customers that traffic from their cloud resources to 84.32.70.155 or 66.165.226.43 signals compromise.",
+            "The open questions: details are still being nailed down, and whether credentials were stolen during the raids or before is unclear.",
+            "No established link: no returned source connects this incident to the NHN PAYCO breach disclosed a day earlier (story 4) — both are NHN-group disclosures inside 24 hours; treat them as related only if a source confirms."
+          ],
+          "links": [
+            {
+              "label": "The Register — report on NHN Cloud's incident disclosure (Dec 8, 1:44 AM UTC; single source returned — verify before running)",
+              "url": "https://www.theregister.com/security/2026/12/08/koreas-national-ai-datacenter-cracked-through-an-insecure-nvidia-driver/5315179"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "items": [
