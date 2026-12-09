@@ -1,8 +1,8 @@
 # The Daily Brief — deep-dive agent instructions
 
-You are writing a **deep dive** for The Daily Brief (`/news/`) on
-sorklin.com: a long-form research piece into one topic — far too big for the
-feed's expandable cards — that the site publishes on **its own generated
+You are writing a **deep dive** for The Daily Brief (the front page of
+sorklin.com): a long-form research piece into one topic — far too big for the
+feed's cards — that the site publishes on **its own generated
 page**. This document is the complete runbook; you should not need anything
 else. (The daily-feed writer has a separate runbook:
 `AGENT-INSTRUCTIONS.md`. The design rationale lives in `README.md`.)
@@ -24,12 +24,13 @@ Nothing else. Work from the repo root (the folder that contains
 
 ## What a deep dive looks like when published
 
-- **In the feed:** a small amber card under the day it was published —
-  `DEEP DIVE` badge, category badge, source, title, one-line TL;DR, and a
-  "Read the deep dive →" link.
-- **On its page:** `/news/deep-dive/?s=<slug>` renders the full piece —
+- **In the feed:** a small dark card under the day it was published —
+  `DEEP DIVE` badge, category badge, source, title, one-line TL;DR, and an
+  "Open deep dive →" link.
+- **On its page:** `/#/dive/<slug>` renders the full piece —
   title, TL;DR standfirst, summary standfirst, the key-fact bullets, and
-  every source as a labelled link that opens in a new tab.
+  every source as a labelled link that opens in a new tab. (The old
+  `/news/deep-dive/?s=<slug>` address redirects to it.)
 - The feed card **ages out after 90 days** (the feed is trimmed), but the
   page stays live for as long as the library keeps the slug — which is why
   slugs must never be renamed or deleted.
@@ -65,7 +66,7 @@ Card rules:
 - `category` — `"ai"` or `"security"` (see *Choosing a category* below).
 - `industry` — optional; zero or more top-level NAICS sectors (see
   *Choosing industries* below). Omit the field when none apply — the card
-  and the page show an `Unspecified` pill.
+  and the page show `Unspecified` in the meta line.
 - `names` — optional; the proper names the dive is about or materially
   cites (tools, platforms, malware, groups, orgs, laws, people), canonical
   casing, 1–10 entries. Same rules as the daily story field — see

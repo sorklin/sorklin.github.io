@@ -1,325 +1,265 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Sorklin Group · Cyber Risk Quantification, Security &amp; AI</title>
-<meta name="description" content="The personal site of Brendan Fitzpatrick, CISSP, CRISC. Product owner of quantification at Axio. Cyber risk in dollars, security assessments that hold up in real incidents, and AI projects that actually shipped.">
-<meta property="og:title" content="The Sorklin Group">
-<meta property="og:description" content="Cyber risk quantification, cybersecurity and applied AI. Measured in dollars.">
+<title>The Daily Brief · AI &amp; Security News · The Sorklin Group</title>
+<meta name="description" content="A daily briefing of AI-security and general security news: short summaries linked to the original reporting, published every morning on sorklin.com.">
+<meta property="og:title" content="The Daily Brief · The Sorklin Group">
+<meta property="og:description" content="The day in AI security and regular security news, summarised and linked to the original publishers. Updated every morning.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.sorklin.com/">
-<meta name="theme-color" content="#05070b">
-  <script>try{var t=localStorage.getItem("sorklin:theme");document.documentElement.setAttribute("data-theme",t||"daylight";var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content",t==="midnight"?"#05070b":t==="arcade"?"#fff9ef":t==="press"?"#fdf1e3":"#f7f8fa")}catch(e){}</script>
-<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://www.sorklin.com/">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="theme-color" content="#f4f6f8">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&family=Space+Grotesk:wght@500;600&family=JetBrains+Mono:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/css/brief.css">
 </head>
-<body>
+<body class="pin">
 
-<a href="#main" class="sr-only">Skip to content</a>
-
-<nav class="site-nav">
-  <div class="nav-inner">
-    <a class="brand" href="/">
-      <svg class="mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true">
-        <rect x="2" y="2" width="28" height="28" rx="9" stroke-opacity=".3" stroke-width="1.5"/>
-        <path class="curve" d="M7 10c5.5 0 6.5 13 18 13" stroke-width="2.4" stroke-linecap="round"/>
-        <circle cx="7" cy="10" r="2" fill="currentColor" stroke="none"/>
-      </svg>
-      <span>The Sorklin Group<small>Cyber risk · Security · AI</small></span>
-    </a>
-    <button class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation"><span></span></button>
-    <div class="nav-links">
-      <a href="/cyber-risk-quant/">Risk Quant</a>
-      <a href="/cyber-security/">Security</a>
-      <a href="/projects/">Projects</a>
-      <a href="/news/">News</a>
-      <a href="/about/">About</a>
-      <a class="nav-cta li" href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" rel="noopener me" target="_blank"><svg class="li-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a>
-    </div>
-  </div>
-</nav>
-
-<main id="main">
-
-  <!-- ═════════════════════════════════════════════════════════════ brief strip ══ -->
-  <!-- The Daily Brief: a static fallback link that assets/js/site.js upgrades
-       with the latest headlines once /news/news.json loads. Silent when the
-       feed is missing — the fallback is the whole feature then. Sticky, so it
-       rides just below the nav as the page scrolls. -->
-  <div class="brief-strip" data-brief-strip>
-    <div class="wrap brief-strip-inner">
-      <a class="brief-strip-label" href="/news/"><span class="dot" aria-hidden="true"></span>The Daily Brief</a>
-      <div class="brief-strip-items" data-brief-items>
-        <a class="brief-strip-fallback" href="/news/">AI &amp; security news, filed every morning <span class="arrow">→</span></a>
-      </div>
-      <a class="brief-strip-more" href="/news/">Today’s briefing <span class="arrow">→</span></a>
-    </div>
-  </div>
-
-  <!-- ══════════════════════════════════════════════════════════ hero ══ -->
-  <header class="hero">
-    <canvas id="field" aria-hidden="true"></canvas>
-    <div class="wrap">
-      <div class="hero-grid hero-grid--term">
-        <div class="hero-copy">
-          <span class="eyebrow"><span class="dot"></span> Brendan Fitzpatrick · CISSP, CRISC</span>
-          <h1 class="display">
-            <span class="line">Cyber risk, in</span>
-            <span class="line"><span class="grad" data-scramble>numbers</span> that survive</span>
-            <span class="line">the meeting room.</span>
-          </h1>
-          <p class="lede">
-            <span data-joke>I spent years putting probabilistic numbers on cyber risk and assessing the systems
-              those numbers describe. Then I helped build the product that lets other practitioners do it without me in
-              the room, with more help from machines than I would put in a board deck. One person, no hand-offs,
-              no account manager — this site, at least.</span>
-            <span data-corp>Twenty-seven years in security and technology, most of the last eleven quantifying cyber
-              risk and assessing the systems behind it across insurance, legal and regulated environments, now
-              productised: I do product management for the quantification capability at Axio and head the modelling
-              team behind it.</span>
-          </p>
-          <div class="cta-row">
-            <a class="btn btn-primary" href="/cyber-risk-quant/">The quant work <span class="arrow">→</span></a>
-            <a class="btn btn-ghost" href="/projects/">See what “I’ve” built</a>
-          </div>
-        </div>
-
-        <div class="terminal" data-terminal aria-label="What I do, expressed as a terminal session">
-          <div class="terminal-bar"><i></i><i></i><i></i><span>sorklin — zsh — 96×24</span></div>
-          <div class="terminal-body">
-            <div class="ln cmd" data-line>sorklin --what-do-you-actually-do</div>
-            <div class="ln out" data-line data-delay="140">cyber-risk-quant .... loading scenario engine .... <span class="ok">OK</span></div>
-            <div class="ln out" data-line>exposure @ 1-in-20 .... <span class="key">$4.1M</span> <span class="warn">← the number, in dollars</span></div>
-            <div class="ln out" data-line>cyber-security ...... csf2 · c2m2 · cis-18 · iso-27k ..... <span class="ok">OK</span></div>
-            <div class="ln out" data-line>ai-projects ......... ledger · rthunder · chat ... <span class="ok">SHIPPING</span></div>
-            <div class="ln cmd" data-line data-delay="420">sorklin --capacity</div>
-            <div class="ln out" data-line>1 proprietor · 0 middlemen · <span class="warn">100%</span> of the blame is mine</div>
-            <div class="ln out" data-line>and that, somehow, is the selling point</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </header>
-
-  <!-- ═══════════════════════════════════════════════════ practices ══ -->
-  <section class="section" id="practice">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker">Three practices, one human</p>
-        <h2 class="title">They overlap more than a job description admits.</h2>
-        <p>Assessment tells you what's exposed. Quantification tells you what that's worth.
-          The engineering makes both of them less manual every quarter. Doing all three from the same desk
-          means the tooling fits the work instead of the other way round.</p>
-      </div>
-
-      <div class="grid c3">
-        <article class="card tint-cyan reveal">
-          <div class="card-index">01 / Quantify</div>
-          <h3>Cyber Risk Quantification</h3>
-          <p>Convert “we're nervous about ransomware” into “expect $X this year, here's the exceedance curve,
-            and here are the three controls that move it most.” Scenario models, calibrated ranges, Monte Carlo,
-            an answer your CFO can defend.</p>
-          <p class="card-note">Done in <b>Axio360</b>. Allergic to 5×5 matrices; the allergy is documented.</p>
-          <a class="card-link" href="/cyber-risk-quant/">Go to Risk Quant <span class="arrow">→</span></a>
-        </article>
-
-        <article class="card tint-violet reveal" data-delay="90">
-          <div class="card-index">02 / Assess &amp; harden</div>
-          <h3>Cyber Security</h3>
-          <p>Assessments, gap analysis and roadmaps that hold up in real incidents, aligned to the frameworks
-            you actually have to answer to, and written for the people who have to implement them.</p>
-          <p class="card-note">Speaks <b>NIST CSF 2.0 · C2M2 · CIS 18 · ISO/IEC 27001</b> fluently.</p>
-          <a class="card-link" href="/cyber-security/">Go to Security <span class="arrow">→</span></a>
-        </article>
-
-        <article class="card tint-amber reveal" data-delay="180">
-          <div class="card-index">03 / Build</div>
-          <h3>AI Development</h3>
-          <p>Agents, retrieval, evals and the unglamorous plumbing that decides whether the demo still works on
-            Monday. Self-hosted first: if a capability can be switched off by someone else's pricing page,
-            it isn't a capability.</p>
-          <p class="card-note">Runs on <b>my own hardware</b>. The projects menu is the receipts.</p>
-          <a class="card-link" href="/projects/">Go to Projects <span class="arrow">→</span></a>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════════ stats strip ══ -->
-  <section class="section tight">
-    <div class="wrap">
-      <div class="stat-row reveal">
-        <div class="stat"><div class="n"><span data-count="3">3</span></div><div class="l">Disciplines</div></div>
-        <div class="stat"><div class="n"><span data-count="1">1</span></div><div class="l">Proprietor</div></div>
-        <div class="stat"><div class="n"><span data-count="0">0</span></div><div class="l">Middlemen</div></div>
-        <div class="stat">
-          <div class="n"><span data-count="100" data-suffix="%">100%</span></div>
-          <div class="l"><span data-joke>Built by hand*</span><span data-corp>Built by hand</span></div>
-          <div class="dim mono" style="font-size:10.5px;margin-top:5px" data-joke>or AI. I can&rsquo;t remember which.</div>
-        </div>
-      </div>
-      <p class="center dim mono reveal" style="margin-top:18px" data-joke>
-        Yes, “0 middlemen” is the pitch. It's also the risk. Both are on the invoice.
-      </p>
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════════════════ how the number forms ══ -->
-  <section class="section" id="method">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker">How the number gets built</p>
-        <h2 class="title">Five steps, no color picker.</h2>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><h3>Scope the real assets</h3><p>What actually hurts if it goes sideways, and how much it costs when it does.</p></div>
-        <div class="step reveal" data-delay="70"><h3>Name the scenarios</h3><p>“Ransomware of the backup appliance”. Never “advanced persistent threat”.</p></div>
-        <div class="step reveal" data-delay="140"><h3>Calibrate the ranges</h3><p>min / expected / max from the people who know the system, plus the sceptic in the room.</p></div>
-        <div class="step reveal" data-delay="210"><h3>Simulate</h3><p>Tens of thousands of trials. A distribution, with no single optimistic cell.</p></div>
-        <div class="step reveal" data-delay="280"><h3>Deliver the number</h3><p>Annualised loss, exceedance curve, and the three things worth funding first.</p></div>
-      </div>
-      <div class="callout reveal" style="margin-top:26px" data-joke>
-        <span class="ico">[!]</span>
-        <div>No heat maps were harmed during this engagement. There were, in fact, no heat maps at all.</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════════════ projects ══ -->
-  <section class="section" id="projects">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <p class="kicker">AI projects &amp; other dangerous ideas</p>
-        <h2 class="title">Things “I” built because waiting for someone else was slower.</h2>
-        <p>Everything below is hosted here and runs on hardware I can unplug.
-          Some of it is serious. One of them is an arcade cabinet from 1986.</p>
-      </div>
-
-      <div class="grid c3">
-        <a class="card reveal" href="/projects/dnd-shop/" target="_blank" rel="noopener">
-          <div class="card-index">Hosted app <span class="badge live" style="margin-left:6px">Live</span></div>
-          <h3>D&amp;D Item Ledger</h3>
-          <p>One HTML file that runs an entire campaign economy: catalog values, party spend,
-            multiplicative scalers, and a sale price that reflects who's actually holding the coin purse.</p>
-          <p class="card-note">Offline-first · <b>IndexedDB</b> · LLM-assisted item descriptions</p>
-          <span class="card-link">Open the ledger <span class="arrow">→</span></span>
-        </a>
-
-        <a class="card reveal" data-delay="90" href="/projects/rthunder/">
-          <div class="card-index">Emulation <span class="badge live" style="margin-left:6px">Live</span></div>
-          <h3>Rolling Thunder</h3>
-          <p>Namco System 86, 1986, running in your browser: MAME 0.277 compiled to WebAssembly, exact ROM match,
-            real save states, DIP switches and all.</p>
-          <p class="card-note">Built here · <b>56 MB of WASM</b> · no plugins, no ads, no 1996</p>
-          <span class="card-link">Insert coin <span class="arrow">→</span></span>
-        </a>
-
-        <a class="card reveal" data-delay="180" href="/projects/sorkgpt/">
-          <div class="card-index">Chat interface <span class="badge dev" style="margin-left:6px">In development</span></div>
-          <h3>SorkGPT</h3>
-          <p>A clean chat front-end for the models running on Sork-o-Tron 6000, the machine that makes most of
-            this site's confidence possible. Currently a very well-dressed stub.</p>
-          <p class="card-note">Self-hosted models · <b>family access soon</b> · wired to nothing yet, honestly</p>
-          <span class="card-link">Peek at the stub <span class="arrow">→</span></span>
-        </a>
-      </div>
-
-      <p class="reveal" style="margin-top:26px">
-        <a class="btn btn-ghost" href="/projects/">All projects <span class="arrow">→</span></a>
-      </p>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════════════════════════════════ cta ══ -->
-  <section class="section tight">
-    <div class="wrap">
-      <div class="panel ink reveal">
-        <div class="grid c2" style="align-items:center;gap:28px">
-          <div>
-            <p class="kicker">Elsewhere</p>
-            <h2 class="title" style="font-size:clamp(24px,2.8vw,34px)">
-              <span data-joke>The risk you can't put a number on is usually the one worth quantifying.</span>
-              <span data-corp>Start with the exposure you find hardest to estimate.</span>
-            </h2>
-            <p class="dim">The day job is at <a href="https://axio.com/" rel="noopener" target="_blank">Axio</a>, where I own the quantification product.
-              This domain is the rest of it: the method, the opinions, and the things I build outside working hours.</p>
-          </div>
-          <div class="cta-row" style="justify-content:flex-start">
-            <a class="btn btn-ghost" href="/cyber-risk-quant/">Read the method</a>
-            <a class="btn btn-ghost" href="/projects/">Browse the projects</a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</main>
-
-<!-- ═══════════════════════════════════════════════════════════ footer ══ -->
-<footer class="site-foot">
+<header class="site-header">
   <div class="wrap">
-    <div class="foot-grid">
+    <a class="brand" href="#/" data-nav="today">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" rx="8" fill="none" stroke-width="2"/>
+        <path class="curve" d="M8 10 C 20 11, 15 27, 29 27" fill="none" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name hue" aria-label="The Sorklin Group">The <span class="scramble" aria-hidden="true"><span class="sizer">Sorklin</span><span id="brand-word">Sorklin</span></span> Group</span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#/" data-nav="today">Today</a>
+      <a href="#/dives" data-nav="dives">Deep dives</a>
+      <a href="#/about" id="nav-about">About</a>
+      <a href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </nav>
+  </div>
+</header>
+
+<!-- ============ Front page: the daily brief ============ -->
+<section class="view" id="view-brief">
+  <div class="masthead">
+    <div class="wrap">
       <div>
-        <a class="brand" href="/" style="margin-bottom:14px">
-          <svg class="mark" viewBox="0 0 32 32" fill="none" stroke="currentColor" aria-hidden="true">
-            <rect x="2" y="2" width="28" height="28" rx="9" stroke-opacity=".3" stroke-width="1.5"/>
-            <path d="M7 10c5.5 0 6.5 13 18 13" stroke-width="2.4" stroke-linecap="round"/>
-            <circle cx="7" cy="10" r="2" fill="currentColor" stroke="none"/>
-          </svg>
-          <span>The Sorklin Group<small>Cyber risk · Security · AI</small></span>
-        </a>
-        <p class="foot-blurb" data-joke>
-          A private company of exactly one, measuring the unfashionable kind of risk
-          and shipping the tooling to keep up with it.
-        </p>
-        <p class="foot-blurb" data-corp>
-          The personal site of Brendan Fitzpatrick: cyber risk quantification,
-          security assessment and applied AI engineering.
-        </p>
-        <p class="foot-blurb dim mono" style="font-size:12.5px">Reachable on <a href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" rel="noopener me" target="_blank"><svg class="li-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg><span>LinkedIn</span></a>. The only address here that is definitely real.</p>
+        <h1 id="heading">The Daily Brief</h1>
+        <p id="subheading">AI and security, every day.</p>
       </div>
-      <div>
-        <h4>Sections</h4>
-        <ul>
-          <li><a href="/cyber-risk-quant/">Cyber Risk Quant</a></li>
-          <li><a href="/cyber-security/">Cyber Security</a></li>
-          <li><a href="/cyber-risk-quant/#axio">Axio360 work</a></li>
-          <li><a href="/news/">Daily Brief</a></li>
-          <li><a href="/about/">About</a></li>
-        </ul>
+      <div class="ribbon">
+        <button type="button" class="ribbon-arrow" id="later" aria-label="Later dates" title="Later dates" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <div class="ribbon-days" id="ribbon"></div>
+        <button type="button" class="ribbon-arrow" id="earlier" aria-label="Earlier dates" title="Earlier dates" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
       </div>
-      <div>
-        <h4>Projects</h4>
-        <ul>
-          <li><a href="/projects/dnd-shop/" target="_blank" rel="noopener">D&amp;D Item Ledger</a></li>
-          <li><a href="/projects/rthunder/">Rolling Thunder</a></li>
-          <li><a href="/projects/sorkgpt/">SorkGPT</a></li>
-          <li><a href="/projects/">All projects</a></li>
-        </ul>
-      </div>
-      <div>
-        <h4>Elsewhere</h4>
-        <ul>
-              <li><a href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" rel="noopener me" target="_blank"><svg class="li-mark" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>LinkedIn</a></li>
-      <li><a href="https://axio.com/" rel="noopener" target="_blank">Axio</a></li>
-          <li><a href="https://axio.com/axio360-platform/" rel="noopener" target="_blank">Axio360 platform</a></li>
-          <li><a href="https://github.com/sorklin" rel="noopener" target="_blank">GitHub</a></li>
-        </ul>
-      </div>
+      <div class="masthead-rule"></div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 The Sorklin Group · Built by hand and by model, argued with by me, deployed by <span class="accent">git push</span></span>
-      <span class="corp-note">Corporate mode active. The jokes are still in the source.</span>
-      <button type="button" data-corporate-toggle>Make it more corporate</button>
-      <button type="button" data-theme-cycle>Theme: Daylight</button>
+  </div>
+  <div class="wrap">
+    <div class="tabs-row">
+      <span id="tabs" style="display:contents"></span>
+      <select class="control industry" id="industry" aria-label="Filter by industry"></select>
     </div>
+    <div class="tools-row">
+      <input type="search" class="control search" id="search" aria-label="Search all stories and deep dives" placeholder="Search stories and deep dives">
+      <select class="control" id="jump" aria-label="Jump to a day"></select>
+      <button type="button" class="control" id="open-all">Open all</button>
+      <button type="button" class="control" id="cloud-toggle" aria-expanded="false">Word cloud</button>
+    </div>
+    <div class="cloud" id="cloud" hidden></div>
+    <main>
+      <p class="status" id="status">Loading the briefing…</p>
+      <div class="cards" id="cards"></div>
+      <button type="button" class="control more" id="more" hidden></button>
+      <nav class="editions" id="editions" aria-label="Editions"></nav>
+    </main>
+    <aside class="below">
+      <div class="dive-panel">
+        <h2>Deep dives</h2>
+        <div class="dive-grid" id="dive-grid"></div>
+        <a class="dive-all" href="#/dives" data-nav="dives" id="dive-all">All deep dives →</a>
+      </div>
+      <details class="how">
+        <summary>How the brief gets made</summary>
+        <div>
+          <span><strong>Process.</strong> Entries are generated automatically, link to the original publisher and are kept for about 90 days. No cookies or trackers.</span>
+          <span><strong>Tags.</strong> Two topics, AI Security and Security, plus industry tags based on NAICS sectors.</span>
+          <span><strong>Attribution.</strong> Linked articles belong to their publishers. Only the summaries are this site’s own.</span>
+        </div>
+      </details>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ One story or one deep dive (filled by brief.js) ============ -->
+<section class="view" id="view-article" hidden></section>
+
+<!-- ============ About ============ -->
+<section class="view" id="view-about" hidden>
+<div class="wrap">
+<nav class="subnav" aria-label="About">
+<a href="#/about" aria-current="page">Overview</a>
+<a href="#/projects">Projects</a></nav>
+<div class="hero">
+<div class="hero-text">
+<span class="eyebrow">Brendan Fitzpatrick · CISSP, CRISC</span>
+<h1 class="page-title">Cyber risk, in <span class="hue">numbers</span> that survive the meeting room.</h1>
+<p class="lead">I spent years putting probabilistic numbers on cyber risk and assessing the systems those numbers describe. Then I helped build the product that lets other practitioners do it without me in the room, with more help from machines than I would put in a board deck. One person, no hand-offs, no account manager — this site, at least.</p>
+<a href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" target="_blank" rel="noopener" class="btn-solid">Message me on LinkedIn ↗</a>
+</div>
+<div class="terminal" id="terminal">
+<div class="terminal-bar">sorklin — zsh — 96×24</div>
+<div class="terminal-body">
+<div class="cmd" data-line="0">$ sorklin --what-do-you-actually-do</div>
+<div data-line="1">cyber-risk-quant .... loading scenario engine .... <span class="ok">OK</span></div>
+<div data-line="2">exposure @ 1-in-20 .... <span class="money">$4.1M</span> ← the number, in dollars</div>
+<div data-line="3">cyber-security ...... csf2 · c2m2 · cis-18 · iso-27k ..... <span class="ok">OK</span></div>
+<div data-line="4">ai-projects ......... ledger · rthunder · chat ... <span class="ship">SHIPPING</span></div>
+<div class="cmd second" data-line="5">$ sorklin --capacity</div>
+<div data-line="6">1 proprietor · 0 middlemen · 100% of the blame is mine</div>
+<div data-line="7">and that, somehow, is the selling point</div>
+</div></div>
+</div>
+<section class="band">
+<h2 class="band-title">Three trades that keep running into each other.</h2>
+<div class="band-body">
+<p class="lead">The assessment work keeps turning up numbers that need modelling. That modelling creates work that should be automated. And the automation needs a security review before it's allowed near production. Doing all three means the lessons stop arriving second-hand.</p>
+<div class="grid-3">
+<article class="box"><span class="eyebrow">01 / Quantify</span>
+<h3 class="box-title">Cyber Risk Quantification</h3>
+<p class="text-s">Convert “we're nervous about ransomware” into “expect $X this year, here's the exceedance curve, and here are the three controls that move it most.” Scenario models, calibrated ranges, Monte Carlo, an answer your CFO can defend.</p>
+<p class="box-foot">Done in Axio360. Allergic to 5×5 matrices; the allergy is documented.</p></article>
+<article class="box"><span class="eyebrow">02 / Assess &amp; harden</span>
+<h3 class="box-title">Cyber Security</h3>
+<p class="text-s">Assessments, gap analysis and roadmaps that hold up in real incidents, aligned to the frameworks you actually have to answer to, and written for the people who have to implement them.</p>
+<p class="box-foot">Speaks NIST CSF 2.0 · C2M2 · CIS 18 · ISO/IEC 27001 fluently.</p></article>
+<article class="box"><span class="eyebrow">03 / Build</span>
+<h3 class="box-title">AI Development</h3>
+<p class="text-s">Agents, retrieval, evals and the unglamorous plumbing that decides whether the demo still works on Monday. Self-hosted first: if a capability can be switched off by someone else's pricing page, it isn't a capability.</p>
+<p class="box-foot">Runs on my own hardware. The projects menu is the receipts.</p></article></div></div></section>
+<section class="band">
+<h2 class="band-title">Career, abridged</h2>
+<div class="band-body">
+<ol class="timeline">
+<li><span class="years">2018 → now</span>
+<div class="entry">
+<h3>Axio</h3>
+<p class="text-s">Director of Cyber Risk Engineering, then VP of Cyber Risk Quantification, now VP of Product Management &amp; Quantification Modeling. I do product management for the quantification capability and head the quantitative risk modelling team that builds the models underneath it. Which is to say, I helped turn the practice into a product, alongside a team that did considerably more of the turning than one person could.</p></div></li>
+<li><span class="years">2025 → now</span>
+<div class="entry">
+<h3>Enterprise Risk Quantification Institute</h3>
+<p class="text-s">Founding member. Advancing the discipline and shipping the output of it.</p></div></li>
+<li><span class="years">2015 → 2018</span>
+<div class="entry">
+<h3>TSC/Secure Halo</h3>
+<p class="text-s">Ran the assessment program behind the Critical Asset Protection vehicle at Lloyd's of London: on the order of half a billion in risk a year, priced on the strength of those assessments.</p></div></li>
+<li><span class="years">2005 → 2015</span>
+<div class="entry">
+<h3>Linklaters, and freelancing</h3>
+<p class="text-s">Nine years in a global law firm's technology group, with a development habit on the side that has stubbornly never gone away.</p></div></li>
+<li><span class="years">Before</span>
+<div class="entry">
+<h3>Before any of it</h3>
+<p class="text-s">A stint on a cable soap opera in the nineties (an actor's line on the résumé, and the best available training for how to handle a meeting or webinar). Then post-production: editing and motion graphics, for a few years. That was the first business ever filed under the name Sorklin Group.</p></div></li></ol>
+<p class="text-muted">On paper: CISSP, CRISC, and a handful of others. Twenty-seven years, give or take a few weekends.</p></div></section>
+<section class="band">
+<h2 class="band-title">Things “I” built because waiting for someone else was slower.</h2>
+<div class="band-body">
+<div class="grid-mini">
+<article class="box start"><span class="badge">Live</span>
+<h3 class="box-title-s">D&amp;D Item Ledger</h3>
+<p class="text-s">A complete campaign economy in one HTML file.</p></article>
+<article class="box start"><span class="badge">Live</span>
+<h3 class="box-title-s">Rolling Thunder</h3>
+<p class="text-s">Namco's 1986 arcade cabinet, playable in a browser tab.</p></article>
+<article class="box start"><span class="badge dev">In development</span>
+<h3 class="box-title-s">SorkGPT</h3>
+<p class="text-s">A clean, fast chat front-end for self-hosted models.</p></article></div>
+<a class="textbtn" href="#/projects">All projects →</a></div></section>
+<section class="band">
+<h2 class="band-title">A vanity site, with receipts attached.</h2>
+<div class="band-body">
+<p class="lead">The Sorklin Group sounds like at least four people and a meeting room. It has been one person most of its life: first a motion-graphics edit suite, later an address for the things that never fit inside a job title. The actual job is at Axio.</p>
+<p class="callout">Plainly stated, because it should be: Sorklin Group is my own sole proprietorship. Axio owns none of it. The opinions, the side projects and the broken CSS on this domain are mine alone.</p>
+<div class="grid-notes">
+<div>
+<h3 class="note-title">No trackers</h3>
+<p class="text-xs">No analytics, no cookies, no third-party scripts except the font files. Nobody is learning anything about you here.</p></div>
+<div>
+<h3 class="note-title">Hand-built</h3>
+<p class="text-xs">Plain HTML and CSS, deployed by pushing to a git remote. If something's broken, it's broken in a file you can read.</p></div></div></div></section>
+<div class="mailbox">
+<h2>LinkedIn is the mailbox.</h2>
+<p class="lead">It carries my name, it delivers messages, and no scraper is circling it. There is no contact form, no newsletter and no funnel behind this domain. A personal site has no business needing one.</p>
+<a href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" target="_blank" rel="noopener" class="btn-light">Brendan Fitzpatrick on LinkedIn ↗</a></div></div>
+</section>
+
+<!-- ============ About › Projects ============ -->
+<section class="view" id="view-projects" hidden>
+<div class="wrap">
+<nav class="subnav" aria-label="About">
+<a href="#/about">Overview</a>
+<a href="#/projects" aria-current="page">Projects</a></nav>
+<div class="page-intro">
+<span class="eyebrow">AI projects &amp; other dangerous ideas</span>
+<h1 class="page-title">Everything here is hosted, and none of it phones home.</h1>
+<p class="lead">Static pages on GitHub Pages, models on my own metal, data in your browser unless you tell it otherwise. Statuses below are honest rather than flattering: “in development” means exactly that.</p>
+</div>
+<section class="band">
+<h2 class="band-title">Open them. They work.</h2>
+<div class="band-body">
+<div class="grid-projects">
+<article class="box">
+<div class="box-top"><span class="kicker">Single-file app</span><span class="badge">Live</span></div>
+<h3 class="box-title-l">D&amp;D Item Ledger</h3>
+<p class="text-s">A complete campaign economy in one HTML file: catalog values, what the party actually paid, multiplicative scalers for location and relationship and condition, and a sale price that reflects which shopkeeper is holding the purse.</p>
+<p class="box-foot-mono">Offline-first · IndexedDB or a real JSON file on disk · LLM-assisted item descriptions · exports</p>
+<a href="https://www.sorklin.com/projects/dnd-shop/" target="_blank" rel="noopener" class="textbtn">Open the ledger →</a></article>
+<article class="box">
+<div class="box-top"><span class="kicker">WebAssembly emulation</span><span class="badge">Live</span></div>
+<h3 class="box-title-l">Rolling Thunder</h3>
+<p class="text-s">Namco's 1986 arcade cabinet, playable in a browser tab: MAME 0.277's Namco System 86 driver compiled to WebAssembly with Emscripten. Exact ROM match, real save states, DIP switches, the lot.</p>
+<p class="box-foot-mono">Built from source · 56 MB wasm served separately · no plugins, no ads, no 1996</p>
+<a href="https://www.sorklin.com/projects/rthunder/" target="_blank" rel="noopener" class="textbtn">Insert coin →</a></article>
+<article class="box">
+<div class="box-top"><span class="kicker">Chat interface</span><span class="badge dev">In development</span></div>
+<h3 class="box-title-l">SorkGPT</h3>
+<p class="text-s">A clean, fast chat front-end for the models running on Sork-o-Tron 6000: sessions, model picker, streaming answers. The interface is built; the wire to the machine is the next job.</p>
+<p class="box-foot-mono">Self-hosted models · going family-only once it's useful · honest stub, no fake answers</p>
+<a href="https://www.sorklin.com/projects/sorkgpt/" target="_blank" rel="noopener" class="textbtn">Try the stub →</a></article>
+<article class="box">
+<div class="box-top"><span class="kicker">This website</span><span class="badge">Live</span></div>
+<h3 class="box-title-l">www.sorklin.com</h3>
+<p class="text-s">Hand-written HTML and CSS. No framework, no build step, no cookie banner, no analytics script watching you read about risk quantification. The jokes are hand-written too.</p>
+<p class="box-foot-mono">Deployed by git push · renders offline-ish</p></article></div></div></section>
+<section class="band">
+<h2 class="band-title">How this lot is put together.</h2>
+<div class="band-body">
+<ul class="rules">
+<li><strong>Static first.</strong>Pages on GitHub Pages. If a project needs a server, that's a decision I have to defend.</li>
+<li><strong>Your data stays put.</strong>Local-first storage: IndexedDB or a file you own. Nothing leaves the browser unless you point it at something.</li>
+<li><strong>Models on my hardware.</strong>Self-hosted by default. Someone else's pricing page shouldn't be a dependency.</li>
+<li><strong>Big binaries included.</strong>The 56 MB emulator core ships with the site instead of from a separate repo: a first visit pulls a real arcade emulator, every visit after that is cache. That is the price of it working everywhere, and it is worth paying.</li></ul>
+<p class="stack">Under the hood: HTML · CSS · vanilla JS · no framework · no bundler · Emscripten 6.0.10 · MAME 0.277 · IndexedDB · File System Access API · OpenAI-compatible chat wire · deployed by git push</p>
+<div class="link-row">
+<a href="https://github.com/sorklin/sorklin.github.io" target="_blank" rel="noopener" class="textbtn">Site source ↗</a>
+<a href="https://www.sorklin.com/projects/dnd-shop/README.md" target="_blank" rel="noopener" class="textbtn">D&amp;D Item Ledger · full manual ↗</a>
+<a href="https://www.sorklin.com/projects/rthunder/BUILD-NOTES.md" target="_blank" rel="noopener" class="textbtn">Rolling Thunder · build notes ↗</a></div>
+<p class="lead">The site ships in the time it takes to type a commit message. That is either liberating or a warning, depending on the commit.</p>
+<p class="lead">A good deal of the typing here was done by a model I supervise. The architecture, the opinions and the blame are mine alone.</p></div></section>
+<p class="callout-link">Want one of these built for your problem? That's a normal thing to 
+<a href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" target="_blank" rel="noopener">ask for</a>. The arcade cabinet, less so.</p>
+<div class="spacer"></div></div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Brendan Fitzpatrick, CISSP, CRISC. Product owner for quantification at Axio.</span>
+    <span>Entries are generated automatically. Linked articles belong to their publishers. No cookies or trackers.</span>
+    <button type="button" class="theme-link" id="theme">Switch to Signal colours</button>
   </div>
 </footer>
 
-<script src="/assets/js/site.js" defer></script>
+<button type="button" class="to-top" id="to-top" aria-label="Back to top" title="Back to top" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="/assets/js/brief-cloud.js"></script>
+<script src="/assets/js/brief.js"></script>
 </body>
 </html>

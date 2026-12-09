@@ -4,8 +4,8 @@ The personal site of **Brendan Fitzpatrick**, CISSP, CRISC: VP of Product Manage
 Modeling at [Axio](https://axio.com/), and product owner of the Axio quantification capability. The site covers
 cyber risk quantification, security assessment, and the AI projects that keep getting built on the side.
 
-A vanity site, deliberately: nothing here asks for a sale. The Axio relationship is disclosed on the page where
-Axio gets praised, and it stays visible in corporate mode because that is a disclosure, not a joke.
+A vanity site, deliberately: nothing here asks for a sale. The Axio relationship is disclosed in plain
+language on the About view of the front page — a disclosure, not a joke.
 
 No framework, no build step, no dependencies. Plain HTML + CSS + vanilla JS, committed straight to
 `sorklin/sorklin.github.io` and served by GitHub Pages at **https://www.sorklin.com** (via `CNAME`).
@@ -53,8 +53,9 @@ printed at startup.
   (`New-NetFirewallRule -DisplayName 'Sorklin site' -Direction Inbound -LocalPort 8080 -Protocol TCP -Action Allow`).
 - `-LocalOnly` restores the old localhost-only behaviour.
 
-Why a server at all: every page references `/assets/css/site.css` from the **root**, which is exactly
-right for `www.sorklin.com` (the site sits at the domain root). Double-clicking `index.html` cannot
+Why a server at all: every page references its stylesheets from the **root** (`/assets/css/brief.css`
+on the front page, `/assets/css/site.css` on the chrome pages), which is exactly right for
+`www.sorklin.com` (the site sits at the domain root). Double-clicking `index.html` cannot
 resolve that — on `file://` a leading `/` means your drive root, so you get an unstyled page. A local
 server only has to answer root-absolute URLs the way the real domain does.
 
@@ -99,28 +100,31 @@ developer diagnostic and needs neither a viewport nor a description, and the com
 ## Structure
 
 ```
-index.html                     home
-cyber-risk-quant/index.html    quantification: the argument, the work, the Axio360 section
-cyber-security/index.html      assessments, frameworks, what you get
-news/index.html                the Daily Brief: daily AI + security news section
+index.html                     the front site: Daily Brief + About + Projects on one page (hash routes)
+assets/css/brief.css           all styling for index.html
+assets/js/brief.js             feed parsing, rendering, filters, paging, routing, motion
+assets/js/brief-cloud.js       word-cloud name detection for the brief
+news/index.html                redirect stub (old news page, incl. #story- / #day- anchors)
+news/deep-dive/index.html      redirect stub (old /news/deep-dive/?s=<slug> links)
+about/index.html               redirect stub (→ /#/about)
+projects/index.html            redirect stub (→ /#/projects)
+cyber-risk-quant/index.html    redirect stub (→ /#/about; archived pages live in git history)
+cyber-security/index.html      redirect stub (→ /#/about)
 news/news.json                 the feed file — written daily by a separate process
 news/deep-dives.json           the deep-dive library (append-only full bodies)
-news/deep-dive/index.html      the deep-dive article viewer (/news/deep-dive/?s=<slug>)
 news/README.md                 the writer contract for that process (schema, rules)
 news/AGENT-INSTRUCTIONS.md     the step-by-step runbook for the writing agent
 news/DEEP-DIVE-INSTRUCTIONS.md the runbook for the deep-dive agent
-projects/index.html            the projects menu + workshop sketches
 projects/dnd-shop/index.html   D&D Item Ledger (vendored single-file app)
 projects/dnd-shop/README.md    the ledger's own manual, vendored from the dnd project
 projects/rthunder/index.html   Rolling Thunder project page
 projects/rthunder/BUILD-NOTES.md   how the MAME→WebAssembly build was made (vendored)
 projects/rthunder/play/        the actual game page (patched upstream build)
 projects/rthunder/play/assets/ the committed build: wasm core, ROM set, EmulatorJS fallback
-projects/sorkgpt/index.html SorkGPT stub (sidebar, thread, composer, settings drawer)
-about/index.html               about + the contact block
+projects/sorkgpt/index.html    SorkGPT stub (sidebar, thread, composer, settings drawer)
 404.html                       GitHub Pages 404
-assets/css/{site,chat}.css     design system and chat chrome
-assets/js/{site,chat}.js       site behaviour and the chat client
+assets/css/{site,chat}.css     design system (chrome pages) and chat chrome
+assets/js/{site,chat}.js       chrome-page behaviour and the chat client
 assets/img/favicon.svg         mark
 assets/img/linkedin.svg        LinkedIn glyph (verified simple-icons path; also inlined in the pages)
 scripts/                       check.mjs, package-rthunder.mjs
@@ -129,34 +133,37 @@ serve.mjs                      the same server for when Node is installed
 robots.txt · sitemap.xml       crawler instructions
 ```
 
-The nav and footer are **duplicated HTML in each page** — deliberate. This is a static site with no
-templating and no build step; injecting them with JavaScript would give search engines and no-JS
-visitors an empty page. If you change a nav item, change it in all pages
-(`grep -l "nav-links" *.html */index.html */*/index.html` finds them).
+The pre-refresh pages (multi-page brief, standalone quantification/security sections) are archived in
+git history — `git show pre-refresh:index.html` (or the tag itself) gets them back.
+
+The nav and footer are **duplicated HTML in the chrome pages** (`projects/rthunder/`,
+`projects/sorkgpt/`, `404.html` — `grep -l "nav-links" */index.html 404.html` finds them). This is a
+static site with no templating and no build step; injecting them with JavaScript would give search
+engines and no-JS visitors an empty page. The front page (`index.html`) carries its own nav and
+footer inline — change a menu item there and in the chrome pages that still show it.
 
 ---
 
-## The Daily Brief (`/news/`)
+## The Daily Brief (the front page)
 
-A dedicated, **machine-written** section: the latest AI and security news, one
-entry per day, each entry a list of short summaries linking to the original
-publishers. The daily writer process — whatever builds it, on whatever
-schedule — touches exactly one file: `news/news.json`. **Full contract:
-`news/README.md`** (schema, ordering, the 90-day trim, validation).
-`node scripts/check.mjs` validates the feed shape, so a malformed daily write
-is caught before a push, not on the page.
+A **machine-written** daily brief of AI and security news, one entry per day,
+each entry a list of short summaries linked to the original publishers. The
+daily writer process — whatever builds it, on whatever schedule — touches
+exactly one file: `news/news.json`. **Full contract: `news/README.md`**
+(schema, ordering, the 90-day trim, validation). `node scripts/check.mjs`
+validates the feed shape, so a malformed daily write is caught before a push,
+not on the page.
 
 Design in one paragraph: the writer prepends a day object to `news/news.json`,
-the renderer (`assets/js/news.js`) fetches it client-side and builds the page
-with `textContent` only (a hostile/malformed feed cannot inject markup), and
-every publisher link is forced to `target="_blank" rel="noopener noreferrer"`
-in one place. The homepage carries a small strip at the top — pinned below the
-nav as the page scrolls — that upgrades itself with the latest headlines when
-the feed loads and silently falls back to a plain link when it doesn't.
-Strip links stay on-site: each headline opens that story's entry on `/news/`
-(`#story-<date>-<n>`), and "Today's briefing" jumps to the top of the newest
-day's entry (`#day-<date>`); only the news page itself links out to
-publishers.
+the renderer (`assets/js/brief.js`) fetches it client-side (`cache: 'no-store'`)
+and builds the page with `textContent`-safe escaping only (a hostile/malformed
+feed cannot inject markup). The front page **is** the brief: the newest day is
+the landing view, date cards page back through the editions, and search /
+industry / topic filters look across every day. Story addresses are hash
+routes — `/#/story/<date>/<n>` for a story, `/#/dive/<slug>` for a deep dive,
+`/#/day/<date>` for one edition — and the old `/news/…` addresses redirect to
+them. Publisher links open in a new tab and appear only under **Sources**
+(and in a card's accordion); the title always opens the on-site page.
 
 ---
 
@@ -177,16 +184,18 @@ GitHub Pages serves the push within a minute or two (Settings → Pages → Bran
 
 ### Things deliberately left for you
 
-1. **A public email, if you ever want one.** LinkedIn is the contact channel: a badge in the nav, one in every
-   footer, and a large one on `/about/`. No contact form, no dead mailbox, no scraped address. The work address
-   is deliberately unpublished. `TODO: a public email?` marks the one spot in `about/index.html` if a personal
-   address should ever sit beside the badge.
-2. **Corporate mode.** The footer toggle hides every joke and swaps in board-safe copy
-   (`data-joke` / `data-corp` pairs, persisted in localStorage). The rule: **a joke that carries a fact needs a
-   `data-corp` twin**, or corporate mode deletes the fact along with the punchline. Pure aphorism may stand alone.
-   `node scripts/check.mjs` counts the pairs per page so drift stays visible.
-3. **The employer disclosure.** The Axio section on `/cyber-risk-quant/` and the disclaimer on `/about/` are
-   outside the joke toggle on purpose. If the role changes, edit both — and the `<title>`/`description` tags.
+1. **A public email, if you ever want one.** LinkedIn is the contact channel: a link in the front page's
+    nav, and the buttons on the About view. No contact form, no dead mailbox, no scraped address. The work
+    address is deliberately unpublished. (The old `/about/` page carried a `TODO: a public email?` marker;
+    it is archived in git history via the `pre-refresh` tag if a personal address should ever sit beside
+    the badge.)
+2. **Corporate mode on the chrome pages.** The Rolling Thunder page's footer toggle hides every joke and
+    swaps in board-safe copy (`data-joke` / `data-corp` pairs, persisted in localStorage). The rule:
+    **a joke that carries a fact needs a `data-corp` twin**, or corporate mode deletes the fact along with
+    the punchline. Pure aphorism may stand alone. The refreshed front page has no toggle by design.
+3. **The employer disclosure.** The plain-language Axio disclosure sits in the About view of `index.html`
+    ("Plainly stated, because it should be…"), outside any joke toggle on purpose. If the role changes,
+    edit it — and the `<title>`/`description` tags.
 4. **The old Webflow site.** Removed from the working tree in this change (`static/`, `storage/`,
    `.DS_Store`, the old `index.html`). It stays in git history — `git show 671cdc6:index.html` gets the
    last version back if you ever want a screenshot of it.
@@ -239,7 +248,7 @@ this site owner's, and the emulator itself is home-grown.
 ## SorkGPT (stub, honestly labelled)
 
 The interface is finished: sessions in localStorage, streaming render, markdown-lite, settings drawer,
-connection tester, copy buttons, keyboard send. The **wire to Spark-I-Tron 6000 is not built**, and the page says
+connection tester, copy buttons, keyboard send. The **wire to Sork-o-Tron 6000 is not built**, and the page says
 so in a banner rather than pretending.
 
 It already speaks the OpenAI-compatible protocol — `POST <base>/v1/chat/completions` with SSE streaming,
@@ -247,7 +256,7 @@ plus a `/v1/models` probe in Settings. Point the Base URL at something real and 
 
 ### TODO before this is useful
 
-1. **An endpoint the browser may talk to.** Spark-I-Tron 6000 lives on the LAN and won't answer cross-origin
+1. **An endpoint the browser may talk to.** Sork-o-Tron 6000 lives on the LAN and won't answer cross-origin
    requests from `www.sorklin.com`; exposing it directly would put an unauthenticated GPU on the internet.
    Put a small authenticating proxy in front and point the page at that.
 2. **The family gate.** Access control belongs on that proxy, not in this file — anything a browser holds,
@@ -255,15 +264,19 @@ plus a `/v1/models` probe in Settings. Point the Base URL at something real and 
    Cloudflare Access in front of it, or HTTP Basic over TLS. Settings typed into the drawer persist in that
    browser's `localStorage` — fine for your household, not a security boundary.
 3. **Model list.** `MODEL_HINTS` at the top of `assets/js/chat.js`. Free text on purpose, so this is
-   cosmetic — but Spark-I-Tron 6000 should answer to something short.
+   cosmetic — but Sork-o-Tron 6000 should answer to something short.
 
 ---
 
 ## Conventions, if you add a page
 
-- Copy the `<head>` block and the nav/footer from an existing section page; run `node scripts/check.mjs`
+- A new section of the brief/About/Projects site is a **view inside `index.html`** with a hash route
+  (`#/…`) — see `assets/js/brief.js` §8. A standalone page (like the chrome pages) copies the `<head>`
+  block and the nav/footer from `projects/rthunder/index.html`; run `node scripts/check.mjs`
   afterwards — it will catch a broken link or an unbalanced `<div>` immediately.
-- Colours, spacing and fonts are CSS custom properties at the top of `assets/css/site.css`. Don't hardcode hex.
-- Anything animated must sit inside `@media (prefers-reduced-motion: reduce)` handling.
-- Humour is a `data-joke` span with a `data-corp` sibling. Joke optional, sibling required if the sentence
-  matters — corporate mode would otherwise delete the fact along with the punchline.
+- Colours, spacing and fonts are CSS custom properties: at the top of `assets/css/brief.css` for the
+  front page, `assets/css/site.css` for the chrome pages. Don't hardcode hex.
+- Anything animated must sit inside `@media (prefers-reduced-motion: reduce)` handling — `brief.css`
+  turns the front page's three animations off that way.
+- On the chrome pages, humour is a `data-joke` span with a `data-corp` sibling. Joke optional, sibling
+  required if the sentence matters — corporate mode would otherwise delete the fact along with the punchline.

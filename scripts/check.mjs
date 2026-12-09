@@ -51,6 +51,7 @@ if (localOnly.length) note(`local tooling absent, fine if gitignored: ${localOnl
 // strings inside the vendored apps otherwise look like unbalanced markup and
 // like links (they are neither).
 const STANDALONE = [
+  "index.html",                     // the refresh: single-page brief, own stylesheet (brief.css)
   "projects/dnd-shop/index.html",   // vendored single-file app, own chrome
   "projects/rthunder/play/index.html", // game page: full-viewport, no site chrome
   "projects/rthunder/play/probe.html", // developer diagnostic

@@ -1,7 +1,8 @@
 # The Daily Brief — writer contract
 
-`/news/` is a dedicated, machine-written section: **the day's security news —
-AI security and "regular" security — published every morning.** A separate
+The Daily Brief is **machine-written**: **the day's security news —
+AI security and "regular" security — published every morning on the front
+page.** A separate
 process (not this repo's usual editors) owns the content. The only thing it
 ever touches is:
 
@@ -9,8 +10,8 @@ ever touches is:
 news/news.json
 ```
 
-Everything else in this folder is static chrome owned by the site. The page
-(`index.html`) renders the feed client-side from `assets/js/news.js`; nothing
+Everything else in this folder is static chrome owned by the site. The front
+page (`/`) renders the feed client-side from `assets/js/brief.js`; nothing
 else needs to change when a new day is published. **For the step-by-step
 runbook aimed at the writing agent, see `AGENT-INSTRUCTIONS.md`.**
 
@@ -66,31 +67,24 @@ runbook aimed at the writing agent, see `AGENT-INSTRUCTIONS.md`.**
 
 ## What the page shows
 
-Collapsed, each story is: **badge · industry pills · source · title (link) ·
-TL;DR** — nothing else. Each `industry` entry renders as a green pill beside
-the category badge (the NAICS sector name; the code rides the tooltip), and
-an item with no industries shows a single dim **Unspecified** pill instead.
-The dropdown beside the topic tabs filters by industry — it lists only
-sectors actually present in the feed, with counts, plus "Unspecified" — and
-combines with the topic tabs (a story must match both). The title links to
-`url`. Everything else — `summary`, `details`
-(rendered as a dash list) and `links` (rendered as a labelled source list) —
-sits inside a native `<details>` accordion, collapsed by default and labelled
-"Summary · Key facts · Sources" according to what the item actually carries.
-An item with none of those three simply has no accordion. **Every link the
-renderer emits — title and sources alike — opens in a new tab/window**
-(`target="_blank" rel="noopener noreferrer"`, enforced in one place).
+Collapsed, each story card is: **category badge · source · industries ·
+title (link) · TL;DR** — nothing else. The TL;DR is always shown in full,
+never truncated. An item with no industries shows **Unspecified** in its meta
+line. The title opens the story's **on-site page** (`/#/story/<date>/<n>`);
+`url` and `links` are reached through **Sources** — in the card's
+"Summary, key facts, sources +" accordion and on the story page. Everything
+else — `summary`, `details` (labelled key facts) and `links` (a labelled
+source list) — sits inside that accordion, collapsed by default. **Every
+publisher link opens in a new tab** (`target="_blank" rel="noopener"`).
 
-**Anchors** (what the homepage strip deep-links to): each day section gets
-`id="day-<date>"` and each story `id="story-<date>-<n>"`, where `<n>` is the
+**Addresses**: each story lives at `/#/story/<date>/<n>`, where `<n>` is the
 story's **1-based position in that day's `items` array** — derived from the
-feed file itself, so the strip and the page always agree, and stories with
-malformed URLs (which the renderer skips) don't shift later stories' anchors.
-The strip's headlines link to `#story-…` and its "Today's briefing" to the
-top of the newest day (`#day-…`); landing on a story auto-opens its
-accordion. Reordering a day's items after publishing changes that day's
-story anchors (only stale external deep links care); adding a new day never
-does.
+feed file itself, and the same numbering the old `#story-<date>-<n>` anchors
+used (the old `/news/#story-…` addresses redirect). One edition is
+`/#/day/<date>`. Reordering a day's items after publishing shifts that day's
+story addresses (only stale external deep links care); adding a new day
+never does. The industry filter lists all twenty NAICS sectors with counts
+and has no "Unspecified" choice.
 
 ## Schema
 
@@ -107,7 +101,7 @@ does.
 | `items[].title` | string | The headline as summarised, ≤ ~120 characters. Plain text — never HTML or markdown. |
 | `items[].tldr` | string | **One line, always visible** under the title in the collapsed view. Should stand alone: hook + the single most important fact. Plain text. |
 | `items[].source` | string | Publication of the primary link, e.g. `"BleepingComputer"`. Plain text. |
-| `items[].url` | string | **Absolute** `https://` URL of the primary story — the link the title opens (always in a new tab; that rule lives in the renderer, not in the data). |
+| `items[].url` | string | **Absolute** `https://` URL of the primary story — shown under Sources (the title itself opens the story's on-site page). |
 | `items[].summary` | string | 1–3 sentences, shown when the accordion opens. Plain text. No trailing "read more". |
 | `items[].details` | string[] | Optional. The "Key facts" bullets — one fact per string (timelines, versions, CVE ids, attribution, response steps). Omit for thin stories. |
 | `items[].links` | {`label`, `url`}[] | Optional. All sources for the story, primary one first — each rendered as a labelled link that opens in a new tab. `label` is `"Publication — short note"`; `url` must be absolute `https://`. |
@@ -134,27 +128,27 @@ metadata later without a version bump.
    enforces the schema above, so run it before committing/pushing whatever
    transport you use.
 
-That is the entire job. No HTML, no sitemap, no nav edits — the section page,
-homepage strip, and checker all read this one file.
+That is the entire job. No HTML, no sitemap, no nav edits — the front page
+and the checker both read this one file.
 
 ## Guarantees the renderer makes (so the writer doesn't have to)
 
-- Feed content is inserted with `textContent`/attributes only — **markup in
-  any string field is treated as text**, not HTML. Don't put entities or tags
-  in the fields; they will show literally.
-- `url` values that are not absolute `http(s)` links are dropped silently.
+- Feed content is inserted with escaping only — **markup in any string
+  field is treated as text**, not HTML. Don't put entities or tags in the
+  fields; they will show literally.
+- `url` values that are not absolute `http(s)` links are dropped silently
+  (and such items are skipped entirely, without renumbering the others).
 - Days are re-sorted newest-first client-side, but keeping the file sorted is
   part of the contract anyway (the checker enforces it).
 - Missing `source`, `summary`, `tldr`, `details` or `links` degrade gracefully
   (the accordion simply omits the missing sections). A missing/bad `title` or
   `url` is a contract violation (the checker catches it pre-push).
-- Dates are parsed as calendar dates (no timezone slide) and get a
-  "Today"/"Yesterday" tag when they qualify.
+- Dates are parsed as calendar dates (no timezone slide).
 
 ## Local preview
 
 ```powershell
-.\serve.ps1          # from the repo root, then open http://localhost:8080/news/
+.\serve.ps1          # from the repo root, then open http://localhost:8080/
 ```
 
 The page shows a "No briefings yet" state while `days` is empty — the
@@ -178,11 +172,12 @@ of this document is the design contract and the reasoning behind it.
   (`type: "deep-dive"` + `slug` + title/`tldr`/`source` — no body) under its
   day, and the full text lives in `news/deep-dives.json`: an append-only
   library (`version: 1`, `dives[]` with the full `tldr`/`summary`/
-  `details`/`links`) that the 90-day trim never touches. The viewer page
-  `/news/deep-dive/?s=<slug>` renders the body client-side from that
-  library under the same textContent-only safety rules; a missing slug or
-  file renders a readable error state with a way back. The checker
-  cross-validates: every feed card's slug must exist in the library.
+  `details`/`links`) that the 90-day trim never touches. The page
+  `/#/dive/<slug>` renders the body client-side from that library under the
+  same escaping-only safety rules (the old `/news/deep-dive/?s=<slug>`
+  address redirects); a missing slug or file renders a readable error state
+  with a way back. The checker cross-validates: every feed card's slug must
+  exist in the library.
   **The deep-dive agent's runbook is `DEEP-DIVE-INSTRUCTIONS.md`.**
 
 ## Ideas deliberately left out (rough-out scope)

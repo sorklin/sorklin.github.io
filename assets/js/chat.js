@@ -1,5 +1,5 @@
 /* ==========================================================================
-   SorkGPT — front-end for models served on Spark-I-Tron 6000
+   SorkGPT — front-end for models served on Sork-o-Tron 6000
    --------------------------------------------------------------------------
    STATUS: STUB. The interface is finished; the wire is not.
 
@@ -9,7 +9,7 @@
 
    What is deliberately NOT here yet (see README → TODO):
      • auth. When this becomes family-only, access control belongs on a server
-       in front of Spark-I-Tron 6000 — NOT in this file. Anything a browser can send,
+       in front of Sork-o-Tron 6000 — NOT in this file. Anything a browser can send,
        a curious twelve-year-old can read.
      • a CORS-reachable endpoint. A raw model host will refuse cross-origin
        calls from www.sorklin.com; put a small proxy in front of it and point
@@ -27,10 +27,10 @@
     model: "spark-i-tron-6000",               // free-text; also editable in settings
     effort: "medium",
     temperature: 0.7,
-    system: "You are SorkGPT, a concise assistant running on The Sorklin Group's own hardware, on Spark-I-Tron 6000."
+    system: "You are SorkGPT, a concise assistant running on The Sorklin Group's own hardware, on Sork-o-Tron 6000."
   };
 
-  /* Models advertised in the picker. Spark-I-Tron 6000 serves what it serves — edit
+  /* Models advertised in the picker. Sork-o-Tron 6000 serves what it serves — edit
      this list (or just type a name into the box; it is free text on purpose). */
   var MODEL_HINTS = ["spark-i-tron-6000", "qwen3.8-flash", "deepseek-v4-flash-vision", "glm-5.3-flash", "nemotron-3.5-lightning"];
 
@@ -122,7 +122,7 @@
   }
 
   function endpointLabel() {
-    return cfg.baseUrl ? cfg.baseUrl.replace(/^https?:\/\//, "").replace(/\/$/, "") : "Spark-I-Tron 6000 · link down";
+    return cfg.baseUrl ? cfg.baseUrl.replace(/^https?:\/\//, "").replace(/\/$/, "") : "Sork-o-Tron 6000 · link down";
   }
 
   function renderEndpoint() {
@@ -186,10 +186,10 @@
 
   var DEMO_REPLIES = [
     "I'm the stub brain, not the real one. The interface you're looking at is finished — sessions, streaming, " +
-      "settings, the lot. What's missing is the wire from this page to Spark-I-Tron 6000. " +
+      "settings, the lot. What's missing is the wire from this page to Sork-o-Tron 6000. " +
       "Open <b>Settings</b> and point <b>Base URL</b> at a CORS-reachable endpoint and I'll step aside for the actual model.",
     "Answer withheld: no model is connected yet. That's not shyness, it's architecture. " +
-      "Put a small proxy in front of Spark-I-Tron 6000, allow this origin, and this message becomes a real answer.",
+      "Put a small proxy in front of Sork-o-Tron 6000, allow this origin, and this message becomes a real answer.",
     "Hypothetical answer, clearly labelled: your question deserves a model, and there isn't one on the other end of this " +
       "page yet. The demo brain has opinions but no weights.",
     "Demo mode, honestly labelled. I can tell you three things about the real SorkGPT: it speaks the OpenAI-compatible " +
