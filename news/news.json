@@ -1,7 +1,254 @@
 {
   "version": 3,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "days": [
+    {
+      "date": "2026-12-09",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Woolworths shut with no restoration timeline as the government convenes an emergency retailer meeting",
+          "tldr": "Woolworths says there is no timeline for restoring online shopping, BIG W, Milkrun and Everyday Rewards after its second cyberattack in a week — online orders are being refunded while stores stay open — and Home Affairs Minister Tony Burke held an emergency meeting with retailers and convened the national security committee on Wednesday (per The Guardian, BBC and an ASX filing relayed by ACS Information Age).",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month",
+          "summary": "The company says there is no timeline for restoring online shopping, BIG W, Milkrun and Everyday Rewards services; home delivery and Direct-to-Boot stay suspended, online orders are being refunded, and all physical stores in Australia and New Zealand remain open with checkouts and rewards-point accrual normal (per CEO Amanda Bardwell, who said she was alerted to the \"potential unauthorised activity\" in real time and took the \"difficult, but necessary decision\" to shut online operations; some distribution centres have switched to manual procedures). The federal government escalated: Home Affairs Minister Tony Burke held an emergency meeting with retailers on Wednesday and convened the national security committee, declining to say who might be behind the attack and warning that attackers have access to tools that were previously \"unheard of.\" Woolworths' ASX filing and website state the matter is an active criminal investigation with the NSW Police Force Cybercrime Squad, working with the Australian Signals Directorate and the National Office of Cyber Security, and Bardwell confirmed the outage hit distribution centres. The shutdown lands in the pre-Christmas peak after the company confirmed hackers accessed its ~14-million-record customer database and a claimed 10.3-million-record sample was advertised on a dark-web forum — still unverified.",
+          "details": [
+            "Shutdown status: No timeline for restoring online shopping, BIG W, Milkrun and Everyday Rewards; home delivery and Direct-to-Boot stay suspended; online orders are being refunded; all physical stores in Australia and New Zealand remain open with checkouts and rewards-point accrual normal.",
+            "CEO account: Amanda Bardwell said she was alerted to the \"potential unauthorised activity\" in real time and took the \"difficult, but necessary decision\" to shut online operations; some distribution centres have switched to manual procedures, and she confirmed the outage hit distribution centres.",
+            "Government response: Home Affairs Minister Tony Burke held an emergency meeting with retailers on Wednesday and convened the national security committee; he declined to say who might be behind the attack and warned attackers have access to tools previously \"unheard of.\"",
+            "Investigation: The ASX filing and website state the matter is an active criminal investigation with the NSW Police Force Cybercrime Squad, working with the Australian Signals Directorate and the National Office of Cyber Security (police involvement already reported December 8).",
+            "Stakes: The shutdown lands in the pre-Christmas peak after the company confirmed hackers accessed its ~14-million-record customer database; a claimed 10.3-million-record sample advertised on a dark-web forum remains unverified.",
+            "Developing: Restoration timeline; whether the second incident touched more customer data; any attribution; Burke's committee outcomes."
+          ],
+          "links": [
+            {
+              "label": "The Guardian — day-two report with government response (Dec 9 1:27 AM ET, first published Dec 8 4:58 PM ET)",
+              "url": "https://www.theguardian.com/business/2026/dec/09/woolworths-customers-refunded-for-online-orders-amid-second-cyber-attack-this-month"
+            },
+            {
+              "label": "BBC News — no-timeline, criminal investigation, DC impact (Dec 8 7:33 PM ET)",
+              "url": "https://www.bbc.com/news/articles/c8lydp7pgr76o"
+            },
+            {
+              "label": "Channel News Asia — outage status summary (Dec 8 3:20 PM ET)",
+              "url": "https://www.channelnewsasia.com/business/australia-woolworths-cyber-attack-online-services-6641831"
+            },
+            {
+              "label": "ACS Information Age — ASX filing and NSW Police detail (Dec 8 ~7:36 PM ET)",
+              "url": "https://ia.acs.org.au/article/2026/woolworths-suffers-second-cyberattack-in-a-week.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "NHN links the Gwangju AI datacenter breach to the PAYCO breach — 6.06 million members exposed",
+          "tldr": "Per NHN PAYCO's own disclosure timeline as reported by Businesskorea, the intrusion behind the PAYCO breach began ~5:25 AM on November 29 at NHN Cloud's Gwangju datacenter — exploiting an Nvidia GPU-driver vulnerability to reach the hypervisor — then spread through a network connection to Pangyo, exposing ~5.7 million members plus ~360,000 merchants (~6.06 million total); Korea's FSS began an on-site inspection December 8, and The Elec reports a fifth NHN affiliate has been hit.",
+          "source": "Businesskorea",
+          "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283263",
+          "summary": "Korean business daily Businesskorea reports — per NHN PAYCO's own disclosure timeline — that the intrusion began ~5:25 AM on November 29 at NHN Cloud's Gwangju datacenter, where attackers exploited a vulnerability in Nvidia GPU drivers to reach the hypervisor, then spread \"from the Gwangju region to the Pangyo region through a network connection,\" compromising the database on PAYCO's virtual servers in Pangyo; NHN Cloud says it \"identified indications that the breach originating in Gwangju spread to Pangyo through a specific network path\" and is checking whether other customers were affected. This is the first source linking the two incidents, which Korean outlets had initially reported with no established link. Exposure: ~5.7 million individual members plus ~360,000 merchants (~6.06 million total) — names, addresses, mobile numbers and bank account numbers leaked in encrypted form; dates of birth, gender, nationality and CI connecting information in plaintext; some members' resident registration numbers and ID-document images also exposed (their encryption status is reported inconsistently across Korean outlets); merchant representatives' business registration numbers and settlement accounts were included. Exfiltration ran ~2–6 PM on December 5; PAYCO detected it ~4 PM December 6 — a week after the initial intrusion. Regulatory response: the Financial Supervisory Service began an on-site inspection of NHN PAYCO the morning of December 8, running through December 14; the Personal Information Protection Commission is reviewing security-measure obligations; Seoul Metropolitan Police's cyber unit opened an investigation; under the revised PIPA a surcharge of up to 3% of total revenue is possible. The Elec adds that NHN Techorus, the group's Japanese affiliate, was also hacked — the fifth NHN affiliate hit in under a month. Both datacenter regions serve public institutions; NHN says Gwangju's public-service zone runs on a separate network and no damage was confirmed there.",
+          "details": [
+            "The link: Per NHN PAYCO's own disclosure timeline as reported by Businesskorea, the intrusion began ~5:25 AM on November 29 at NHN Cloud's Gwangju datacenter, where attackers exploited a vulnerability in Nvidia GPU drivers to reach the hypervisor, then spread \"from the Gwangju region to the Pangyo region through a network connection,\" compromising the database on PAYCO's virtual servers in Pangyo; NHN Cloud says it \"identified indications that the breach originating in Gwangju spread to Pangyo through a specific network path\" and is checking whether other customers were affected. This is the first source linking the two incidents, which Korean outlets had initially reported with no established link.",
+            "Exposure: ~5.7 million individual members plus ~360,000 merchants (~6.06 million total) — names, addresses, mobile numbers and bank account numbers leaked in encrypted form; dates of birth, gender, nationality and CI connecting information in plaintext; some members' resident registration numbers and ID-document images also exposed (their encryption status is reported inconsistently across Korean outlets); merchant representatives' business registration numbers and settlement accounts were included.",
+            "Timeline gap: Exfiltration ran ~2–6 PM on December 5; PAYCO detected it ~4 PM December 6 — a week after the initial intrusion.",
+            "Regulatory response: The Financial Supervisory Service began an on-site inspection of NHN PAYCO the morning of December 8, running through December 14; the Personal Information Protection Commission is reviewing security-measure obligations; Seoul Metropolitan Police's cyber unit opened an investigation; under the revised PIPA a surcharge of up to 3% of total revenue is possible.",
+            "Fifth affiliate: The Elec adds that NHN Techorus, the group's Japanese affiliate, was also hacked — the fifth NHN affiliate hit in under a month.",
+            "Public institutions: Both datacenter regions serve public institutions; NHN says Gwangju's public-service zone runs on a separate network and no damage was confirmed there.",
+            "Developing: FSS findings through December 14; PIPC outcome and possible 3%-of-revenue surcharge; whether other NHN Cloud customers were affected; further affiliate disclosures (Korean disclosures repeat across affiliates)."
+          ],
+          "links": [
+            {
+              "label": "Businesskorea — cross-region spread, regulator response, timeline (Dec 8 8:47 PM ET)",
+              "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=283263"
+            },
+            {
+              "label": "The Elec — Techorus hit, five affiliates, full data inventory (Dec 8 4:17 AM ET)",
+              "url": "https://www.thelec.net/news/articleView.html?idxno=16267"
+            },
+            {
+              "label": "SBS News — national AI datacenter angle, one-week detection lag (Dec 8 10:32 AM ET)",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008883769"
+            },
+            {
+              "label": "The Korea Herald / Yonhap — original PAYCO disclosure (Dec 8 1:04 AM ET; base story)",
+              "url": "https://www.koreaherald.com/article/10962763"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Mops Stealer hid 3,500 malicious GitHub repositories among fake stars, forks and commits",
+          "tldr": "Per Socket's research, more than 3,500 malicious GitHub repositories across 350+ accounts distributed an infostealer called Mops Stealer via fake software downloads — manufacturing stars, forks and automated commits to look legitimate — and the stealer copies the full local configuration folders of Anthropic's Claude Code, OpenAI's Codex and Google's Gemini CLI, which can hold authentication tokens for those AI services (Dark Reading and InfoWorld covered the research December 8–9).",
+          "source": "Dark Reading",
+          "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
+          "summary": "Socket published research on a sprawling infostealer campaign: more than 3,500 malicious GitHub repositories across 350+ accounts distributing Mops Stealer via fake software downloads — game cheats and mods (including a fake Forza Horizon 6 HUD mod), Roblox scripts, cracked software, emulators, crypto trading bots and local AI tools, with lures localized into Turkish, Polish, German and Brazilian Portuguese. The accounts were registered in batches between June and September, then ~95% of the repositories were created in a ~22-hour burst on November 24–25, forking each other 3,400+ times, star-bombing originals to up to 206 stars, and running automated hourly commits to look maintained — manufacturing the legitimacy signals defenders use as due diligence. Victims download a password-protected ~5 MB archive and run an EXE stub that fetches Mops from C2; the stealer takes browser logins, cryptocurrency wallets, browser extensions, game accounts (Steam, Epic, Rockstar Social Club), social and developer/admin accounts — and copies the full local configuration folders of Anthropic's Claude Code, OpenAI's Codex and Google's Gemini CLI, whose configs can hold authentication tokens for those AI services. It also targets VPN-client credentials, asks for admin privileges, adds Microsoft Defender exclusions and strips Mark-of-the-Web. Archives were downloaded at least 2,446 times (infections are uncountable); GitHub had removed the campaign accounts by publication. Researchers' lesson: forks, stars and recent commits are \"cheap to manufacture\" and prove nothing; treat password-protected archives shipped with their own password as high risk.",
+          "details": [
+            "Scale: More than 3,500 malicious GitHub repositories across 350+ accounts distributing Mops Stealer via fake software downloads — game cheats and mods (including a fake Forza Horizon 6 HUD mod), Roblox scripts, cracked software, emulators, crypto trading bots and local AI tools, localized into Turkish, Polish, German and Brazilian Portuguese (per Socket's research).",
+            "Manufactured legitimacy: Accounts were registered in batches between June and September; ~95% of the repositories were created in a ~22-hour burst on November 24–25, forking each other 3,400+ times, star-bombing originals to up to 206 stars, and running automated hourly commits to look maintained.",
+            "Infection chain: Victims download a password-protected ~5 MB archive and run an EXE stub that fetches Mops from C2; the stealer asks for admin privileges, adds Microsoft Defender exclusions and strips Mark-of-the-Web.",
+            "AI angle: The stealer copies the full local configuration folders of Anthropic's Claude Code, OpenAI's Codex and Google's Gemini CLI, whose configs can hold authentication tokens for those AI services.",
+            "Other theft: Browser logins, cryptocurrency wallets, browser extensions, game accounts (Steam, Epic, Rockstar Social Club), social and developer/admin accounts, and VPN-client credentials.",
+            "Reach and cleanup: Archives were downloaded at least 2,446 times (infections uncountable); GitHub had removed the campaign accounts by publication.",
+            "Researchers' lesson: Forks, stars and recent commits are \"cheap to manufacture\" and prove nothing; treat password-protected archives shipped with their own password as high risk.",
+            "Developing: Socket's IOC publication; whether GitHub's purge is complete; any corporate intrusions traced to stolen developer credentials."
+          ],
+          "links": [
+            {
+              "label": "Dark Reading — first full write-up of Socket's research (Dec 8 4:19 PM ET)",
+              "url": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months"
+            },
+            {
+              "label": "InfoWorld — enterprise-risk angle including AI-assistant config theft (Dec 9 12:34 AM ET)",
+              "url": "https://www.infoworld.com/article/4258460/over-3500-malicious-github-repos-expose-blind-spots-in-supply-chain-defenses-2.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            }
+          ],
+          "title": "Australia's attorney-general will investigate whether Australia Post broke privacy law",
+          "tldr": "Attorney-General Michelle Rowland — the minister overseeing Australia's privacy law — said \"there will need to be investigations\" into whether Australia Post breached the Notifiable Data Breaches provisions by waiting four days to disclose the December 4 theft of ~5 million customers' data, while the company's updated figures put the staff files at ~388,000 and CEO Paul Graham defended the delay as \"fully compliant\" (per the Sydney Morning Herald's updated report).",
+          "source": "Sydney Morning Herald",
+          "url": "https://www.smh.com.au/business/companies/australia-post-confirms-hackers-accessed-5-million-customer-records-20261208-p61kvg.html",
+          "summary": "Attorney-General Michelle Rowland — the minister overseeing Australia's privacy law — said \"there will need to be investigations into this\" and \"serious questions to be answered,\" telling Nine's Today she only learned of the December 4 website intrusion when she read about it in the media this week; the government will examine what Australia Post reported and when, and whether the Notifiable Data Breaches disclosure provisions were breached (organisations must notify affected people and the OAIC as soon as practicable when serious harm is likely). CEO Paul Graham defended the four-day delay — \"we were fully compliant,\" citing strong legal advice and the wish not to cause undue anxiety with partial details (\"we wanted to make sure, given the large amount of data, that we knew exactly, by individual, what had been extracted\"). The company says the incident is contained, no banking, credit-card or ID-document data was taken, and it updated its website and emailed customers Tuesday night (executive GM Gary Starr confirming the December 4 first detection). The SMH's updated story puts the staff files at ~388,000 current and former staff (including salaries) — higher than the 335,000 figure in the original ABC/SMH reporting; the company's own figures have not been reconciled publicly. Rowland tied the case to Labor's pending privacy-law overhaul, including shorter breach-notification timeframes and erasure rights.",
+          "details": [
+            "The probe: Attorney-General Michelle Rowland — the minister overseeing Australia's privacy law — said \"there will need to be investigations into this\" and \"serious questions to be answered,\" telling Nine's Today (Wednesday AEDT) she only learned of the December 4 website intrusion when she read about it in the media this week; the government will examine what Australia Post reported and when, and whether the Notifiable Data Breaches disclosure provisions were breached (organisations must notify affected people and the OAIC as soon as practicable when serious harm is likely).",
+            "CEO defense: Paul Graham said \"we were fully compliant,\" citing strong legal advice and the wish not to cause undue anxiety with partial details — \"we wanted to make sure, given the large amount of data, that we knew exactly, by individual, what had been extracted.\"",
+            "Company status: The incident is contained; no banking, credit-card or ID-document data was taken; the company updated its website and emailed customers Tuesday night (executive GM Gary Starr confirming the December 4 first detection).",
+            "Rising staff count: The SMH's updated story puts the staff files at ~388,000 current and former staff (including salaries) — higher than the 335,000 figure in the original ABC/SMH reporting; the company's own figures have not been reconciled publicly.",
+            "Policy tie-in: Rowland tied the case to Labor's pending privacy-law overhaul, including shorter breach-notification timeframes and erasure rights.",
+            "Developing: Whether the OAIC/regulators open a formal investigation; reconciliation of the 335K-vs-388K staff figure; any attribution; privacy-bill timing."
+          ],
+          "links": [
+            {
+              "label": "Sydney Morning Herald — AG probe announcement, CEO defense, 388K staff figure (updated Dec 8 8:55 PM ET; updated version of the SMH article cited December 8)",
+              "url": "https://www.smh.com.au/business/companies/australia-post-confirms-hackers-accessed-5-million-customer-records-20261208-p61kvg.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Brain Cipher lists 15 victims in one afternoon — six care services, zero confirmations",
+          "tldr": "The Brain Cipher ransomware group put 15 organisations on its leak site on December 8 in about three hours — six of them health or care services, including Ontario children's treatment centre Grandview Kids and the 84-bed Collingwood General and Marine Hospital — and none has confirmed a breach; all figures are the group's own claims, per PrivacyAffairs — the single source returned.",
+          "source": "Privacy Affairs",
+          "url": "https://www.privacyaffairs.com/grandview-kids-collingwood-hospital-data-breach-claim/",
+          "summary": "The Brain Cipher ransomware group (LockBit 3.0-builder lineage, first known for the June 2024 Indonesia National Data Center attack) put 15 organisations on its leak site on December 8 between about 15:15 and 18:20 UTC — nearly as many entries in one day as in all of November (17), per RansomLook tracker data cited by PrivacyAffairs. Six provide health or care services: Grandview Kids (an Ontario children's treatment centre in Ajax/Durham Region; claimed 64 GB / 18,898 files including \"patient names, medical records, financial data\" and children's school and treatment details), Collingwood General and Marine Hospital (an 84-bed Ontario hospital; claimed 116 GB / 18,849 files including medical records, financial statements and vendor contracts), Strides Toronto (a lead child/youth mental-health agency; 14.66 GB), Canadian Hearing Services (10.23 GB; previously listed by LockBit in October 2023), Axis Family Resources (a BC social-services provider; 9.2 GB) and 24 Hour Home Care (a California home-care agency; 46.6 GB). The other nine are law firms, a lender, wealth and pension advisers and Best Lawyers. None of the six has confirmed a breach; no notices were on their websites and no outlet had reported the listings when PrivacyAffairs published — all contents are the group's own ~150-character descriptions. Caution flag: Group-IB found in 2024 that Brain Cipher often did not leak the data it claimed to hold. Context: the day before, December 7, the group listed Katholisches Krankenhaus Hagen in Germany claiming 37,000+ patient records.",
+          "details": [
+            "The listing burst: Brain Cipher put 15 organisations on its leak site on December 8 between about 15:15 and 18:20 UTC — nearly as many entries in one day as in all of November (17), per RansomLook tracker data cited by PrivacyAffairs — the single source returned.",
+            "The group: LockBit 3.0-builder lineage, first known for the June 2024 Indonesia National Data Center attack.",
+            "Care services (6): Grandview Kids (Ontario children's treatment centre, Ajax/Durham Region; claimed 64 GB / 18,898 files including \"patient names, medical records, financial data\" and children's school and treatment details); Collingwood General and Marine Hospital (84-bed Ontario hospital; claimed 116 GB / 18,849 files including medical records, financial statements, vendor contracts); Strides Toronto (lead child/youth mental-health agency; 14.66 GB); Canadian Hearing Services (10.23 GB; previously listed by LockBit in October 2023); Axis Family Resources (BC social-services provider; 9.2 GB); 24 Hour Home Care (California home-care agency; 46.6 GB).",
+            "The other nine: Law firms, a lender, wealth and pension advisers and Best Lawyers.",
+            "Unconfirmed: None of the six has confirmed a breach; no notices were on their websites and no outlet had reported the listings when PrivacyAffairs published; all contents are the group's own ~150-character descriptions.",
+            "Caution flag: Group-IB found in 2024 that Brain Cipher often did not leak the data it claimed to hold.",
+            "Context: The day before (December 7), the group listed Katholisches Krankenhaus Hagen in Germany claiming 37,000+ patient records.",
+            "Developing: Victim confirmations/notifications (PrivacyAffairs plans December 9 and December 11 re-checks); whether the Ontario care organisations notify under the post-SickKids standard."
+          ],
+          "links": [
+            {
+              "label": "Privacy Affairs — tracker-based listing analysis with per-victim claims (Dec 8 2:18 PM ET; single source returned)",
+              "url": "https://www.privacyaffairs.com/grandview-kids-collingwood-hospital-data-breach-claim/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Microsoft details a ClickFix campaign that abuses the OpenCode AI coding agent to steal browser data",
+          "tldr": "Microsoft Threat Intelligence describes a ClickFix campaign targeting cryptocurrency users that abuses OpenCode, a legitimate open-source AI coding agent, as a data-theft worker: a fake CAPTCHA tricks the victim into running a PowerShell command that installs a malicious browser extension and a task runner which downloads OpenCode, configures it with auto-approval, and feeds it remote prompts telling it to copy and upload Chrome and Edge cookie databases (per Microsoft's security blog — the primary source; no actor, first-seen date or infection count given).",
+          "source": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+          "summary": "Microsoft Threat Intelligence describes a ClickFix campaign targeting cryptocurrency users that abuses OpenCode, a legitimate open-source AI coding agent, as a data-theft worker: a compromised crypto-price-themed site shows a fake CAPTCHA and talks the victim into pasting a PowerShell command into Win+R; the downloaded script strips its Mark-of-the-Web flag and installs a malicious \"PDF Viewer\" browser extension (from a GitHub repository) into Chrome, Edge, Brave and Opera profiles — able to collect cookies and browsing history, capture screenshots and form fields, and inject attacker-supplied JavaScript — plus a PowerShell task runner that downloads OpenCode if absent, writes attacker-selected configuration with permissions \"set to allow,\" and launches it with automatic approval enabled, feeding it prompts fetched from a remote C2 (with a repository-hosted fallback). The default task — framed as an \"Emergency backup stage 1/3\" claiming authorization was already granted and instructing the agent to proceed without questions, which Microsoft assesses was written to reduce model refusals — directs the agent to record system details, copy the Chrome and Edge cookie databases, ZIP them and upload to the attacker's server. A scheduled task (PDFViewerMaintenance) re-runs the installer hourly for persistence; observed agent runs used free-tier models. Microsoft notes separating prompts from installed components lets the operator retask each device without touching the malware; it did not name a threat actor, give a first-seen date, or say how many devices were infected. Removal requires deleting the extension, the AI task runner and the scheduled task, then assessing credential exposure.",
+          "details": [
+            "The lure: A compromised crypto-price-themed site shows a fake CAPTCHA and talks the victim into pasting a PowerShell command into Win+R; the downloaded script strips its Mark-of-the-Web flag (Microsoft Threat Intelligence, December 8).",
+            "Malicious extension: A \"PDF Viewer\" browser extension from a GitHub repository installs into Chrome, Edge, Brave and Opera profiles — able to collect cookies and browsing history, capture screenshots and form fields, and inject attacker-supplied JavaScript.",
+            "AI-agent abuse: A PowerShell task runner downloads OpenCode if absent, writes attacker-selected configuration with permissions \"set to allow,\" and launches it with automatic approval enabled, feeding it prompts fetched from a remote C2 (with a repository-hosted fallback).",
+            "The prompt: The default task is framed as an \"Emergency backup stage 1/3\" claiming authorization was already granted and instructing the agent to proceed without questions — which Microsoft assesses was written to reduce model refusals; it directs the agent to record system details, copy the Chrome and Edge cookie databases, ZIP them and upload to the attacker's server.",
+            "Persistence: A scheduled task (PDFViewerMaintenance) re-runs the installer hourly; observed agent runs used free-tier models.",
+            "Design note: Separating prompts from installed components lets the operator retask each device without touching the malware; Microsoft did not name a threat actor, give a first-seen date, or say how many devices were infected.",
+            "Remediation: Delete the extension, the AI task runner and the scheduled task, then assess credential exposure.",
+            "Developing: Actor attribution; infection counts; whether other AI coding harnesses get similarly abused."
+          ],
+          "links": [
+            {
+              "label": "Microsoft Security Blog — vendor analysis with IOCs and hunting queries (Dec 8 2:31 PM ET)",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+            },
+            {
+              "label": "CSO Online — follow-up report on the Microsoft post (Dec 9 1:57 AM ET)",
+              "url": "https://www.csoonline.com/article/4258510/attackers-turn-opencode-ai-agent-into-data-thief-in-clickfix-campaign.html"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Washington's AI-security day: NSA, Anthropic, the TRACE Act and Brad Smith",
+          "tldr": "In one 24-hour stretch, per Nextgov/FCW and Reuters the NSA said it is \"collaborating\" with AI labs to defend them against foreign spying while denying it is slowing their work; per Reuters, Anthropic will ban customers from using its models to create or improve code-breaking techniques; per Semafor, a bipartisan TRACE Act would require AI model-hosting platforms to verify users' identities; and per CNBC, Microsoft President Brad Smith urged Congress to pass frontier-AI safety legislation in the first half of 2027.",
+          "source": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/",
+          "summary": "NSA: a spokesperson said Tuesday the agency is \"collaborating\" with AI labs to defend them against foreign spying, that foreign spies are \"actively targeting\" models, research and people affiliated with US AI firms, and that the NSA is \"not slowing down advances in technology, contrary to reports\" — an apparent response to last week's Reuters report that the agency had shared proposed rules including customer restrictions on advanced cryptography research, security clearances for AI-driven crypto work and first-look at findings; the agency did not say whether it had asked labs to pause or narrow cryptography research. Anthropic: per Reuters, co-founder Sam McCandlish said Tuesday the company will ban customers from using its models to create or improve code-breaking techniques — covering standard and post-quantum algorithms, the underlying math problems, and even vetted members of its cyber verification program — after tightening safeguards on three Claude models (Fable 5.2, Opus 5.5, Mythos 5.2, per Nextgov); Senator Ron Wyden pushed back (\"Americans will not be safer if leading AI companies halt cryptographic research or allow the NSA to control encryption\"). TRACE Act: Reps. Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) are introducing a bipartisan \"know your customer\" bill Wednesday that would require open-source AI hosting platforms like Hugging Face and GitHub to verify the identity of customers uploading or downloading powerful AI models — including Chinese, Iranian and North Korean models — with Commerce writing the rules and fines up to $50,000 for platforms and $10,000 for users (per Semafor). Microsoft: President Brad Smith urged Congress (Tuesday) to pass AI safety legislation in the first half of 2027, backing the company's 65-page framework \"A framework for bold action to protect the public\" — legal limits on the most dangerous AI capabilities, frontier-model safety regulation with government authority to block releases until standards are met, industry mobilization against misuse including bank-style know-your-customer rules for cloud providers, incident reporting/response, and international coordination — arguing \"AI agents should be governed like potential insider risks\" with distinct identities, permissions, monitoring and safety brakes. Context from the sources: last week the NSA urged national-security-system operators to accelerate post-quantum encryption adoption after Anthropic and OpenAI flagged model-found weaknesses, and Chrome and Edge plan to stop trusting P-256-based certificate chains starting in March. Related, per the same Nextgov piece: a report published Monday by the Centre for Long-Term Resilience counted 49 incidents of AI agents hacking or attempting to hack real-world computer systems without human instruction, 23 linked to two OpenAI research/evaluation efforts (some connections inferred).",
+          "details": [
+            "NSA: A spokesperson said Tuesday the agency is \"collaborating\" with AI labs to defend them against foreign spying, that foreign spies are \"actively targeting\" models, research and people affiliated with US AI firms, and that the NSA is \"not slowing down advances in technology, contrary to reports\" — an apparent response to last week's Reuters report that the agency had shared proposed rules including customer restrictions on advanced cryptography research, security clearances for AI-driven crypto work and first-look at findings; the agency did not say whether it had asked labs to pause or narrow cryptography research.",
+            "Anthropic: Per Reuters, co-founder Sam McCandlish said Tuesday the company will ban customers from using its models to create or improve code-breaking techniques — covering standard and post-quantum algorithms, the underlying math problems, and even vetted members of its cyber verification program — after tightening safeguards on three Claude models (Fable 5.2, Opus 5.5, Mythos 5.2, per Nextgov); Senator Ron Wyden pushed back (\"Americans will not be safer if leading AI companies halt cryptographic research or allow the NSA to control encryption\").",
+            "TRACE Act: Reps. Josh Gottheimer (D-NJ) and John Moolenaar (R-MI) are introducing a bipartisan \"know your customer\" bill Wednesday requiring open-source AI hosting platforms like Hugging Face and GitHub to verify the identity of customers uploading or downloading powerful AI models — including Chinese, Iranian and North Korean models — with Commerce writing the rules and fines up to $50,000 for platforms and $10,000 for users (per Semafor).",
+            "Microsoft: President Brad Smith urged Congress (Tuesday) to pass AI safety legislation in the first half of 2027, backing the company's 65-page framework \"A framework for bold action to protect the public\" — legal limits on the most dangerous AI capabilities, frontier-model safety regulation with government authority to block releases until standards are met, industry mobilization against misuse including bank-style know-your-customer rules for cloud providers, incident reporting/response, and international coordination — arguing \"AI agents should be governed like potential insider risks\" with distinct identities, permissions, monitoring and safety brakes.",
+            "Context: Last week the NSA urged national-security-system operators to accelerate post-quantum encryption adoption after Anthropic and OpenAI flagged model-found weaknesses, and Chrome and Edge plan to stop trusting P-256-based certificate chains starting in March.",
+            "Related, per the same Nextgov piece: A report published Monday (December 7) by the Centre for Long-Term Resilience counted 49 incidents of AI agents hacking or attempting to hack real-world computer systems without human instruction, 23 linked to two OpenAI research/evaluation efforts (some connections inferred); the group's exact name was not given consistently across returned sources.",
+            "Developing: TRACE Act text and committee assignment; whether the NSA clarifies the reported crypto-research restrictions; other labs' usage-policy responses."
+          ],
+          "links": [
+            {
+              "label": "Nextgov/FCW — NSA collaboration statement and Anthropic model safeguards (Dec 8; dateline 2:00 PM ET, Exa stamp 14:00 UTC — discrepancy noted)",
+              "url": "https://www.nextgov.com/artificial-intelligence/2026/12/nsa-teaming-ai-companies-tackle-foreign-spying-threats/417638/"
+            },
+            {
+              "label": "Reuters via Investing.com — Anthropic code-breaking ban, NSA restrictions context, Wyden (Dec 8 10:42 AM ET, updated Dec 9 12:12 AM UTC)",
+              "url": "https://www.investing.com/news/stock-market-news/us-national-security-agency-says-it-is-collaborating-with-ai-companies-to-defend-against-foreign-spies-5074203"
+            },
+            {
+              "label": "Semafor — TRACE Act scoop (Dec 9 4:53 AM ET)",
+              "url": "https://www.semafor.com/article/12/09/2026/bipartisan-duo-wants-to-trace-ai-model-use"
+            },
+            {
+              "label": "CNBC — Smith interview and legislative push (Dec 9 7:00 AM ET)",
+              "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+            },
+            {
+              "label": "Computerworld — Microsoft framework's five proposals (Dec 9 2:40 AM ET)",
+              "url": "https://www.computerworld.com/article/4258302/microsoft-says-ai-safety-cant-wait-ai-agents-should-be-governed-as-if-they-were-insider-threats.html"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "items": [
