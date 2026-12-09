@@ -352,6 +352,91 @@ if (!existsSync(divesPath)) {
   }
 }
 
+/* 5e. the threat-actor dossier feed --------------------------------------- */
+// news/threat-actors.json is GENERATED from the dossier project in
+// /work/security (scripts/build-threat-actors.mjs there) — never hand-edited.
+// Story links must resolve to real items in the two feeds above.
+const taPath = path.join(ROOT, "news", "threat-actors.json");
+const newsIndex = new Set(); // "news|date|slug-or-url" for link resolution
+if (existsSync(newsJsonPath)) {
+  try {
+    const feed = JSON.parse(readFileSync(newsJsonPath, "utf8"));
+    for (const d of feed.days || []) {
+      newsIndex.add(`news|${d.date}`);
+      for (const it of d.items || []) newsIndex.add(`news|${d.date}|${it.slug || it.url}`);
+    }
+  } catch { /* already reported by 5c */ }
+}
+if (existsSync(divesPath)) {
+  try {
+    const lib = JSON.parse(readFileSync(divesPath, "utf8"));
+    for (const dv of lib.dives || []) newsIndex.add(`deep-dive|${dv.date}|${dv.slug}`);
+  } catch { /* already reported by 5d */ }
+}
+const CLAIM_TYPES = new Set(["self-claim", "vendor-attributed", "ecosystem-inferred"]);
+if (!existsSync(taPath)) {
+  note("news/threat-actors.json absent — no threat-actor dossier feed yet");
+} else {
+  try {
+    const ta = JSON.parse(readFileSync(taPath, "utf8"));
+    if (typeof ta !== "object" || ta === null || Array.isArray(ta)) throw new Error("root must be an object");
+    if (ta.version !== 1) throw new Error("version must be 1");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ta.updated || ""))) throw new Error("updated must be YYYY-MM-DD (a date, never a timestamp)");
+    if (!Array.isArray(ta.actors)) throw new Error("actors must be an array");
+    const ids = new Set();
+    let linkCount = 0, eventCount = 0, attackCount = 0;
+    ta.actors.forEach((a, i) => {
+      const where = `actors[${i}]`;
+      if (!a || typeof a !== "object" || Array.isArray(a)) throw new Error(`${where} must be an object`);
+      if (typeof a.id !== "string" || !/^[a-z0-9][a-z0-9.-]*$/.test(a.id)) throw new Error(`${where}.id must be a lowercase slug`);
+      if (ids.has(a.id)) throw new Error(`duplicate actor id ${a.id}`);
+      ids.add(a.id);
+      if (typeof a.name !== "string" || !a.name.trim()) throw new Error(`${where}.name missing`);
+      if (a.entry_type !== undefined && !["dossier", "long-tail", "cross-reference stub"].includes(a.entry_type)) {
+        warn(`${where}.entry_type "${a.entry_type}" is unknown`);
+      }
+      // claim typing: every typed event must use the canonical vocabulary
+      for (const [k, ev] of (a.events || []).entries()) {
+        eventCount++;
+        if (ev.claim_type !== null && ev.claim_type !== undefined && !CLAIM_TYPES.has(ev.claim_type)) {
+          warn(`${where}.events[${k}].claim_type "${ev.claim_type}" is not one of ${[...CLAIM_TYPES].join(", ")}`);
+        }
+      }
+      for (const [k, row] of (a.attack || []).entries()) {
+        attackCount++;
+        if (row.technique_id !== null && row.technique_id !== undefined && !/^T\d{4}(?:\.\d{3})?$/.test(row.technique_id)) {
+          warn(`${where}.attack[${k}] technique_id "${row.technique_id}" is not a MITRE technique ID (Txxxx[.xxx])`);
+        }
+        if (row.confidence !== null && row.confidence !== undefined && (row.confidence < 0 || row.confidence > 100)) {
+          warn(`${where}.attack[${k}].confidence ${row.confidence} is outside 0–100`);
+        }
+      }
+      // story links: only real items in the two feeds, newest-first per actor
+      let prevDate = null;
+      for (const [k, l] of (a.story_links || []).entries()) {
+        linkCount++;
+        if (l.feed !== "news" && l.feed !== "deep-dive") throw new Error(`${where}.story_links[${k}].feed must be "news" or "deep-dive"`);
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(String(l.date || ""))) throw new Error(`${where}.story_links[${k}].date must be YYYY-MM-DD`);
+        if (prevDate && l.date > prevDate) warn(`${where}.story_links[${k}] is out of date order`);
+        prevDate = l.date;
+        const itemKey = `${l.feed}|${l.date}|${l.slug || l.url}`;
+        if (!newsIndex.has(itemKey)) {
+          bad(`${where}.story_links[${k}] → no such item: ${l.feed} ${l.date} ${l.slug || l.url}`);
+        }
+        if (typeof l.title !== "string" || !l.title.trim()) warn(`${where}.story_links[${k}] has no title`);
+      }
+      for (const [k, s] of (a.sources || []).entries()) {
+        if (typeof s.url !== "string" || !/^https?:\/\//i.test(s.url)) {
+          warn(`${where}.sources[${k}] is not an absolute http(s) URL`);
+        }
+      }
+    });
+    good(`threat-actor dossier feed OK: ${ta.actors.length} actor(s), ${eventCount} event(s), ${attackCount} ATT&CK row(s), ${linkCount} approved story link(s)`);
+  } catch (e) {
+    bad("news/threat-actors.json: " + e.message);
+  }
+}
+
 /* 6. size report -------------------------------------------------------- */
 // The Rolling Thunder payload is COMMITTED on purpose (projects/rthunder/play/assets/):
 // the site ships its own build so every client can play. GitHub's per-file hard
