@@ -1,7 +1,234 @@
 {
   "version": 3,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "days": [
+    {
+      "date": "2026-12-12",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            }
+          ],
+          "title": "APEXX breach exposes data of about 575,000 Ryanair, Jet2 and Virgin Atlantic passengers",
+          "tldr": "Ryanair says a breach at third-party payment provider APEXX exposed names, contact details and booking reference numbers of about 500,000 of its passengers — no payment information involved — and has halted APEXX processing of its payments \"pending a full resolution\"; Jet2 counts about 75,000 customers affected, including 23 whose payment details were accessed, and Virgin Atlantic about 100.",
+          "source": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o",
+          "summary": "Ryanair says a data breach at APEXX, a London-headquartered third-party payment service provider, exposed names, contact details and booking reference numbers of about 500,000 Ryanair passengers — with no payment information involved and no impact on Ryanair's own IT systems — and that it has halted APEXX processing of its payments \"pending a full resolution,\" notified data-protection authorities and is protecting the affected bookings from unauthorised interference. Jet2 says about 75,000 of its customers were affected in the same breach, including 23 whose payment details were accessed (all contacted), and Virgin Atlantic says about 100 customers were affected with no payment information compromised (APEXX processes under 1% of its transactions). APEXX confirmed a \"security incident affecting part of our systems\" that it says was \"quickly contained,\" with services operating normally. Other UK travel and retail names disclosed the same day: Wizz Air says an unauthorised third party accessed email addresses linked to wizzair.com customer accounts (hard.fyi's tracker claims password hashes were exposed — unconfirmed, and contradicting the airline's account), Premier Inn is investigating unauthorised access to booking information it says is unrelated to APEXX, and Gumtree says some data was copied including contact details and hashed passwords (see story 5). The Irish Times flags targeted-scam exposure for affected passengers.",
+          "details": [
+            "Ryanair: a breach at third-party payment service provider APEXX (London-headquartered) exposed names, contact details and booking reference numbers of about 500,000 passengers — no payment information, no impact on Ryanair's own IT systems; APEXX processing of Ryanair payments halted \"pending a full resolution\"; data-protection authorities notified; affected bookings protected from unauthorised interference.",
+            "Jet2: about 75,000 customers affected in the same APEXX breach, including 23 whose payment details were accessed — all contacted.",
+            "Virgin Atlantic: about 100 customers affected, no payment information compromised; APEXX processes under 1% of its transactions.",
+            "APEXX: confirmed a \"security incident affecting part of our systems\" that it says was \"quickly contained,\" with services operating normally.",
+            "Wizz Air (separate, same day): an unauthorised third party accessed email addresses linked to wizzair.com customer accounts in a Thursday incident; the airline is notifying customers and authorities; hard.fyi's tracker claims password hashes were exposed — unconfirmed and contradicting the airline's account.",
+            "Premier Inn (separate): investigating unauthorised access to booking information, which it says is unrelated to APEXX.",
+            "Gumtree (separate): some data was copied including contact details and hashed passwords — see story 5.",
+            "Scam exposure: The Irish Times flags targeted-scam exposure for affected passengers.",
+            "Developing: who breached APEXX is unknown (Reuters could not reach APEXX outside business hours); whether more airlines on APEXX's client list disclose; Wizz Air's exact scope."
+          ],
+          "links": [
+            {
+              "label": "BBC News — UK national broadcaster, first report on the airline breaches (Dec 11, updated)",
+              "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o"
+            },
+            {
+              "label": "The Irish Times — Irish national daily on the Ryanair breach (Dec 11)",
+              "url": "https://www.irishtimes.com/business/2026/12/11/personal-details-of-half-a-million-ryanair-passengers-compromised-in-data-breach/"
+            },
+            {
+              "label": "CNBC/Reuters — wire follow-up on the European budget-airline breaches (Dec 12)",
+              "url": "https://www.cnbc.com/2026/12/12/data-breaches-hit-european-budget-airlines-including-ryanair-wizz-air.html"
+            },
+            {
+              "label": "AP — wire coverage of the Ryanair, Jet2 and Wizz Air breaches (Dec 12)",
+              "url": "https://apnews.com/article/ryanair-jet2-wizz-air-data-breach-f55b74dd4ef656c81f7b755b0c1205fd"
+            },
+            {
+              "label": "Al Jazeera — news report on Ryanair's confirmation (Dec 12)",
+              "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "22",
+              "name": "Utilities"
+            }
+          ],
+          "title": "Australia's breach wave reaches the Attorney-General's Department, David Jones, Virgin Australia and Tasmania",
+          "tldr": "Australia's multi-victim week widened: the federal Attorney-General's Department confirmed an incident exposing Family Dispute Resolution register practitioners' personal data, David Jones and Virgin Australia disclosed breaches, Tasmania isolated a hacked internal system, and Queensland's justice-department phishing incident now counts 11,300 documents accessed — including closed and children's court judgments — with 12 so far containing confidential victim or witness information.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis",
+          "summary": "The federal Attorney-General's Department confirmed Friday it was the target of a cyber incident exposing the personal information of practitioners on the Family Dispute Resolution register — full names, gender, emails, phone numbers, residential addresses, dates of birth — and says the incident is contained with notifications underway. David Jones disclosed Friday night that hackers accessed a customer-information system holding names, email and postal addresses, phone numbers, dates of birth and historical purchase details (no credit cards stored; email-version Rewards-voucher redemptions suspended in store; password resets required). Virgin Australia said Friday an unauthorised party accessed information on current and former employees and contractors — names, work emails, job titles — while its own systems remain secure. The Tasmanian government said an internal ICT system was hacked overnight Friday and promptly isolated, with a spokesperson saying no personal data was compromised. Queensland's justice department phishing incident escalated: Minister Steve Minnikin confirmed Saturday that 11,300 documents were accessed (up from earlier figures), including judgments from closed and children's courts, spanning Court and Tribunal Services, the DPP, Public Guardian, Liquor and Gaming and Forensic Science Queensland — about 81% analysed, with 12 documents so far containing confidential information about victims or witnesses. Two further Queensland incidents are separate: the QRIDA grant-application portal (12 individual profiles accessed; portal offline within an hour) and the Yurika/Energy Queensland home energy-meter platform, taken offline after \"unauthorised access\" by a third party, plus precautionary takedowns of government websites for \"a Microsoft issue\" patchwork. Per CIO Monitor — the single outlet reporting it, so treat as not confirmed — federal agencies and regulators on Thursday summoned hundreds of financial organisations to an emergency briefing and ordered stronger IT defences, with Home Affairs Minister Tony Burke saying \"cyberattacks are certain and constant.\"",
+          "details": [
+            "Attorney-General's Department (federal): confirmed Friday it was the target of a cyber incident exposing the personal information of practitioners on the Family Dispute Resolution register — full names, gender, emails, phone numbers, residential addresses, dates of birth; the department says the incident is contained and notifications are underway.",
+            "David Jones: disclosed Friday night that hackers accessed a customer-information system holding names, email and postal addresses, phone numbers, dates of birth and historical purchase details; no credit cards stored; email-version Rewards-voucher redemptions suspended in store; password resets required.",
+            "Virgin Australia: an unauthorised party accessed information on current and former employees and contractors — names, work emails, job titles; the airline says its own systems remain secure.",
+            "Tasmania: an internal ICT system was hacked overnight Friday and promptly isolated; a spokesperson says no personal data was compromised; the department was not named (Science Minister Felix Ellis quoted).",
+            "Queensland justice department: Minister Steve Minnikin confirmed Saturday that 11,300 documents were accessed (up from 11,200/2,700 earlier figures), including judgments from closed and children's courts, spanning Court and Tribunal Services, the DPP, Public Guardian, Liquor and Gaming and Forensic Science Queensland; about 81% analysed, with 12 documents so far containing confidential information about victims or witnesses (a Saturday statement earlier said 3,500 court documents with 12 confidential).",
+            "QRIDA (separate): 12 individual profiles accessed in the grant-application portal; portal offline within an hour.",
+            "Yurika/Energy Queensland (separate): the home energy-meter platform was taken offline after \"unauthorised access\" by a third party; details pending.",
+            "Government websites: precautionary takedowns for \"a Microsoft issue\" patchwork.",
+            "Emergency briefing (single source): per CIO Monitor — the single outlet reporting it, do not present as confirmed — federal agencies and regulators on Thursday summoned hundreds of financial organisations to an emergency briefing and ordered stronger IT defences, with Home Affairs Minister Tony Burke saying \"cyberattacks are certain and constant,\" and the ASD warning of fraudulent IT-support phone calls while reportedly nearing identification of those responsible (\"not a single actor\").",
+            "Developing: Yurika/Energy Queensland details pending; whether mainstream outlets confirm the Thursday financial-sector briefing."
+          ],
+          "links": [
+            {
+              "label": "The Guardian — AU-national roundup of the breach wave (Dec 11, updated 12:30 PM ET)",
+              "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-everything-we-know-so-far-on-data-hacking-crisis"
+            },
+            {
+              "label": "SBS News — report on the widening breaches (Dec 12, 1:32 PM AEDT)",
+              "url": "https://www.sbs.com.au/news/article/cyber-attacks-cause-mass-disruption-worldwide-as-more-australian-companies-breached/aqxajbe94"
+            },
+            {
+              "label": "WA Today — Nine papers on the new Queensland victims (Dec 12)",
+              "url": "https://www.watoday.com.au/national/queensland/more-victims-exposed-in-queensland-cyberattack-as-fresh-breach-emerges-20261212-p61ly7.html"
+            },
+            {
+              "label": "ABC News — report on victims' and witnesses' information accessed (Dec 12)",
+              "url": "https://www.abc.net.au/news/2026-12-12/victims-witnesses-information-accessed-justice-dept-scam/107492478"
+            },
+            {
+              "label": "ABC News — report on the Tasmanian government cyber attack (Dec 12)",
+              "url": "https://www.abc.net.au/news/2026-12-12/tasmanian-government-cyber-attack/107493074"
+            },
+            {
+              "label": "7NEWS — live blog carrying the David Jones statement (published Dec 10, 2:28 PM ET, updated)",
+              "url": "https://7news.com.au/news/cyber-attack/cyberattack-crisis-live-bunnings-confirms-70000-customers-and-suppliers-impacted-by-data-breach-c-23283093"
+            },
+            {
+              "label": "CIO Monitor — report on the financial-sector briefing and Tony Burke comments (Dec 11, 8:49 AM ET; single source)",
+              "url": "https://ciomonitor.com/articles/australia-s-cyber-crisis-widens-monash-ivf-given-until-sunday-to-pay"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Microsoft observes ARTEX attacks exploiting NemesIIS CVE-2026-142748; tracks active IIS exploitation",
+          "tldr": "In a Security Blog post by corporate VP Ron Pessner — the primary source, fetched and read during this run — Microsoft says it has directly observed attackers using ARTEX and similar agentic frameworks to exploit the critical NemesIIS ASP.NET vulnerability (CVE-2026-142748) and is tracking active exploitation of the separate critical IIS flaw (CVE-2026-105519), warning that patching alone may not be enough because attackers who obtained keys and credentials can retain access.",
+          "source": "Microsoft Security Blog",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
+          "summary": "Microsoft's post — by corporate VP Ron Pessner — defines ARTEX as an agentic offensive framework used by both nation-state actors and cybercriminals and states: \"Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS)\" — CVE-2026-142748 (.NET/ASP.NET, added to CISA's KEV catalog Dec 9 with known ransomware use) and CVE-2026-105519 (IIS path-equivalence, KEV'd Dec 10). Microsoft adds it \"observed ARTEX in many of the ASP.NET attacks we reviewed\" and that in one campaign attackers went \"from initial targeting to highly privileged cloud access in less than three hours.\" The vendor's warning goes beyond patching: attackers who obtained keys and credentials can retain access after systems are patched, so defenders should rotate machine keys and application secrets after patching, preserve IIS logs before restarting, and treat WAF and Azure mitigations only as interim controls. The post escalates CISA's Dec 10 alert (updated Dec 11 to add CVE-2026-105519), which urged immediate patching, prioritisation of internet-facing IIS and machine-key rotation; federal KEV deadlines for the Dec 9–10 entries fall Dec 12–13. No victims are named.",
+          "details": [
+            "Primary claim: \"Microsoft has directly observed attackers using ARTEX and other similar agentic frameworks to exploit NemesIIS, a critical vulnerability in ASP.NET, and we are tracking active exploitation of a separate critical vulnerability in Internet Information Services (IIS)\" — per the Security Blog post by corporate VP Ron Pessner (fetched and read during this run).",
+            "Framing: ARTEX is an agentic offensive framework used by both nation-state actors and cybercriminals; Microsoft says it \"observed ARTEX in many of the ASP.NET attacks we reviewed.\"",
+            "Speed: in one campaign, attackers went \"from initial targeting to highly privileged cloud access in less than three hours.\"",
+            "Flaws: NemesIIS is CVE-2026-142748 (.NET/ASP.NET, KEV'd Dec 9, known ransomware use); the IIS flaw is CVE-2026-105519 (path-equivalence, KEV'd Dec 10).",
+            "Guidance: patching alone may not be enough — attackers who obtained keys and credentials can retain access; rotate machine keys and application secrets after patching; preserve IIS logs before restarting; use WAF and Azure mitigations only as interim controls.",
+            "Escalation: builds on CISA's Dec 10 alert, updated Dec 11 to add CVE-2026-105519, urging immediate patching, prioritisation of internet-facing IIS and machine-key rotation.",
+            "Deadlines: federal KEV due dates for the Dec 9–10 entries are Dec 12 (CVE-2026-142748) and Dec 13 (CVE-2026-105519, TeamCity CVE-2026-136858, FortiAnalyzer/FortiManager CVE-2026-147577).",
+            "Victims: none are named.",
+            "Developing: whether Microsoft publishes a separate Threat Intelligence post quantifying the exploitation."
+          ],
+          "links": [
+            {
+              "label": "Microsoft Security Blog — vendor advisory \"Beyond patching: protecting your business against AI-enabled attacks like ARTEX\" (Dec 11)",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/"
+            },
+            {
+              "label": "CISA — alert on critical ASP.NET and .NET Framework vulnerabilities (Dec 10, revised Dec 11)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Avant confirms breach affecting 10,986,148 people",
+          "tldr": "Per SecurityWeek's Dec 11 report of victim-confirmed state Attorney-General filings — the single source returned for the confirmation — fintech lender Avant says a breach affecting 10,986,148 people began when a third-party vendor's credentials were used from April 8, with names, dates of birth, Social Security numbers, identification numbers and bank/routing numbers exposed; the confirmation upgrades the n0n leak-site claim that listed Avant as \"Company #238\" on Dec 2.",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/",
+          "summary": "Fintech lender Avant has confirmed a breach affecting 10,986,148 people — ranking among 2026's largest disclosed breaches — per SecurityWeek's Dec 11 report of victim-confirmed state Attorney-General filings, the single source returned for the confirmation. Per the filings, a third-party vendor's credentials were used from April 8, with first signs of the intrusion on Oct 27; the exposed data includes names, dates of birth, Social Security numbers, identification numbers and bank/routing numbers, with a \"limited subset\" of people also having Avant-branded card information; about 1.2 million Texans are affected per the Texas filing. The confirmation lands on n0n's Dec 2 listing of Avant as \"Company #238\" — a claim carried Dec 3 with Avant having not commented at that point — in which the group claimed stored applicant credit reports with full SSNs, tradeline histories, bank/routing numbers and collections tables, and said the company refused a ransom. The group's dataset description itself remains unverified, and the listing has not been formally linked to the confirmed breach beyond the company's appearance on the list.",
+          "details": [
+            "Confirmation: Avant confirms a breach affecting 10,986,148 people, per SecurityWeek (Dec 11, 6:54 AM ET) citing victim-confirmed state Attorney-General filings — the single source returned for the confirmation.",
+            "Count: 10,986,148 people affected per the Oregon Attorney-General filing; about 1.2 million Texans per the Texas filing.",
+            "Affected data: names, dates of birth, Social Security numbers, identification numbers and bank/routing numbers; a \"limited subset\" of people also had Avant-branded card information.",
+            "Timeline: third-party vendor credentials used from April 8; first signs of the intrusion Oct 27.",
+            "n0n connection: n0n listed Avant on Dec 2 as \"Company #238,\" claiming stored applicant credit reports with full SSNs, tradeline histories, bank/routing numbers and collections tables (no counts) and that the company refused a ransom; Avant had not commented as of Dec 2 — the victim confirmation now upgrades that claim; the group's dataset description itself remains unverified and unlinked beyond the listing.",
+            "Scale: the confirmed count ranks among 2026's largest disclosed breaches.",
+            "Developing: how many further state filings follow; whether the confirmed breach is formally tied to the n0n listing."
+          ],
+          "links": [
+            {
+              "label": "SecurityWeek — report on the Avant breach confirmation and state AG filings (Dec 11, 6:54 AM ET)",
+              "url": "https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "42",
+              "name": "Wholesale Trade"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "n0n's 41-name UK list draws Travis Perkins and Gumtree confirmations as the HSBC Dec 14 countdown stands",
+          "tldr": "Travis Perkins became the first company on n0n's Dec 9 list of 41 UK organisations to confirm a cyber incident (alerted Dec 10, per its BBC statement), and Gumtree separately confirmed attackers copied customer names, emails, hashed passwords and some phone numbers — neither attributes its incident to n0n — while HSBC says only that it is investigating an unverified threat, with no files posted from any of the 41 listings and the Dec 14 countdown still standing.",
+          "source": "BreachNews",
+          "url": "https://breachnews.com/breaches/n0n-hsbc-barclays-uk-retailers-leak-site-claims/",
+          "summary": "Travis Perkins — the builders' merchant named on n0n's Dec 9 list of 41 UK organisations — became the first company on that list to confirm a cyber incident, telling the BBC it was alerted to \"a cybersecurity incident on our systems\" on Thursday Dec 10, that it is \"among a number of organisations named in related claims made by a cybercriminal group,\" and that it brought in independent specialists and is still trading; its website went offline Friday along with B&Q's and Wickes's (B&Q told The Guardian only that its websites were temporarily offline; none of the three attributes the outage to n0n). Gumtree, also on the list, separately confirmed Friday that attackers copied customer names, email addresses, hashed passwords and some phone numbers, without attributing the incident to n0n or saying who was responsible. HSBC — the subject of n0n's claim of ~286 GB / ~593,000 objects from a US personal-loan-program data lake with a Dec 14 17:29 UTC release countdown — has said it is aware of an unverified cyber threat and is investigating (per Caixin, which obtained an incident report; whether the claim's origin is HSBC's own systems or a lending-program partner remains undetermined). There is no early publication: the leak-site tracker cybercrime.works still shows HSBC's release as \"Release unconfirmed,\" and BreachNews's Dec 11 review found no files posted for any of the 41, whose payment deadlines passed ~12:30 PM ET Dec 11 marked \"NOT PAID, EXPOSED.\" BreachNews's analysis says most of the claimed material reads as storefront search/marketing data and staff directories, possibly from a shared third-party service, and that n0n's listing descriptions \"read as documentation of the data rather than the files themselves.\"",
+          "details": [
+            "Travis Perkins: the first company on n0n's Dec 9 list of 41 UK organisations to confirm a cyber incident — told the BBC it was alerted to \"a cybersecurity incident on our systems\" on Thursday Dec 10, is \"among a number of organisations named in related claims made by a cybercriminal group,\" brought in independent specialists and is still trading; its website went offline Friday along with B&Q's and Wickes's (B&Q told The Guardian only that its websites were temporarily offline; none of the three attributes the outage to n0n).",
+            "Gumtree: separately confirmed Friday that attackers copied customer names, email addresses, hashed passwords and some phone numbers; no attribution to n0n and no word on who was responsible.",
+            "HSBC: n0n claims ~286 GB / ~593,000 objects from a US personal-loan-program data lake with a Dec 14 17:29 UTC release countdown; HSBC has said it is aware of an unverified cyber threat and is investigating (per Caixin, which obtained an incident report); the claim's origin — HSBC's own systems or a lending-program partner — remains undetermined.",
+            "No early publication: the leak-site tracker cybercrime.works still shows HSBC's release as \"Release unconfirmed\" (tracker page scanned Dec 12), and BreachNews's Dec 11 review found no files posted for any of the 41, whose payment deadlines passed ~12:30 PM ET Dec 11 marked \"NOT PAID, EXPOSED.\"",
+            "Analysis: BreachNews says most of the claimed material reads as storefront search/marketing data and staff directories, possibly from a shared third-party service, and that n0n's listing descriptions \"read as documentation of the data rather than the files themselves.\"",
+            "Attribution note: the BBC was the vehicle for Travis Perkins' confirmation; its standalone article URL was not returned, so the quotes are carried via BreachNews's Dec 11 update.",
+            "Developing: the Dec 14 17:29 UTC HSBC countdown; whether Travis Perkins or Gumtree attribute their incidents to a specific actor."
+          ],
+          "links": [
+            {
+              "label": "BreachNews — specialist outlet's n0n roundup and Dec 11 victim-confirmation update (Dec 9, updated Dec 11)",
+              "url": "https://breachnews.com/breaches/n0n-hsbc-barclays-uk-retailers-leak-site-claims/"
+            },
+            {
+              "label": "Caixin Global — Chinese business daily on the HSBC extortion claim (Dec 11, 5:37 PM GMT+8)",
+              "url": "https://www.caixinglobal.com/2026-12-11/hsbc-named-in-cyber-extortion-claim-over-us-loan-data-102514407.html"
+            },
+            {
+              "label": "cybercrime.works — leak-site tracker page for the HSBC listing (listing Dec 9; accessed ~Dec 12)",
+              "url": "https://cybercrime.works/leaks/326a743e-61d5-4b7c-9716-58e61d8e80ef"
+            },
+            {
+              "label": "TokenPost — coverage of the n0n UK listings (Dec 10, 7:28 PM ET)",
+              "url": "https://www.tokenpost.com/news/technology/72640"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "items": [
