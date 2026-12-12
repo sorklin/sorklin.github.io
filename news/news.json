@@ -6,6 +6,24 @@
       "date": "2026-12-12",
       "items": [
         {
+          "type": "deep-dive",
+          "slug": "ai-regulation-global-2026",
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "AI regulation and law worldwide: enacted, pending and proposed rules, model rules, and AI-chip export controls",
+          "tldr": "there is still no comprehensive US federal AI statute — a CRS report re-confirmed December 11 that Congress \"has enacted no federal law establishing broad authority over artificial intelligence\" — while the EU AI Act, as amended by the AI Omnibus (in force July 27, 2026), remains the world's only comprehensive binding AI law with enforcement underway and the Commission assessing OpenAI's and Anthropic's replies (confirmed December 11) ahead of possible first formal proceedings; the sharpest new regulatory instruments are export controls running in both directions — the US BIS Remote Access Rule (effective November 19, 2026; grace period ends February 17, 2027) and China's draft catalogue (October 16, 2026) that would license or prohibit exports of frontier weights, agents and AI-chip design technology, with an interim registration requirement already in force.",
+          "source": "Sorklin Research"
+        },
+        {
           "category": "security",
           "industry": [
             {
