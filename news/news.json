@@ -1,7 +1,117 @@
 {
   "version": 3,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "days": [
+    {
+      "date": "2026-12-13",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Monash IVF — stolen patient data published online after ransom deadline",
+          "tldr": "Per Monash IVF's own statement — the primary source — the fertility provider says it \"has become one of several Australian organisations whose stolen data has been published online by cybercriminals\" after the 2027 Dataleaks ransom deadline passed (5 PM ET Saturday); it has obtained an interim injunction from the Supreme Court of NSW and warns third parties they risk contempt proceedings.",
+          "source": "Monash IVF Group",
+          "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+          "summary": "Monash IVF's statement calls the publication \"a deeply personal violation of our patient's privacy\" and says the group has obtained an interim injunction from the Supreme Court of NSW to prevent further access, publication, distribution and promotion of the stolen data — warning third parties, naming media organisations and tech platforms, that they risk contempt proceedings, and citing the National Office of Cyber Security's warning that looking for or accessing stolen personal information can be a criminal offence. It will contact affected patients directly — \"due to the complexity of the data, this will take further time\" — while working with authorities and forensic experts to assess the published information; the published volume and exact contents are not yet detailed, and treatment continues, with \"stored eggs, sperm, embryos and ovarian tissue remain[ing] safe and unaffected.\" Background: the 2027 Dataleaks listing (Dec 9, per Brandefense's ATLAS tracker, figures as of Dec 13) claimed a patient inventory of 44,068 rows tied to 18,395 client IDs — contact details, partner names, pregnancy results and outcomes — plus a March 2026 donor inventory of 32,628 rows / 2,076 owner IDs, treatment records, genetic and family-linkage data, surrogacy counselling and financial records, with Repromed and other group businesses also represented — group claims, unverified by the company. Monash IVF had previously confirmed (Dec 8) that 53 patients' financial information was affected — bank details and a small number of credit cards — via two access pathways: a social-engineering success against clinical auditing files and a separate website-enquiry pathway.",
+          "details": [
+            "Publication confirmed: The company's own statement (dated Sun Dec 13, published after the 9 AM AEDT / 22:00 UTC Dec 12 deadline — 5 PM ET Sat) says Monash IVF \"has become one of several Australian organisations whose stolen data has been published online by cybercriminals,\" calling it \"a deeply personal violation of our patient's privacy.\"",
+            "Injunction: An interim injunction from the Supreme Court of NSW prevents further access, publication, distribution and promotion of the stolen data; third parties — the statement names media organisations and tech platforms — are warned they risk contempt proceedings.",
+            "Official warning: The statement cites the National Office of Cyber Security's warning that looking for or accessing stolen personal information can be a criminal offence.",
+            "Patient contact: Affected patients will be contacted directly — \"due to the complexity of the data, this will take further time\" — while the group works with authorities and forensic experts to assess the published information; the published volume and exact contents are not yet detailed.",
+            "Service safety: Treatment continues, and \"stored eggs, sperm, embryos and ovarian tissue remain safe and unaffected.\"",
+            "The ransom claim (unverified): 2027 Dataleaks listed Monash IVF on Dec 9 (per Brandefense's ATLAS tracker, figures as of Dec 13), claiming a patient inventory of 44,068 rows tied to 18,395 client IDs (contact details, partner names, pregnancy results/outcomes) and a March 2026 donor inventory of 32,628 rows / 2,076 owner IDs, plus treatment records, genetic and family-linkage data, surrogacy counselling and financial records, \"with Repromed and other group businesses also represented\" — group claims, unverified by the company.",
+            "Earlier company confirmation (Dec 8): 53 patients' financial information was affected (bank details, a small number of credit cards), via two access pathways — a social-engineering success against clinical auditing files and a separate website-enquiry pathway."
+          ],
+          "links": [
+            {
+              "label": "Monash IVF Group — \"Update from Monash IVF Group on Cyber Incident\" (Dec 13)",
+              "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/"
+            },
+            {
+              "label": "Nine.com.au — deadline-day wrap (Dec 12, updated 6:25 PM AEDT)",
+              "url": "https://www.nine.com.au/australia-news/cyberattacks-nervous-wait-for-thousands-of-australians-as-monash-ivf-ransom-deadline-looms-20261213-p61lz8.html"
+            },
+            {
+              "label": "Ransomnews — 2027 Dataleaks wave analysis: 10 Australian health providers, 9 law firms (Dec 11)",
+              "url": "https://ransomnews.com/2027-dataleaks-australian-health-law-firms-2026/"
+            },
+            {
+              "label": "Brandefense ATLAS — Monash IVF claim record (listed Dec 9; figures as of Dec 13 — tracker)",
+              "url": "https://atlas.brandefense.io/ransomware-intelligence/victims/monashivf-com"
+            },
+            {
+              "label": "ABC News — hacker threatens patient-data release (Dec 10)",
+              "url": "https://www.abc.net.au/news/2026-12-10/monash-ivf-hacker-threatens-data-release/107484078"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Pulmuone — breach confirmation covers about 570,000 people",
+          "tldr": "Per The RADAR — the single outlet returned — the Korean food company has itself notified customers that personal data of about 570,000 people was leaked after illegal external access to its system at about 8:32 PM Wednesday (Dec 9, Korea time); items that could have been leaked include IDs, encrypted passwords, names, contact details and building entrance passwords.",
+          "source": "The RADAR",
+          "url": "https://theradar.co.kr/en/article/20261213000001",
+          "summary": "Pulmuone has notified customers — through a customer notice and text messages sent Saturday (Dec 12, Korea time) — that personal data of about 570,000 people was leaked after \"an unauthorized attempt to look up personal information\" through illegal external access to its system at about 8:32 PM Wednesday (Dec 9). Per The RADAR, roughly 162,000 members, 14,000 gift-service customers and 393,000 dormant members are affected, and items that could have been leaked include IDs, encrypted passwords, names, phone numbers, email addresses, dates of birth, gender, addresses and building entrance passwords registered for delivery — the company urges customers to change their building door codes and warns of impersonation texts, calls and emails. Pulmuone says it blocked the intrusion route, set up new servers, reported to the Personal Information Protection Commission and KISA, and opened a call centre; CEO Lee Woo-bong apologized. The same report frames a widening Korean retail run: LF Mall's leak (Dec 4, third-party access), Lotte On's exposure of 7.14 million customers (Dec 5, illegal login) and BGF Retail's Friday notice that 497 customer-service records were leaked (CU).",
+          "details": [
+            "Confirmation: Customer notice and text messages sent Sat Dec 12 (Korea time) say personal data of about 570,000 people was leaked after \"an unauthorized attempt to look up personal information\" through illegal external access to its system at about 8:32 PM Wednesday (Dec 9, KST) — per The RADAR, the single outlet returned.",
+            "Corroboration: Korean outlets Yonhap and Maeil Business also reported the company's notice.",
+            "Scale: About 162,000 members, 14,000 gift-service customers and 393,000 dormant members are affected.",
+            "Data items: IDs, encrypted passwords, names, phone numbers, email addresses, dates of birth, gender, addresses and building entrance passwords registered for delivery.",
+            "Company response: The intrusion route was blocked, new servers set up, the Personal Information Protection Commission and KISA notified, and a call centre opened; CEO Lee Woo-bong apologized; customers are urged to change building door codes and warned about impersonation texts, calls and emails.",
+            "Korean retail wave (per The RADAR): LF Mall's leak (Dec 4, third-party access), Lotte On's exposure of 7.14 million customers (Dec 5, illegal login) and BGF Retail's Friday notice that 497 customer-service records were leaked (CU)."
+          ],
+          "links": [
+            {
+              "label": "The RADAR — Pulmuone Data Breach Hits 570,000 People (Dec 13 KST; single source returned)",
+              "url": "https://theradar.co.kr/en/article/20261213000001"
+            },
+            {
+              "label": "hard.fyi — live leak tracker (Dec 12)",
+              "url": "https://hard.fyi/live/2026-12-12/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Sgcarmart and MyCarForum — shared-membership database breached Dec 5",
+          "tldr": "Per the Straits Times — the single outlet returned — the online automotive platform emailed members about a Dec 5 \"data security incident\" in which unauthorised access may have exposed names, email addresses, mobile numbers, dates of birth, residential addresses and vehicle registration numbers; the affected-member count was not disclosed, and the account rests on Sgcarmart's own member email.",
+          "source": "The Straits Times",
+          "url": "https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach",
+          "summary": "Sgcarmart — which shares a single membership database with discussion site MyCarForum (\"members can sign in to both sites using the same username and password\") — says security monitoring detected \"unauthorised access to part of our systems\" on Dec 5 and that \"certain customer information was accessed and may have been obtained by an unauthorised party.\" Potentially leaked: names, email addresses, mobile numbers, dates of birth, residential addresses and vehicle registration numbers; the count of affected members was not disclosed (the site says it receives more than 1.6 million users every month). Sgcarmart says it has contained the incident, reset all account passwords, engaged cybersecurity and forensic specialists, informed the Personal Data Protection Commission (PDPC), strengthened security and monitoring, and set up a dedicated support team. Per the Straits Times, the breach lands amid an escalating run of Singapore incidents — at least 21 cyberincidents involving local organisations or their service providers were reported between Oct 24 and Dec 10.",
+          "details": [
+            "Incident: A \"data security incident\" on Dec 5 in which security monitoring detected \"unauthorised access to part of our systems\" and \"certain customer information was accessed and may have been obtained by an unauthorised party.\"",
+            "Shared database: Sgcarmart and discussion site MyCarForum share a single membership database — \"members can sign in to both sites using the same username and password.\"",
+            "Potentially leaked: Names, email addresses, mobile numbers, dates of birth, residential addresses and vehicle registration numbers; the count of affected members was not disclosed (the site says it receives more than 1.6 million users every month).",
+            "Response: The incident is contained, all account passwords reset, cybersecurity and forensic specialists engaged, the Personal Data Protection Commission (PDPC) informed, security and monitoring strengthened, and a dedicated support team set up.",
+            "Singapore context (per the Straits Times): At least 21 cyberincidents involving local organisations or their service providers were reported between Oct 24 and Dec 10.",
+            "Sourcing: Single outlet — the Straits Times; the account rests on Sgcarmart's own member email."
+          ],
+          "links": [
+            {
+              "label": "The Straits Times — shared membership database of Sgcarmart, MyCarForum compromised (Dec 13)",
+              "url": "https://www.straitstimes.com/singapore/shared-membership-database-of-sgcarmart-mycarforum-compromised-in-cyberbreach"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-12",
       "items": [
