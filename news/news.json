@@ -1,7 +1,139 @@
 {
   "version": 3,
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "days": [
+    {
+      "date": "2026-12-14",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "AI-assisted hackers hit NASA, the Energy Department and roughly 80 agencies via a Microsoft IIS flaw",
+          "tldr": "Per Reuters — the single outlet returned — a pair of hackers used AI tooling and a recently revealed Microsoft IIS vulnerability, CVE-2026-105519, to break into NASA, the Department of Energy, the Patent Office and roughly 80 other federal, state and local agencies, and NASA's data indicates stolen credentials and mailbox files.",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "summary": "A Reuters exclusive reviewed the hackers' own victim data and logs and cross-checked it against the collections of two tracking firms: the data shows about 80 victims, including NASA, the Department of Energy, the Patent Office, the National Park Service, federal courts, Oak Ridge National Laboratory, the Nevada National Security Site and scores of state and local agencies — Kentucky's state government confirmed detecting malicious activity this week and isolating a server. The intrusions rode CVE-2026-105519, a recently revealed flaw in Microsoft Internet Information Services that CISA added to its KEV catalog on Dec 10 with a Dec 13 federal remediation deadline. The severity of the intrusions could not be ascertained, and the Department of Energy says it is \"actively assessing the reported activity.\" SocRadar's chief executive told the wire that AI is enabling attackers to operate up to 100 times faster than before.",
+          "details": [
+            "The intrusions: Two hackers used AI tooling and a recently revealed vulnerability in Microsoft Internet Information Services — CVE-2026-105519 — to break into federal, state and local agencies; intrusions were detected \"over the past few days\" per the tracking firms, per Reuters (Raphael Satter), which reviewed the hackers' own victim data and logs and cross-checked them against the security companies' collections.",
+            "Named victims: NASA, the Department of Energy, the Patent Office, the National Park Service, federal courts, Oak Ridge National Laboratory, the Nevada National Security Site and scores of state and local agencies, including Kentucky's state government (whose team confirmed detecting malicious activity this week and isolating a server), Mississippi's health department and New Mexico's environment department.",
+            "Scale: The reviewed data shows about 80 victims; Hudson Rock's and SocRadar's blog posts put potential victims from the two hackers alone above 300.",
+            "What was taken: NASA's data indicates stolen credentials and mailbox files; the severity of the intrusions could not be ascertained.",
+            "The vulnerability: CISA added CVE-2026-105519 to its Known Exploited Vulnerabilities catalog on Dec 10 with a federal remediation deadline of Dec 13.",
+            "Official responses: The Department of Energy says it is \"actively assessing the reported activity\" and has implemented measures; NASA declined comment; CISA and the FBI did not respond; most of the roughly 80 victims did not respond.",
+            "Speed claim: SocRadar's chief executive said AI is enabling attackers to operate up to 100 times faster than before."
+          ],
+          "links": [
+            {
+              "label": "Reuters via Investing.com — wire copy of the exclusive (Dec 14, ~6:06 AM ET; single source returned)",
+              "url": "https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889"
+            },
+            {
+              "label": "CISA — Known Exploited Vulnerabilities catalog, CVE-2026-105519 entry, added Dec 10, federal due Dec 13 (accessed Dec 14)",
+              "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Woolworths counts $180 million in lost sales as e-commerce shutdown stretches into a second week",
+          "tldr": "Woolworths says sales to Dec 13 are down about $180 million since the Dec 8 incident that forced its e-commerce shutdown — about $140 million of that in Australian Food — per its ASX announcement, and ABC reports shares fell 4.7% Monday with no restoration timeline given.",
+          "source": "Woolworths Group",
+          "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+          "summary": "The retailer's ASX update says Australian and New Zealand stores and BIG W continue trading, but e-commerce operations remain closed and distribution-centre and store operations have been disrupted on both sides of the Tasman since the Dec 8 incident, with availability worst in South East Queensland, Adelaide and metropolitan Melbourne. Sales to Dec 13 are down about $180 million — about $140 million of it in Australian Food — with further sales and earnings impact expected until systems are restored; the company has notified its insurers, has cyber policies in place, and gives no timeline, saying restoration is under way in a \"staged, safe and secure\" way. ABC reports shares fell 4.7% Monday on top of more than 6% the prior week, stores have reverted to manual processes such as handwritten tickets, and suppliers report knock-on effects. Chief executive Amanda Bardwell apologised for the disruption at \"such an important time of year.\"",
+          "details": [
+            "Sales impact: Sales to Dec 13 are down about $180 million since the Dec 8 incident — about $140 million of that in Australian Food — per Woolworths' ASX announcement, with further sales and earnings impact expected until systems are restored.",
+            "Operations: Australian and New Zealand stores and BIG W continue trading, but e-commerce operations remain closed; distribution-centre and store operations have been disrupted on both sides of the Tasman since Dec 8, with availability worst in South East Queensland, Adelaide and metropolitan Melbourne (ABC adds metropolitan Sydney); all distribution centres remain open with stock flowing, and Everyday Rewards dollars are usable in store again.",
+            "Market reaction: Shares fell 4.7% Monday on top of more than 6% the prior week, per ABC; stores have reverted to manual processes such as handwritten tickets, and suppliers report knock-on effects — Nippy's says it could lose up to $50,000 a week on uncollected stock.",
+            "Company response: Woolworths has notified its insurers and has cyber policies in place; it gives no restoration timeline, saying restoration is under way in a \"staged, safe and secure\" way; chief executive Amanda Bardwell apologised for the disruption at \"such an important time of year.\"",
+            "Context: The first incident was reported Dec 4 — the 14-million-record Everyday Rewards database — and the second, on Dec 8, forced the shutdown; the same dark-web seller account that advertised Woolworths customer data on Dec 7 is now advertising Australia Post data (see quick hits)."
+          ],
+          "links": [
+            {
+              "label": "Woolworths Group — ASX market announcement (Dec 14)",
+              "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+            },
+            {
+              "label": "SBS News/AAP — $180 million lost-sales report (Dec 14, 1:27 PM AEDT)",
+              "url": "https://www.sbs.com.au/news/article/woolworths-cyberattack-180-million-lost-sales-online-shutdown/11fs4yysg"
+            },
+            {
+              "label": "ABC News — shares drop after cyber attack (Dec 14)",
+              "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+            },
+            {
+              "label": "The Age — Woolworths/Australia Post/Bunnings/Origin wrap (Dec 14, 9:37 AM AEDT, updated 11:00 AM)",
+              "url": "https://www.theage.com.au/business/companies/woolworths-takes-180m-hit-from-crisis-20261214-p61m5x.html"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Preferred Networks discloses unauthorized access — source code and customer information possibly leaked",
+          "tldr": "Preferred Networks says a third party took over a developer-facing system account and may have leaked source code and files including customer information from its PFCP corporate AI cloud and its Priloca AI-localization platform, both now suspended — per ITmedia, the single outlet returned.",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/",
+          "summary": "The Japanese AI company announced Dec 14 that a developer-facing system account was taken over on Dec 8, that unauthorized access to that system began Dec 9, and that unauthorized information acquisition began around Dec 10; a staff member recognized the anomaly alert on Dec 11 and emergency shutdowns began at noon that day. Source code and files including customer information may have leaked from two commercial services — the Preferred Computing Platform (PFCP), the company's corporate AI cloud, and the Priloca AI-localization platform — both suspended while the response continues. Preferred Networks says it has found no misuse of leaked customer information and no impact on credit-card-payment services, and it is invalidating and reissuing credentials, briefing affected customers and partners individually and reporting to relevant authorities.",
+          "details": [
+            "The disclosure: Preferred Networks (PFN) announced Dec 14 (1:14 PM JST, 12:14 AM ET) that a developer-facing system account was taken over by a third party — per ITmedia, the single outlet returned.",
+            "Timeline (JST, per the announcement): Account takeover at 8:09 PM Dec 8; unauthorized access to that system began 7:07 PM Dec 9; unauthorized information acquisition began around 11 PM Dec 10; a staff member recognized the anomaly alert at 7:24 AM Dec 11; an emergency response headquarters stood up at 9:37 AM; emergency shutdowns began at noon.",
+            "What may have leaked: Source code and files including customer information from two commercial services — the Preferred Computing Platform (PFCP), the company's corporate AI cloud, and the Priloca AI-localization platform — both now suspended; other commercial services continue under heightened monitoring.",
+            "Company position: PFN says it has found no misuse of leaked customer information and no impact on credit-card-payment services.",
+            "Response: Blocking external communications from affected systems, invalidating and reissuing credentials, restricting access, briefing affected customers and partners individually, reporting to relevant authorities, and engaging external specialists on preventive measures."
+          ],
+          "links": [
+            {
+              "label": "ITmedia AI+ — account of PFN's Dec 14 announcement (Dec 14, 1:14 PM JST; single source returned)",
+              "url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Vite dev-server implant harvests Claude Code, Codex and Gemini CLI credentials as federal deadline hits today",
+          "tldr": "Attackers exploiting Vite CVE-2026-140097 are planting a stealthy implant inside developers' own dev servers that targets AI coding tool credentials first — and the CVE carries a Dec 14 federal remediation deadline under CISA's KEV catalog, due today.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html",
+          "summary": "Per The Hacker News, citing research by Lupovis: attackers exploiting Vite CVE-2026-140097 (CVSS 9.1), which requires a dev server exposed to the network, plant an implant on a hidden path inside the developer's own dev server — there is no command-and-control server, and stolen results return inside the attacker's own requests. The implant goes after AI coding tool credentials first: Claude Code logins including the macOS Keychain copy, OpenAI Codex tokens and Google Gemini CLI OAuth tokens, plus .env files and AWS, Docker and Kubernetes configurations. Lupovis found three implant versions deployed within seven hours on Dec 12 and 48 addresses across 39 networks in 20 countries carrying it. CISA added the CVE to the KEV catalog Dec 11 with a Dec 14 federal due date — today — and forensic triage required. The resale motive: AI-tool logins are subscriptions and API quota that can be resold, and often carry access to company repositories and cloud accounts.",
+          "details": [
+            "The flaw: Vite CVE-2026-140097, a CVSS 9.1 improper-escaping vulnerability that requires a dev server exposed to the network via --host/server.host.",
+            "The implant: Attackers plant an implant on a hidden path (/_sw_rpc) inside the developer's own dev server — there is no command-and-control server; results return inside the attacker's own requests.",
+            "What it targets first: AI coding tool credentials — Claude Code logins including the macOS Keychain copy (~/.claude/.credentials.json, ~/.claude.json), OpenAI Codex tokens (~/.codex/auth.json), Google Antigravity and Gemini CLI OAuth tokens — plus OpenCode/OpenClaw/Hermes files, API-relay configs (cli-proxy-api, 9router, sub2api), .env files, and AWS, Docker Compose, Kubernetes, n8n, Supabase, Firebase and Cloudflare Workers configurations.",
+            "Escalation: Root via passwordless sudo or, failing that, a privileged container started from the Docker socket that mounts /etc and grants itself passwordless sudo; the implant then plants an SSH key and steals the victim's private key.",
+            "Scale: Per Lupovis chief executive Xavier Bellekens: three implant versions deployed within seven hours on Dec 12, and 48 addresses across 39 networks in 20 countries carried the implant; a separate family, LILITH_VITE_V3, has hit Lupovis's sensors since Nov 15 — two weeks before VulnCheck reported that campaign late last week.",
+            "The deadline: CISA added the CVE to the KEV catalog Dec 11 with a Dec 14 federal due date — today — and forensic triage required.",
+            "The motive: AI-tool logins are subscriptions and API quota that can be resold through the relay tools the payload also targets, and often carry access to company repositories and cloud accounts.",
+            "Guidance: Terminate exposed dev servers, remove attacker SSH keys, replace keys, revoke AI-tool sessions, and rotate every secret."
+          ],
+          "links": [
+            {
+              "label": "The Hacker News — report on Lupovis findings (Dec 14, 7:57 UTC)",
+              "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+            },
+            {
+              "label": "CISA — Known Exploited Vulnerabilities catalog, Vite CVE-2026-140097 entry, added Dec 11, due Dec 14 (accessed Dec 14)",
+              "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-13",
       "items": [
