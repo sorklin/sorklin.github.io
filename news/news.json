@@ -1,7 +1,245 @@
 {
   "version": 3,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "days": [
+    {
+      "date": "2026-12-15",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            },
+            {
+              "code": "22",
+              "name": "Utilities"
+            }
+          ],
+          "title": "USPTO confirms a Dec 11 intrusion attempt as the NemesIIS wave tops 3,000 servers and CISA flags ransomware use",
+          "tldr": "The US Patent Office says it \"experienced a deliberate intrusion\" on Dec 11 in a likely attempt to access sensitive data and accounts — and says the attempt was unsuccessful — while CISA's KEV entry now flags ransomware use of the exploited NemesIIS flaw and the tracked server count tops 3,000.",
+          "source": "The Register",
+          "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+          "summary": "The US Patent Office (USPTO) confirmed to The Register and Newsweek that it \"experienced a deliberate intrusion\" on Thursday Dec 11 in a likely attempt to access sensitive data and accounts — and says the attempts were unsuccessful, with \"very limited\" impact and no evidence sensitive data was compromised. CISA revised its alert on the two flaws (NemesIIS CVE-2026-142748, .NET Framework; CVE-2026-105519, IIS path handling) on Dec 14 with new Microsoft guidance for suspected compromise, and its KEV entry for CVE-2026-142748 now marks ransomware use as \"Known.\" Per Red Tiger citing SecurityWeek — the single chain returned for that report — Palo Alto Networks Unit 42 and Huntress observed the \"Sorry\" ransomware group exploiting NemesIIS, and Sophos says the Weaxor group added the exploit (samples on 22 servers across 21 organizations, though in use before disclosure). The tracked footprint keeps climbing: Huntress counted at least 3,395 servers across 3,066 organizations as of Dec 12, up from 2,261 hosts on Dec 10, and Censys saw 554,431 ASP.NET services on unpatched builds (Dec 11); researcher Anurag Sen told TechCrunch at least 1,800 .gov servers remain unpatched (reported, not independently confirmed here). On the AI-assisted angle, SOCRadar logged 150 webshells on 92 servers across 78 organizations (96 with confirmed code execution), Infrawatch documented 81 US government servers webshelled in under 13 hours, and Hudson Rock's exposed-server data shows \"particularly strong execution evidence\" for USPTO, the National Park Service and the Mississippi Department of Health. Microsoft told Newsweek it \"is observing attackers use publicly available agentic software, like ARTEX, to find and target remaining vulnerable systems at scale\"; attribution remains unestablished.",
+          "details": [
+            "USPTO's statement: the agency \"experienced a deliberate intrusion\" on Thursday Dec 11 in a likely attempt to access sensitive data and accounts, but says the attempts were unsuccessful, the impact \"very limited,\" and there is no evidence sensitive data was compromised (statements to The Register and Newsweek).",
+            "The two flaws: NemesIIS CVE-2026-142748 (.NET Framework) and CVE-2026-105519 (IIS path handling); CISA revised its alert Dec 14 with new Microsoft guidance for suspected compromise, and Microsoft shipped an emergency out-of-band patch for CVE-2026-105519.",
+            "Ransomware flag: CISA's KEV entry for CVE-2026-142748 (added Dec 9, federal deadline Dec 12) now marks ransomware use as \"Known.\"",
+            "Attribution to ransomware gangs (single chain): per Red Tiger citing SecurityWeek — the single chain returned for that report — Palo Alto Networks Unit 42 and Huntress observed the \"Sorry\" ransomware group exploiting NemesIIS, and Sophos says the Weaxor group added the exploit (samples on 22 servers across 21 organizations, though in use before disclosure); treat the gang linkage as reported, not confirmed.",
+            "Scale: Huntress counted at least 3,395 servers across 3,066 organizations as of Dec 12 (up from 2,261 hosts Dec 10); Zero Day File relays Huntress's earlier 2,724 organizations/3,004 servers figure as of Dec 10; Censys saw 554,431 ASP.NET services on unpatched builds (Dec 11); researcher Anurag Sen told TechCrunch at least 1,800 .gov servers remain unpatched (reported, not independently confirmed here).",
+            "AI-agency angle: SOCRadar logged 150 webshells on 92 servers across 78 organizations (96 with confirmed code execution), SYSTEM on 38 hosts, 4,944 fingerprinted hosts across 748 organizations and more than 12,000 hosts on target lists; Infrawatch documented 81 US government servers webshelled in under 13 hours (7 federal including 3 with national-security roles, 3 federal courts, 10 state, 45 municipal; 31–38 with SYSTEM access per differing counts).",
+            "Hudson Rock's exposed-server data: 91 hostnames (90 .gov; 43 of 44 with Windows identity .gov, 32 local government), with \"particularly strong execution evidence\" for USPTO, the National Park Service and the Mississippi Department of Health, historical access records for DOE, Oak Ridge and the Nevada National Security Site, and — by Monday — exploitation attempts apparently aimed at Indian government infrastructure (disclosed to officials).",
+            "Microsoft's statement: it \"is observing attackers use publicly available agentic software, like ARTEX, to find and target remaining vulnerable systems at scale\" (to Newsweek); Hudson Rock's Alon Gal says ARTEX involvement is \"firmly established.\" Zero Networks reports activity on internal (non-internet-facing) IIS servers. Attribution remains unestablished (Simplified Chinese notes only)."
+          ],
+          "links": [
+            {
+              "label": "The Register — USPTO confirmation, SOCRadar/Infrawatch/Hudson Rock detail, CISA statement (Dec 14)",
+              "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528"
+            },
+            {
+              "label": "CISA — Critical ASP.NET/.NET Framework vulnerabilities alert, revised Dec 14",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching"
+            },
+            {
+              "label": "Red Tiger Security — KEV ransomware flag plus SecurityWeek/Huntress/Unit 42/Sophos/Censys figures (Dec 14)",
+              "url": "https://www.redtigersecurity.com/advisory/nemesiis-ransomware-use-confirmed"
+            },
+            {
+              "label": "Newsweek — USPTO statement plus Microsoft ARTEX statement (Dec 14, updated 6 PM ET)",
+              "url": "https://www.newsweek.com/cyber-attackers-exploit-microsoft-flaw-to-hack-of-federal-agencies-report-12822183"
+            },
+            {
+              "label": "CNA — Reuters wire, updated Dec 15 (Dec 14)",
+              "url": "https://www.channelnewsasia.com/business/exclusive-us-space-energy-and-patent-agencies-hit-new-ai-hacking-wave-data-shows-6714991"
+            },
+            {
+              "label": "Zero Day File — two-flaw clarification, Huntress/CISA timeline (Dec 15)",
+              "url": "https://zerodayfile.com/articles/microsoft-patches-iis-flaw-exploited-against-2-724-organizations"
+            },
+            {
+              "label": "IBTimes SG — SOCRadar 748-organization fingerprint totals (Dec 15)",
+              "url": "https://www.ibtimes.sg/two-hackers-80-government-targets-nasa-doe-uspto-among-victims-ai-powered-cyberattack-97512"
+            },
+            {
+              "label": "ShadowMap — 1,800 unpatched .gov servers via TechCrunch/Anurag Sen (Dec 14)",
+              "url": "https://shadowmap.com/threat-intel/nemesiis-microsoft-iis-us-government-exploitation/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "HashiCorp restores HCP Terraform — no evidence release keys or published releases were compromised",
+          "tldr": "HashiCorp says HCP Terraform is being restored after the unauthorized access it disclosed Dec 9, and its Dec 14 bulletin reports no evidence release keys or published releases were compromised — while the company has said only that \"a small subset\" of customers was impacted, without naming what was accessed.",
+          "source": "HashiCorp Discuss",
+          "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026/78844",
+          "summary": "HashiCorp, an IBM subsidiary, says HCP Terraform (formerly Terraform Cloud/SaaS) is being restored after the unauthorized access it disclosed Dec 9, with auto-apply disabled platform-wide so customers re-enable it at their discretion. The Dec 14 bulletin update (HCSEC-2026-64) says the investigation found no evidence the signing keys were compromised or exfiltrated, no unauthorized release-signing activity Dec 4–12, and no evidence any published release was compromised, with integrity checks verifying HashiCorp-published Vault, Terraform, Packer, Boundary, Consul, Nomad, Vagrant, providers, plugins, images and packages across releases.hashicorp.com, the Terraform Registry, Docker Hub, Helm, ECR and other channels. Hardening included rotated cloud, service-to-service, source-control and cryptography credentials, network segmentation and trust-policy changes, rebuilt hosting and deployment infrastructure, and removal of all bots from the HashiCorp GitHub organization. What customers actually lost remains open: HashiCorp confirmed Dec 11 that \"a small subset of customers have been impacted\" and notified them directly, without saying what was accessed — state files, variables and credentials remain the key unknown. Audit-trail retention for Standard and Premium customers is extended back to Nov 26, 2026 (expires Dec 28) so customers can investigate. TechTarget documents the strain: customers such as Ataccama revoked HCP Terraform's cloud access, rebuilt state files locally and rotated secrets over the weekend while the service was dark more than 3 days.",
+          "details": [
+            "The restoration: HashiCorp (an IBM subsidiary) says HCP Terraform (formerly Terraform Cloud/SaaS) is being restored after the unauthorized access it disclosed Dec 9, with auto-apply disabled platform-wide so customers re-enable at their discretion; the status page marked the environment restored/monitoring overnight (update stamped ~Dec 15 12:43 AM ET).",
+            "The findings (Dec 14 bulletin HCSEC-2026-64, 19:31 UTC): no evidence the signing keys were compromised or exfiltrated; no unauthorized release-signing activity Dec 4–12; no evidence any published release was compromised.",
+            "Integrity checks: HashiCorp-published Vault, Terraform, Packer, Boundary, Consul, Nomad, Vagrant, providers, plugins, images and packages verified across releases.hashicorp.com, the Terraform Registry, Docker Hub, Helm, ECR and other channels.",
+            "The hardening: rotation of cloud, service-to-service, source-control and cryptography credentials; network segmentation and trust-policy changes; rebuilt hosting and deployment infrastructure; all bots removed from the HashiCorp GitHub organization.",
+            "What customers lost remains open: HashiCorp confirmed Dec 11 that \"a small subset of customers have been impacted\" and notified them directly, without saying what was accessed — state files, variables and credentials remain the key unknown.",
+            "Audit-log retention: extended back to Nov 26, 2026 for Standard/Premium customers (expires Dec 28) so customers can investigate.",
+            "Background (carried Dec 8): two GitHub bot accounts pushed secret-stealing workflows into 12 HashiCorp repositories on Dec 5 (per Aikido, credentials left the CI of the AWS/Azure/Google/HCP Terraform providers, Vault, Packer and the developer portal, likely including release keys and Signore signing-service credentials); whether the CI compromise and the HCP access are linked has not been confirmed.",
+            "Customer impact: per TechTarget, customers such as Ataccama revoked HCP Terraform's cloud access, rebuilt state files locally and rotated secrets over the weekend while the service was dark more than 3 days."
+          ],
+          "links": [
+            {
+              "label": "HashiCorp Discuss — HCSEC-2026-64 updated Dec 14 19:31 UTC",
+              "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-14-2026/78844"
+            },
+            {
+              "label": "HashiCorp status — HCP Terraform restoration and customer actions",
+              "url": "https://status.hashicorp.com/incidents/01M9W3KK98B4ENHPNQQ8FFCM7A"
+            },
+            {
+              "label": "TechTarget — customer impact, sparse communications (Dec 14)",
+              "url": "https://www.techtarget.com/news/hashicorps-sparse-crisis-comms-erode-customer-trust/877236/"
+            },
+            {
+              "label": "Aikido — the Dec 5 CI credential-theft mechanics (Dec 7, updated Dec 10)",
+              "url": "https://www.aikido.dev/blog/stolen-hashicorp-release-keys-users-at-risk"
+            },
+            {
+              "label": "The Hacker News — breach context (Dec 12)",
+              "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "K-ETA breach leaks the data of roughly 12,000 foreigners as the same attack hits the Visa Portal and Hi Korea",
+          "tldr": "South Korea's Justice Ministry says an attack exploiting a vulnerability on its K-ETA travel-authorization website leaked the personal information of roughly 12,000 foreign applicants, and the same attack type hit the Visa Portal and Hi Korea the next day — per the ministry's own notice.",
+          "source": "Ministry of Justice",
+          "url": "https://moj.go.kr/bbs/moj/183/613244/artclView.do",
+          "summary": "Korea's Ministry of Justice disclosed that an attack exploiting a security vulnerability on its K-ETA (Korea Electronic Travel Authorization) website — the pre-entry authorization system used by visa-free nationals of 112 countries since 2021 — leaked the personal information of approximately 12,000 foreign applicants. The ministry's own notice says it confirmed the leak on Sunday Dec 13 around 3:50 PM KST, and that on Dec 14 the Visa Portal and Hi Korea, the other two Korea Immigration Service sites, were hit by the same type of attack, with leaks from those two still being checked; the Visa Portal has been inaccessible since a 4:30 PM maintenance notice. The ministry has formed a rapid-response team under Immigration Service chief Cha Yong-ho, applied emergency security measures, will notify affected individuals individually, has reported the breach to the Personal Information Protection Commission and will request a police investigation. What specific fields were taken and the intrusion path remain under investigation.",
+          "details": [
+            "The disclosure: Korea's Ministry of Justice says an attack exploiting a security vulnerability on its K-ETA (Korea Electronic Travel Authorization) website — the pre-entry authorization system used by visa-free nationals of 112 countries since 2021 — leaked the personal information of approximately 12,000 foreign applicants.",
+            "Timeline: the leak was confirmed Sunday Dec 13 around 3:50 PM KST; the ministry's notice ran Monday Dec 14 (KST).",
+            "The follow-on attacks: on Dec 14 the Visa Portal and Hi Korea — the other two Korea Immigration Service sites — were hit by the same type of attack, with leaks from those two still being checked; the Visa Portal has been inaccessible since a 4:30 PM maintenance notice.",
+            "The response: a rapid-response team formed under Immigration Service chief Cha Yong-ho; emergency security measures applied; affected individuals to be notified individually; the breach reported to the Personal Information Protection Commission; a police investigation will be requested.",
+            "The unknowns: what specific fields were taken and the intrusion path remain under investigation."
+          ],
+          "links": [
+            {
+              "label": "Ministry of Justice — official notice on the K-ETA/Visa Portal/HiKorea attacks (Dec 14)",
+              "url": "https://moj.go.kr/bbs/moj/183/613244/artclView.do"
+            },
+            {
+              "label": "Yonhap — ministry disclosure (Dec 14)",
+              "url": "https://www.yna.co.kr/view/AKR20261214170600004"
+            },
+            {
+              "label": "Korea JoongAng Daily — 12,000 foreigners' data (Dec 14)",
+              "url": "https://www.koreajoongangdaily.com/korea/koreas-online-travel-authorization-breach-may-have-exposed-data-of-12000-foreign-nationals/13022832"
+            },
+            {
+              "label": "Hankyoreh English — Visa Portal down since 4:30 PM (Dec 15)",
+              "url": "https://english.hani.co.kr/arti/english_edition/e_national/1292111.html"
+            },
+            {
+              "label": "SBS English — K-ETA leak report (Dec 14)",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008892678"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Woolworths outage week — $180M sales hit and a $100–200K KrimCo ask for 10M+ records",
+          "tldr": "One week after Woolworths' second cyberattack, its ASX filing puts lost sales at ~$180M (~$140M of it in Australian Food) with still no restoration timeline, and BleepingComputer reports the KrimCo attacker asking $100,000–$200,000 for a 90 GB archive claimed to hold data on more than 10 million Australians — a seller's claim, not a confirmed leak.",
+          "source": "Woolworths Group",
+          "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf",
+          "summary": "A week after the Dec 8 \"further cyber incident\" forced Woolworths to isolate systems and shut eCommerce — on top of the Dec 4 incident that exposed up to 14 million customers' rewards data, per BleepingComputer's recap — staff and suppliers describe deep operational disruption: stock-on-hand records unusable (\"DO NOT complete SOH adjustments\"), stores receiving unscannable or wrong deliveries (\"a pallet of flour sent to a store that does not bake bread\"), casual shifts cancelled, and permanent staff asked to take leave days before Christmas. The company confirms shortages in parts of Queensland, South Australia and Victoria, says deliveries nearly doubled Tuesday and stores remain open and trading, and still gives no restoration timeline for eCommerce or the isolated systems (online orders cancelled until at least Wednesday). The ASX update (primary) puts the sales hit at ~$180M — with ~$140M of that in the Australian Food segment, per the filing as reported Dec 14 — and adds that insurance has been notified, Everyday Rewards dollars work in store again, and investigations continue with the Australian Signals Directorate, the National Office of Cyber Security and external experts. On the extortion side, BleepingComputer reports the attacker using the KrimCo handle is asking $100,000–$200,000 for a 90 GB archive allegedly containing names, emails, phone numbers, DOBs and addresses of more than 10 million individuals — the archive's existence and contents remain the seller's claim, unverified; ABC's separate reporting ties the reward-program data sale to the same KrimCo listing previously noted ($15K tier).",
+          "details": [
+            "The milestone: the ASX update dated Sun Dec 14 puts lost sales at ~$180M — with ~$140M of that in the Australian Food segment, per the filing as reported Dec 14 — one week after the Dec 8 \"further cyber incident\" forced Woolworths to isolate systems and shut eCommerce, on top of the Dec 4 incident that exposed up to 14 million customers' rewards data (per BleepingComputer's recap).",
+            "Operations per staff and suppliers (ABC): stock-on-hand records unusable (\"DO NOT complete SOH adjustments\"), stores receiving unscannable or wrong deliveries (\"a pallet of flour sent to a store that does not bake bread\"), casual shifts cancelled, permanent staff asked to take leave days before Christmas, battery-backup checks run by hand because backup systems are unreachable remotely, and one distribution center \"not picking\" internally while public messaging said all DCs were open.",
+            "The company line: shortages confirmed in parts of Queensland, South Australia and Victoria; deliveries nearly doubled Tuesday; stores remain open and trading; no restoration timeline for eCommerce or the isolated systems (online orders cancelled until at least Wednesday).",
+            "The ASX update also says: insurance has been notified; Everyday Rewards dollars work in store again; investigations continue with the Australian Signals Directorate, the National Office of Cyber Security and external experts.",
+            "The extortion claim: per BleepingComputer's sighting of the Exploit forum post, the attacker using the KrimCo handle is asking $100,000–$200,000 for a 90 GB archive allegedly containing names, emails, phone numbers, DOBs and addresses of more than 10 million individuals — the archive's existence and contents remain the seller's claim, unverified; ABC's separate reporting ties the reward-program data sale to the same KrimCo listing previously noted ($15K tier)."
+          ],
+          "links": [
+            {
+              "label": "Woolworths Group — ASX update PDF (Dec 14)",
+              "url": "https://announcements.asx.com.au/asxpdf/20261214/pdf/077t1md67r9rgq.pdf"
+            },
+            {
+              "label": "ABC News — staff and supplier chaos reporting (Dec 15, 4:21 PM AEDT)",
+              "url": "https://www.abc.net.au/news/2026-12-15/woolworths-staff-and-stock-chaos/107500698"
+            },
+            {
+              "label": "BleepingComputer — $180M figure plus KrimCo asking price (Dec 15)",
+              "url": "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/"
+            },
+            {
+              "label": "AP — empty shelves, no online timeline (Dec 15)",
+              "url": "https://apnews.com/article/woolworths-cyberattack-bunnings-australia-customer-data-hackers-40cfabe0729ebd9aa6aef460ac64d43b"
+            },
+            {
+              "label": "ABC News — shares tumble (Dec 14)",
+              "url": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Senate bill would let Commerce halt frontier AI developers as 200 cryptographers blast OpenAI and Anthropic",
+          "tldr": "A bipartisan Senate bill from Sens. Jim Banks and Andy Kim would let the Commerce Department examine frontier AI developers and issue temporary cease-and-desist orders, companion SAFE/TRACE drafts would gate model releases and force KYC checks on open-weight downloads — and more than 200 cryptographers are publicly demanding OpenAI and Anthropic ease encryption-research restrictions (per Semafor, Tom's Hardware and Axios).",
+          "source": "Semafor",
+          "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models",
+          "summary": "Sens. Jim Banks (R-IN) and Andy Kim (D-NJ) propose giving the Commerce Department power to examine \"covered developers\" and issue temporary cease-and-desist orders when a practice creates an imminent or substantial national-security threat (subject to judicial review); the bill applies to closed-source AI models with more than $500M revenue or more than $1B in compute spend and would require disclosure of cyber and national-security capabilities and advanced-model risks (details shared first with Semafor). Tom's Hardware's read of the adjacent drafts: the SAFE AI Act (first draft Dec 2) defines frontier models by compute and cost thresholds, requires 30-day pre-development reporting to CAISI and lets CAISI block releases — with immediate download-blocking for open-weight models found unsafe — while the TRACE Act (Rep. Gottheimer, D-NJ, plus Rep. Moolenaar, R-MI) would force platforms hosting models from \"foreign entities of concern\" — Hugging Face, Ollama and Kaggle are named as covered — to KYC-check every upload and download of high-parameter models (Qwen, GLM and DeepSeek among the examples), with fines up to $50,000 per violation for platforms. Separately, more than 200 cryptographers and security researchers signed an open letter demanding OpenAI and Anthropic ease new model restrictions on studying weaknesses in encryption (per Axios): the restrictions followed company coordination with the US government over model discoveries threatening encryption protecting messages, bank transactions and web traffic; a person familiar says government involvement delayed industry briefings by roughly six weeks, and NSA director Gen. Joshua Rudd says foreign intelligence services are actively targeting the companies' models, research and employees. Critics fear the containment pushes cryptographers toward Chinese AI tools and hampers defensive research on the very standards the government urges.",
+          "details": [
+            "The Banks–Kim bill: Sens. Jim Banks (R-IN) and Andy Kim (D-NJ) propose letting the Commerce Department examine \"covered developers\" and issue temporary cease-and-desist orders when a practice creates an imminent or substantial national-security threat, subject to judicial review; it applies to closed-source AI models with more than $500M revenue or more than $1B in compute spend and would require disclosure of cyber/national-security capabilities and advanced-model risks (details shared first with Semafor).",
+            "SAFE AI Act (first draft Dec 2): defines frontier models by compute/cost thresholds, requires 30-day pre-development reporting to CAISI, lets CAISI block releases — with immediate download-blocking for open-weight models found unsafe — and imposes post-release developer liability.",
+            "TRACE Act (Gottheimer D-NJ + Moolenaar R-MI): would force platforms hosting models from \"foreign entities of concern\" — Hugging Face, Ollama and Kaggle are named as covered — to KYC-check every upload/download of high-parameter models (Qwen, GLM and DeepSeek among the examples), with fines up to $50,000 per violation for platforms.",
+            "The cryptographers' letter: more than 200 cryptographers and security researchers signed an open letter demanding OpenAI and Anthropic ease new model restrictions on studying weaknesses in encryption (per Axios); the restrictions followed company coordination with the US government over model discoveries threatening encryption protecting messages, bank transactions and web traffic.",
+            "Timeline per the reporting: outside experts learned of the discoveries Nov 23; a Dec 2 briefing at Anthropic's headquarters reached large-tech representatives; a person familiar says government involvement delayed industry briefings by roughly six weeks.",
+            "NSA's warning: director Gen. Joshua Rudd says foreign intelligence services are actively targeting the companies' models, research and employees.",
+            "The criticism: critics fear the containment pushes cryptographers toward Chinese AI tools and hampers defensive research on the very standards the government urges."
+          ],
+          "links": [
+            {
+              "label": "Semafor — Banks–Kim bill details (Dec 14)",
+              "url": "https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models"
+            },
+            {
+              "label": "Tom's Hardware — SAFE AI and TRACE Acts analysis (Dec 14)",
+              "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/bipartisan-safe-and-trace-bills-target-ai-with-strict-developer-liability-proposals-would-let-the-us-block-open-weight-downloads-and-force-bank-style-id-checks-on-huggingface"
+            },
+            {
+              "label": "Axios — cryptographers' open letter to OpenAI/Anthropic (Dec 14)",
+              "url": "https://www.axios.com/2026/12/14/cryptographers-open-letter-openai-anthropic"
+            },
+            {
+              "label": "Techstrong.ai — the \"soft nationalization\" debate (Dec 14)",
+              "url": "https://techstrong.ai/government/washington-weighs-soft-nationalization-of-ai-but-security-clearances-pose-challenges/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "items": [
