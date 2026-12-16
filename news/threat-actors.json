@@ -1377,15 +1377,6 @@
           "label": "Orbitaley",
           "url": "https://orbitaley.com/threats/anubis"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "deep-dive",
-          "date": "2026-10-20",
-          "slug": "cyber-physical-events-jul-oct-2026",
-          "title": "Eight cyber-physical events, July 20–Oct 20, 2026: IT dependency and legacy OT did the damage, not seized control.",
-          "matched": "Anubis"
-        }
       ]
     },
     {
@@ -4680,15 +4671,6 @@
           "label": "CISA alert, 2026-04-20",
           "url": "https://www.cisa.gov/news-events/alerts/2026/04/20/supply-chain-compromise-impacts-axios-node-package-manager"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-13",
-          "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
-          "title": "FBI and DOJ disrupt North Korea's FaceStealer scheme — $400M+ stolen, 900+ webcam videos seized",
-          "matched": "BlueNoroff"
-        }
       ]
     },
     {
@@ -6174,15 +6156,6 @@
         {
           "label": "blog.talosintelligence.com",
           "url": "https://blog.talosintelligence.com/brb-pausing-for-a-sanctuary-moon-marathon/"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-06",
-          "url": "https://breachnews.com/breaches/air-creebec-confirms-data-breach-exposing-employee-and-passenger-files/",
-          "title": "Air Creebec confirms attackers exfiltrated administrative files containing employee and passenger data",
-          "matched": "Chaos"
         }
       ]
     },
@@ -8372,15 +8345,6 @@
           "label": "T1125",
           "url": "https://attack.mitre.org/techniques/T1125/"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-13",
-          "url": "https://www.justice.gov/opa/pr/justice-department-announces-actions-disrupt-north-koreas-massive-theft-cryptocurrency",
-          "title": "FBI and DOJ disrupt North Korea's FaceStealer scheme — $400M+ stolen, 900+ webcam videos seized",
-          "matched": "CryptoCore"
-        }
       ]
     },
     {
@@ -8768,15 +8732,6 @@
         {
           "label": "Dragos 2025 OT report",
           "url": "https://hub.dragos.com/hubfs/312-Year-in-Review/2025/Dragos-2025-OT-Cybersecurity-Report-A-Year-in-Review.pdf"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "deep-dive",
-          "date": "2026-10-20",
-          "slug": "cyber-physical-events-jul-oct-2026",
-          "title": "Eight cyber-physical events, July 20–Oct 20, 2026: IT dependency and legacy OT did the damage, not seized control.",
-          "matched": "CyberAv3ngers"
         }
       ]
     },
@@ -17163,43 +17118,6 @@
           "label": "Dark Eye",
           "url": "https://crawler.darkeye.io/groups/incransom"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-12-04",
-          "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-          "title": "INC Ransom — claims ~650 GB of Nvidia data including Vera Rubin files, starts leak countdown",
-          "matched": "INC Ransom"
-        },
-        {
-          "feed": "news",
-          "date": "2026-12-03",
-          "url": "https://therecord.media/accenture-foxconn-ransomware-cyber",
-          "title": "Foxconn and Accenture — cyberattacks confirmed as WhiteArmor and INC claims grow",
-          "matched": "INC Ransom"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-30",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "Leak-site claims round-up: Inception claims Walmart and publishes 21,389 documents",
-          "matched": "INC Ransom"
-        },
-        {
-          "feed": "deep-dive",
-          "date": "2026-11-27",
-          "slug": "n0n-extortion-group-2026",
-          "title": "The n0n extortion group: a comprehensive profile (September 17 – November 27, 2026)",
-          "matched": "INC Ransom"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-22",
-          "url": "https://www.ransomware.live/group/incransom",
-          "title": "INC Ransom claims 3.6 million+ Boeing files stolen from Sikorsky Aircraft Support unit; unverified, Boeing silent",
-          "matched": "INC Ransom"
-        }
       ]
     },
     {
@@ -18250,15 +18168,6 @@
         {
           "label": "eSentire, 2025-07-31",
           "url": "https://www.esentire.com/blog/unmasking-interlock-groups-evolving-malware-arsenal"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-10-11",
-          "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-fmc-rce-NKhnULJh",
-          "title": "Cisco Firewall Management Center: two CVSS-10.0 unauthenticated RCEs, one an Interlock zero-day.",
-          "matched": "Interlock"
         }
       ]
     },
@@ -21389,15 +21298,6 @@
           "label": "cybersecuritydive.com",
           "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-12",
-          "url": "https://www.freightwaves.com/news/new-cyber-thief-gang-targets-transports-hunt-ryder-and-echo-hit",
-          "title": "WhiteArmor wave: employees sue J.B. Hunt, Ryder and Echo Global Logistics while Maersk holds its no-disclosure line",
-          "matched": "Whitearmor"
-        }
       ]
     },
     {
@@ -22269,15 +22169,6 @@
         {
           "label": "go.intel471.com",
           "url": "https://go.intel471.com/hubfs/Emerging%20Threats/2025%20Emerging%20Threats/Emerging%20Threat%20-%20Lynx%20Ransomware.pdf"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "deep-dive",
-          "date": "2026-11-27",
-          "slug": "n0n-extortion-group-2026",
-          "title": "The n0n extortion group: a comprehensive profile (September 17 – November 27, 2026)",
-          "matched": "Lynx"
         }
       ]
     },
@@ -24800,50 +24691,6 @@
           "label": "ECUCERT AL-2026-058 PDF",
           "url": "https://www.ecucert.gob.ec/wp-content/uploads/2026/11/Al-2026-058-n0n-Ransomware-Group.pdf"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "deep-dive",
-          "date": "2026-11-27",
-          "slug": "n0n-extortion-group-2026",
-          "title": "The n0n extortion group: a comprehensive profile (September 17 – November 27, 2026)",
-          "matched": "N0n"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-26",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "n0n lists its largest single-day batch of claimed victims; benefits-provider naming still open",
-          "matched": "N0n"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-19",
-          "url": "https://www.seattletimes.com/business/technology/starbucks-expedia-among-companies-targeted-by-russian-cyberattackers/",
-          "title": "N0n deadline expires — claimed Mastercard, JPMorgan and Walmart dumps appear; Expedia confirms a supply-chain attack",
-          "matched": "N0n"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-17",
-          "url": "https://cybernews.com/security/visa-jpmorgan-data-breach/",
-          "title": "Visa confirms a third-party incident as the n0n extortion wave balloons to 59 named organizations",
-          "matched": "N0n"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-16",
-          "url": "https://www.ransomlook.io/recent?window=30",
-          "title": "N0n extortion group lists Starbucks, Samsung Electronics, Gap and others — unverified, no confirmations yet",
-          "matched": "N0n"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-09",
-          "url": "https://infosec.exchange/@CTI_FYI/117583825034258604",
-          "title": "Ransomware group N0n publishes Expedia Group data: 830M loyalty rows, 333M credential pairs — all unverified",
-          "matched": "N0n"
-        }
       ]
     },
     {
@@ -25178,15 +25025,6 @@
         {
           "label": "cyberxtron.com",
           "url": "https://cyberxtron.com/resources/blogs/215-victims-and-growing-nightspire-s-rapid-rise-in-the-ransomware-landscape-7552"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-30",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "Leak-site claims round-up: Inception claims Walmart and publishes 21,389 documents",
-          "matched": "NightSpire"
         }
       ]
     },
@@ -26540,15 +26378,6 @@
         {
           "label": "Ransom-DB",
           "url": "https://www.ransom-db.com/blog/payload-ransomware-threat-analysis"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-29",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "Claims round-up: a heavy Nov 28 leak-site day led by Rhysida",
-          "matched": "Payload"
         }
       ]
     },
@@ -28515,50 +28344,6 @@
         {
           "label": "www.bitdefender.com",
           "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-october-2025"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-30",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "Leak-site claims round-up: Inception claims Walmart and publishes 21,389 documents",
-          "matched": "Qilin"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-29",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "Claims round-up: a heavy Nov 28 leak-site day led by Rhysida",
-          "matched": "Qilin"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-28",
-          "url": "https://breachnews.com/ransomware/thomas-more-university-qilin-ransomware-leak-site-claim/",
-          "title": "Qilin lists Thomas More — the Belgian college, not the Kentucky university it named",
-          "matched": "Qilin"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-05",
-          "url": "https://www.cbc.ca/news/canada/british-columbia/qilin-burnaby-school-ransomware-9.7409539",
-          "title": "Qilin posts ~1 TB of data stolen from Canada's Burnaby School District — payroll, discipline, mental-health folders",
-          "matched": "Qilin"
-        },
-        {
-          "feed": "deep-dive",
-          "date": "2026-10-20",
-          "slug": "cyber-physical-events-jul-oct-2026",
-          "title": "Eight cyber-physical events, July 20–Oct 20, 2026: IT dependency and legacy OT did the damage, not seized control.",
-          "matched": "Qilin"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-12",
-          "url": "https://cybersecuritynews.com/palo-alto-globalprotect-flaw-vpn-access/",
-          "title": "PAN-OS GlobalProtect flaw CVE-2026-0257 abused for credential-free VPN access — Qilin and Settra ransomware operators.",
-          "matched": "Qilin"
         }
       ]
     },
@@ -32583,43 +32368,6 @@
           "label": "HIPAA Journal, 2026-12-01",
           "url": "https://www.hipaajournal.com/exposed-rhysida-server-insights-healthcare-ransomware-attacks/"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-12-02",
-          "url": "https://www.cloudsek.com/blog/rhysida-ransomware-ai-assisted-cyberattacks",
-          "title": "CloudSEK — Rhysida affiliate ran intrusions through the OpenCode AI agent",
-          "matched": "Rhysida"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-30",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "Leak-site claims round-up: Inception claims Walmart and publishes 21,389 documents",
-          "matched": "Rhysida"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-29",
-          "url": "https://ransomnews.com/ransomware-attacks-today/",
-          "title": "Claims round-up: a heavy Nov 28 leak-site day led by Rhysida",
-          "matched": "Rhysida"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-01",
-          "url": "https://www.ransomlook.io/group/Rhysida",
-          "title": "Rhysida listed Phoenix Charter Academy, claiming 445 GB of named minors' special-education and immigration files.",
-          "matched": "Rhysida"
-        },
-        {
-          "feed": "deep-dive",
-          "date": "2026-10-20",
-          "slug": "cyber-physical-events-jul-oct-2026",
-          "title": "Eight cyber-physical events, July 20–Oct 20, 2026: IT dependency and legacy OT did the damage, not seized control.",
-          "matched": "Rhysida"
-        }
       ]
     },
     {
@@ -33504,15 +33252,6 @@
         {
           "label": "MITRE T1685",
           "url": "https://attack.mitre.org/techniques/T1685/"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-10-21",
-          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-293a",
-          "title": "CISA, FBI, Secret Service and German police issue SafePay ransomware advisory — 600+ critical-infrastructure victims.",
-          "matched": "SafePay"
         }
       ]
     },
@@ -38242,9 +37981,9 @@
       "story_links": [
         {
           "feed": "news",
-          "date": "2026-10-10",
-          "url": "https://cybersyndication.com/weekly",
-          "title": "Silent Ransom Group: ~$207M allegedly extorted with no encryption.",
+          "date": "2026-12-11",
+          "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
+          "title": "Monash IVF wins NSW Supreme Court injunction as 2027 Dataleaks wave tied to Silent Ransom Group passes eight deadlines",
           "matched": "Silent Ransom Group"
         }
       ]
@@ -40700,64 +40439,6 @@
           "label": "Tom's Hardware, 2026-10-23",
           "url": "https://www.tomshardware.com/tech-industry/cyber-security/microsoft-says-china-aligned-hackers-used-ai-agents-in-connectwise-supply-chain-attack-agents-attempted-sign-ins-at-more-than-2-250-microsoft-365-tenants-with-some-of-the-groups-attacks-reaching-privileged-access-in-under-three-hours"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-17",
-          "url": "https://www.bleepingcomputer.com/news/security/barracuda-links-cloud-breach-to-artex-ai-powered-cyberattack/",
-          "title": "Barracuda discloses ARTEX-linked cloud breach — a never-revoked AI-vendor key reached ~10 cloud accounts in 44 hours",
-          "matched": "Storm-0940"
-        },
-        {
-          "feed": "deep-dive",
-          "date": "2026-10-31",
-          "slug": "agentic-harnesses-2026-record",
-          "title": "The weaponized agentic harness: who is firing it, at whom, and at machine speed",
-          "matched": "Storm-0940"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-30",
-          "url": "https://www.wiz.io/blog/the-rise-of-agentic-attacks",
-          "title": "Wiz documents three real-world agentic intrusions and publishes the fingerprints defenders should hunt for.",
-          "matched": "Storm-0940"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-24",
-          "slug": "artex-agentic-pentest-framework",
-          "title": "ARTEX: one agentic hacking framework, four actor clusters — and 12,000-plus copies left in the wild.",
-          "matched": "Storm-0940"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-24",
-          "url": "https://www.telegraph.co.uk/business/2026/10/24/uk-on-alert-over-beijing-backed-ai-hacking-spree/",
-          "title": "NCSC urgently investigates UK Storm-0940 exposure — ConnectWise notified the ICO — UK pledges £130m for AI cyber defense.",
-          "matched": "Storm-0940"
-        },
-        {
-          "feed": "deep-dive",
-          "date": "2026-10-24",
-          "slug": "artex-agentic-pentest-framework",
-          "title": "ARTEX: one agentic hacking framework, four actor clusters — and 12,000-plus copies left in the wild.",
-          "matched": "Storm-0940"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-23",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/21/storm-0940-uses-artex-agentic-ai-connectwise-supply-chain-compromise/",
-          "title": "Microsoft: Storm-0940’s ARTEX campaign hit 2,250+ M365 tenants, sprays near 2,900/minute; ARTEX going closed-source.",
-          "matched": "Storm-0940"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-22",
-          "url": "https://www.connectwise.com/company/trust/advisories",
-          "title": "Microsoft ties ConnectWise Cloud Backup breach to China-aligned Storm-0940 running the ARTEX agentic-AI framework.",
-          "matched": "Storm-0940"
-        }
       ]
     },
     {
@@ -42976,29 +42657,6 @@
           "label": "Comparitech",
           "url": "https://www.comparitech.com/news/the-gentlemen-ransomware-stats-on-attacks-ransoms-data-breaches/"
         }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-12-04",
-          "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-          "title": "INC Ransom — claims ~650 GB of Nvidia data including Vera Rubin files, starts leak countdown",
-          "matched": "The Gentlemen"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-30",
-          "url": "https://qpulse.quasarcybertech.com/news/9387/thegentlemen-ransomware-group-claims-data-theft-from-syncardia-systems",
-          "title": "thegentlemen lists ~25 organizations, led by Siemens Healthineers, SynCardia and Reading Transport",
-          "matched": "The Gentlemen"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-13",
-          "url": "https://cybernews.com/security/moneygram-data-breach-ransomware-claim/",
-          "title": "\"The Gentlemen\" ransomware gang claims a MoneyGram breach — leak-site notice Oct 12; MoneyGram has not confirmed.",
-          "matched": "The Gentlemen"
-        }
       ]
     },
     {
@@ -43435,15 +43093,6 @@
         {
           "label": "Decrypt, 2026-10-30",
           "url": "https://decrypt.co/382224/trm-and-chainalysis-tie-6-4b-binance-hack-to-north-koreas-trader-traitor"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-10-31",
-          "url": "https://www.trmlabs.com/resources/blog/north-korea-steals-usd-6-36-billion-from-binance-in-the-largest-hack-in-history",
-          "title": "Binance's record theft attributed to North Korea's TraderTraitor — $6.36 billion across 10 blockchains",
-          "matched": "TraderTraitor"
         }
       ]
     },
@@ -45152,29 +44801,6 @@
         {
           "label": "Duggan analysis",
           "url": "https://www.dugganusa.com/post/hafnium-silk-typhoon-moved-into-vendor-api-keys-everything-we-know-and-one-correction"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-11-21",
-          "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere",
-          "title": "CISA KEVs VMware vCenter 9.8 zero-day used by suspected PRC-nexus ARMORY CASTLE — plus three more exploited flaws",
-          "matched": "UNC5221"
-        },
-        {
-          "feed": "news",
-          "date": "2026-11-14",
-          "url": "https://www.bleepingcomputer.com/news/security/check-point-gateways-hacked-via-php2shell-to-deploy-vmware-esxi-wiper/",
-          "title": "CISA KEVs Check Point Gaia root flaw (Nov 16 deadline) as an ESXi destroy_v6 wiper chain emerges; UnrealIRCd also KEVed",
-          "matched": "UNC5221"
-        },
-        {
-          "feed": "news",
-          "date": "2026-10-16",
-          "url": "https://www.beyondtrust.com/trust-center/security-advisories/bt26-05",
-          "title": "Armory Castle exploited BeyondTrust Remote Support zero-day CVE-2026-102764 for root on an internet-facing appliance.",
-          "matched": "UNC5221"
         }
       ]
     },

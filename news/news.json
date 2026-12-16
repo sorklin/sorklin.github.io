@@ -1,7 +1,378 @@
 {
   "version": 3,
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-16",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Mercor, the $20B AI training-data startup supplying OpenAI and Google, was hit by a major hack — Google paused its work",
+          "tldr": "Per Forbes — the single source returned for the core report — Mercor, the $20 billion AI training-data startup supplying expert data to OpenAI and Google, suffered a \"major hack\" in late November, and Google has paused its work with the company while it investigates an incident involving the startup.",
+          "source": "Forbes via Forbes Liberia",
+          "url": "https://forbesliberia.com/article?slug=a-hack-at-20-billion-ai-startup-mercor-hit-both-openai-and-google",
+          "summary": "Per Forbes (five sources), Mercor — valued at $20 billion after a $750 million raise in November and supplying expert training data to OpenAI, Anthropic and others — suffered a \"major hack\" in late November that may have affected work for both OpenAI and Google, and it caused Google to pause its work with the startup (two sources); a source says Google is investigating an incident involving Mercor. The nature of the hack and what data, if any, was breached at Google are unclear; Mercor, Google and OpenAI all declined to comment, and no extortion group has claimed the incident. The public spillover started earlier: from Nov 30, Mercor contractors reported multi-day outages — logins, task recording in its Studio tool and project Slack channels down — and some received Dec 1 emails pausing their contracts (\"won't be able to log new hours\"). The Information (per The Aigentic) confirms this as Mercor's second reported breach of 2026, after the March supply-chain compromise via LiteLLM; Forbes adds that Meta suspended work after the March breach and has still not resumed. Forbes notes the Google pause came days after a public fight over Mercor supplying training data to Chinese labs, but a source said the pause was not related to the China business.",
+          "details": [
+            "The breach: per Forbes (five sources), Mercor — valued at $20B after a $750M raise in November — suffered a \"major hack\" in late November that may have affected work for both OpenAI and Google; the nature of the hack and what data, if any, was breached at Google are unclear.",
+            "Google's pause: two sources say Google paused its work with Mercor, and a source says Google is investigating an incident involving the startup; Forbes notes the pause came days after a public fight over Mercor supplying training data to Chinese labs, but a source said the pause was not related to the China business.",
+            "No comment: Mercor, Google and OpenAI all declined to comment; no extortion group has claimed the incident, and Mercor has not confirmed what happened.",
+            "Second breach of 2026: The Information (per The Aigentic) confirms it as Mercor's second reported breach of 2026, after the March supply-chain compromise via LiteLLM; Forbes adds Meta suspended work after the March breach and has still not resumed.",
+            "Contractor impact: from Nov 30, Mercor contractors reported multi-day outages — logins, task recording in its Studio tool and project Slack channels down — and some received Dec 1 emails pausing their contracts (\"won't be able to log new hours\")."
+          ],
+          "links": [
+            {
+              "label": "Forbes via Forbes Liberia — the full Forbes report (Dec 16, 00:00 UTC)",
+              "url": "https://forbesliberia.com/article?slug=a-hack-at-20-billion-ai-startup-mercor-hit-both-openai-and-google"
+            },
+            {
+              "label": "Machine Brief — Forbes syndication copy (Dec 15, 23:00 UTC)",
+              "url": "https://www.machinebrief.com/news/a-hack-at-dollar20-billion-ai-startup-mercor-hit-both-openai-ne54"
+            },
+            {
+              "label": "The Aigentic — The Information's follow-on report (Dec 16, 11:36 UTC)",
+              "url": "https://www.theaigentic.com/wire/wmxpr4yt935fe9da0"
+            },
+            {
+              "label": "Crypto Briefing — coverage of the Google pause (Dec 15, 23:44 UTC)",
+              "url": "https://cryptobriefing.com/google-pauses-mercor-cyberattack/"
+            },
+            {
+              "label": "Hall Attorneys — investigation page (Dec 16)",
+              "url": "https://www.hallattorneys.com/investigations/mercor-hack"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "MetLife confirms hackers stole US customer information in a November 18 cyberattack, per an SEC filing",
+          "tldr": "MetLife confirmed in an SEC filing that the November 18 cyberattack did not affect its ability to provide benefits but that information within its US group benefits portal was exposed — per TechCrunch, the single source returned; the filing itself was not returned as a URL.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/",
+          "summary": "MetLife, which says it serves more than 100 million customers worldwide, confirmed in an SEC filing that the November 18 cyberattack did not affect its ability to provide benefits but that information within its US group benefits portal was exposed — the portal handles healthcare and dental benefits, personal information and payment information (per TechCrunch — the single source returned; the filing itself was not returned as a URL). What specific data was stolen and how many individuals will be notified are not yet disclosed, and MetLife's spokesperson did not respond to TechCrunch before publication.",
+          "details": [
+            "The filing: MetLife confirmed in an SEC filing (filed Tuesday, Dec 15) that the Nov 18 cyberattack did not affect its ability to provide benefits, but that information within its US group benefits portal was exposed (per TechCrunch — the single source returned; the filing itself was not returned as a URL).",
+            "The portal: it handles healthcare and dental benefits, personal information and payment information.",
+            "Scale: MetLife says it serves more than 100 million customers worldwide.",
+            "Still unknown: what specific data was stolen and how many individuals will be notified; MetLife's spokesperson did not respond to TechCrunch before publication."
+          ],
+          "links": [
+            {
+              "label": "TechCrunch — report on the SEC filing (Dec 15, 14:28 UTC)",
+              "url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "61",
+              "name": "Educational Services"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "NSW triple attack: Legal Aid NSW hacked, NSW Police portal leaks insurance data, TAFE confirms 1,600 emails accessed",
+          "tldr": "Legal Aid NSW was hacked in an incident the state says was declared \"a major incident by the NSW Chief Cyber Security Officer,\" a third-party portal accessible on the NSW Police Force website leaked insurance-related details, and TAFE NSW confirmed email addresses of about 1,600 students and staff were accessed — while insurer NIB disclosed a breach of its World Nomads travel-insurance customers.",
+          "source": "Legal Aid NSW",
+          "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026",
+          "summary": "Legal Aid NSW, which provides services to vulnerable people in the state justice system, was hacked — police sources confirm the breach, and the NSW government says it was declared \"a major incident by the NSW Chief Cyber Security Officer\"; client information is believed to be in the hands of cyber criminals (per SMH sources), and Legal Aid says it is responding to an incident \"which has now become a police investigation\" and will contact affected people. NSW Police's Cybercrime Squad was alerted Sunday (Dec 13–14) to a breach of \"a third-party service provider accessible on the NSW Police Force website\" — initial investigations indicate the accessed details \"relate to insurance matters\" (the portal handles crash-claim information requests); Strike Force Civic has launched. TAFE NSW: minister Steve Whan confirmed email addresses and user IDs of about 1,600 students and staff were accessed by an external party, with \"no evidence that any data has been taken,\" affected accounts' passwords auto-changed and the NSW Privacy Commissioner notified (per the ministerial release). Separately, NIB (ASX: NHF) told the AFR that hackers accessed names, dates of birth and email addresses of customers of its World Nomads travel-insurance business — a unit sold 2½ months ago that still operates for the new owner.",
+          "details": [
+            "Legal Aid NSW: hacked, per police sources; the NSW government says it was declared \"a major incident by the NSW Chief Cyber Security Officer\"; client information is believed to be in the hands of cyber criminals (per SMH sources); Legal Aid says it is responding to an incident \"which has now become a police investigation\" and will contact affected people.",
+            "NSW Police portal: the Cybercrime Squad was alerted Sunday (Dec 13–14) to a breach of \"a third-party service provider accessible on the NSW Police Force website\"; initial investigations indicate the accessed details \"relate to insurance matters\" (the portal handles crash-claim information requests); Strike Force Civic launched.",
+            "TAFE NSW: minister Steve Whan confirmed email addresses and user IDs of about 1,600 students and staff were accessed by an external party; \"no evidence that any data has been taken\"; affected accounts' passwords auto-changed; NSW Privacy Commissioner notified (per the ministerial release).",
+            "NIB/World Nomads: NIB (ASX: NHF) told the AFR hackers accessed names, dates of birth and email addresses of customers of its World Nomads travel-insurance business — a unit sold 2½ months ago that still operates for the new owner."
+          ],
+          "links": [
+            {
+              "label": "ABC News — report on the NSW incidents (Dec 15)",
+              "url": "https://www.abc.net.au/news/2026-12-15/nsw-tafe-cyber-security-saga-unauthorised-information-accessed/107503112"
+            },
+            {
+              "label": "SMH — Legal Aid NSW, NSW Police and TAFE reporting (Dec 15, updated 6:49 PM AEDT)",
+              "url": "https://www.smh.com.au/national/nsw/nsw-legal-aid-nsw-police-and-tafe-latest-victims-of-cyberattacks-20261215-p61mod.html"
+            },
+            {
+              "label": "TAFE NSW / NSW Government — ministerial release (Dec 15)",
+              "url": "https://www.nsw.gov.au/ministerial-releases/tafe-nsw-cyber-security-update"
+            },
+            {
+              "label": "Legal Aid NSW — incident notice (updated Dec 16)",
+              "url": "https://www.legalaid.nsw.gov.au/about-us/news/other-news/cyber-security-incident-december-2026"
+            },
+            {
+              "label": "AAP — report on the justice-system attacks (Dec 15)",
+              "url": "https://aapnews.aap.com.au/news/state-s-justice-system-targeted-in-latest-cyberattacks"
+            },
+            {
+              "label": "AFR — NIB World Nomads disclosure (Dec 15, paywalled)",
+              "url": "https://www.afr.com/technology/hackers-breach-nib-travel-insurance-business-access-customer-data-20261215-p61mdf"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "11",
+              "name": "Agriculture, Forestry, Fishing and Hunting"
+            }
+          ],
+          "title": "Woolworths online shopping shut since Dec 8 will not return until the new year; Inghams warns of an A$10–20M hit",
+          "tldr": "Woolworths says its online shopping services — shut across Australia and New Zealand since the Dec 8 further intrusion — will not be restored until the new year, and Inghams, Australia's biggest chicken supplier, expects an A$10–20 million first-half cost from the disruption and has withdrawn its full-year earnings outlook.",
+          "source": "Blast Radius",
+          "url": "https://www.blastradius.news/",
+          "summary": "Per Inside Retail Australia, reported Dec 16 via Blast Radius — the single chain returned for the restoration timeline — Woolworths says its online shopping services, shut across Australia and New Zealand (supermarkets, BIG W, Milkrun) after the Dec 8 further intrusion, will not be restored until the new year; its update page (read Dec 16) says rewards dollars and gift cards work in-store again, but online remains offline. Supply gaps in fruit, vegetables, milk and meat continue (NPR/AP, Dec 15). Downstream, Inghams, Australia's biggest chicken supplier, expects an A$10M–20M first-half cost from the ordering and distribution disruption and has withdrawn its full-year earnings outlook (via AAP, Dec 15). The Dec 14 ASX filing put the sales hit at ~A$180M through Dec 13 (~A$140M in Australian Food); KrimCo's sale claims remain unconfirmed.",
+          "details": [
+            "Restoration: per Inside Retail Australia (Dec 16, carried by Blast Radius), Woolworths says its online shopping services — shut across Australia and New Zealand (supermarkets, BIG W, Milkrun) after the Dec 8 further intrusion — will not be restored until the new year; its update page (read Dec 16) says rewards dollars and gift cards work in-store again, but online remains offline.",
+            "Supply gaps: shortages in fruit, vegetables, milk and meat continue (NPR/AP, Dec 15).",
+            "Inghams: Australia's biggest chicken supplier expects an A$10M–20M first-half cost from the ordering and distribution disruption and has withdrawn its full-year earnings outlook (via AAP, Dec 15).",
+            "Running total: the Dec 14 ASX filing put the sales hit at ~A$180M through Dec 13 (~A$140M in Australian Food); KrimCo's sale claims remain unconfirmed."
+          ],
+          "links": [
+            {
+              "label": "Blast Radius Report Ep. 28 — carries the Inside Retail Dec 16 item (updated Dec 16, 5:30 AM CT)",
+              "url": "https://www.blastradius.news/"
+            },
+            {
+              "label": "DTN Advisory — live feed with Inghams via AAP and the Woolworths update page (Dec 16)",
+              "url": "https://dtnadvisory.com/lcf"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "NemesIIS: Sorry ransomware hidden in MSBuild hits 27 servers at 25 organizations as a self-spreading worm emerges",
+          "tldr": "The mass exploitation of Microsoft IIS has sprouted multiple ransomware strains — Sorry loaded in memory via signed MSBuild on 27 servers at 25 organizations, Weaxor encrypting in as little as 57 seconds — and Field Effect reports a self-spreading worm now exploiting vulnerable servers, while Kentucky confirmed malicious activity against its energy management and control system.",
+          "source": "Cybersecurity Dive",
+          "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/",
+          "summary": "Huntress links attacks on unpatched Windows Server 2012 R2 hosts to a \".sorry\" encryptor (at least 13 hosts impacted as of Monday, 10 confirmed Dec 12). Sophos (Dec 13) documents a second ransomware chain — payload loaded in memory via a scheduled task running signed MSBuild.exe as SYSTEM — on 27 servers at 25 organizations from Dec 10 17:23 UTC (detected as Troj/Ransom-HMV, family unknown), and separately clocks Weaxor at 22 servers across 21 organizations with a ~22-hour exploit-to-encryptor timeline; its CTU counted the miner infrastructure of one NemesIIS crew on 574 servers, each at a different organization, and observed attackers repatching servers after exploitation to hide the vulnerability. ThreatDown (per CSO Online): exploit to Weaxor encryption in 57 seconds, 441 files encrypted within ~11 seconds of detection, event-log clearing attempted. Field Effect (Update 11, Dec 15) reports a self-spreading worm now independently scanning for and exploiting vulnerable servers with automated tooling, two ransomware families (Weaxor, Sorry) plus reported Mallox, and attackers disabling the exploit path on compromised hosts to fake a patched state. Kentucky separately confirmed malicious activity against its Commonwealth Energy Management and Control System and isolated the server (reported Dec 13 by breachidents — the single source returned; Kentucky's original statement URL was not returned); the USPTO confirmation of its Dec 11 intrusion attempt ran Dec 15.",
+          "details": [
+            "Sorry via MSBuild: Sophos (Dec 13) documents a ransomware chain loading its payload in memory via a scheduled task running signed MSBuild.exe as SYSTEM — 27 servers at 25 organizations from Dec 10 17:23 UTC, detected as Troj/Ransom-HMV with the family unknown; Huntress links attacks on unpatched Windows Server 2012 R2 hosts to a \".sorry\" encryptor (at least 13 hosts impacted as of Monday, 10 confirmed Dec 12).",
+            "Weaxor speed: ThreatDown (per CSO Online, Dec 15) observed exploit to Weaxor encryption in 57 seconds, 441 files encrypted within ~11 seconds of detection, and event-log clearing attempted; Sophos clocks Weaxor at 22 servers across 21 organizations with a ~22-hour exploit-to-encryptor timeline.",
+            "Worm: Field Effect's Update 11 (Dec 15) reports a self-spreading worm that independently scans for and exploits vulnerable servers, with automated tooling; two ransomware families (Weaxor, Sorry) plus reported Mallox, and attackers disabling the exploit path on compromised hosts to fake a patched state.",
+            "Repatching tradecraft: Sophos's CTU counted the miner infrastructure of one NemesIIS crew on 574 servers, each at a different organization, and observed attackers repatching servers after exploitation to hide the vulnerability.",
+            "Kentucky: the state separately confirmed malicious activity against its Commonwealth Energy Management and Control System and isolated the server (reported Dec 13 by breachidents — the single source returned; Kentucky's original statement URL was not returned); the USPTO confirmation of its Dec 11 intrusion attempt ran Dec 15."
+          ],
+          "links": [
+            {
+              "label": "Cybersecurity Dive — report on the multiple NemesIIS ransomware strains (Dec 15)",
+              "url": "https://www.cybersecuritydive.com/news/multiple-ransomware-microsoft-nemesiis-vulnerability/885914/"
+            },
+            {
+              "label": "CSO Online — ThreatDown's 57-second kill chain (Dec 15, 23:46 UTC)",
+              "url": "https://www.csoonline.com/article/4261231/hackers-turn-nemesiis-exploit-into-ransomware-attack-in-57-seconds.html"
+            },
+            {
+              "label": "Sophos X-Ops — NemesIIS-to-ransomware analysis (Dec 13)",
+              "url": "https://www.sophos.com/en-us/blog/nemesiis-leads-to-multiple-strains-of-ransomware"
+            },
+            {
+              "label": "Field Effect — Update 11 (Dec 15, 18:00 UTC)",
+              "url": "https://fieldeffect.com/blog/mass-exploitation-nemesiis-cve-2026-142748"
+            },
+            {
+              "label": "breachidents — USPTO/Kentucky confirmations (Dec 13)",
+              "url": "https://breachidents.com/incidents/nemesiis-dec-2026-iis-rce-artex-global-campaign"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Yotpo breach cascades to Barnes & Noble, Novita and Brown Thomas Arnotts disclosing customer-data exposure",
+          "tldr": "Attackers breached Yotpo, the e-commerce reviews, ratings and loyalty platform, and brands built on it are disclosing exposure — Barnes & Noble says only names, emails, sometimes phone numbers and order details were shared (per BleepingComputer), while Finland's Novita and Ireland's Brown Thomas Arnotts report similar customer-data access.",
+          "source": "Novita",
+          "url": "https://novita.com/en/blogs/inspirational/data-breach-in-a-system-used-by-novita",
+          "summary": "Barnes & Noble (730+ stores) says only first name, last name, email and sometimes phone were shared with Yotpo, plus order details — payment data not exposed; it warns of order-referencing phishing and has taken its Barnes & Noble Press site offline (sign-in disabled). Finland's Novita (customer notice) says names, emails, phone numbers, postal addresses and order/product information were involved for its loyalty-programme members, and it notified Finland's Data Protection Ombudsman. Brown Thomas Arnotts (per RTÉ) says customer details accessed may include name, email and order details, with no payment, loyalty or password data shared; it suspended its use of Yotpo, and Yotpo says it has disabled the unauthorised access. Per BleepingComputer, no number of affected people and no attribution have been reported, and no ransomware crew had claimed the breach at publication.",
+          "details": [
+            "The platform: attackers breached Yotpo, the e-commerce reviews, ratings and loyalty platform used by consumer brands; Yotpo says it has disabled the unauthorised access.",
+            "Barnes & Noble: only first name, last name, email and sometimes phone were shared with Yotpo, plus order details; payment data not exposed; warns of order-referencing phishing; has taken its Barnes & Noble Press site offline with sign-in disabled.",
+            "Novita: Finland's Novita (customer notice) says names, emails, phone numbers, postal addresses and order/product information were involved for its loyalty-programme members; notified Finland's Data Protection Ombudsman.",
+            "Brown Thomas Arnotts: customer details accessed may include name, email and order details; no payment, loyalty or password data shared; suspended its use of Yotpo.",
+            "Open questions: per BleepingComputer, no number of affected people and no attribution have been reported, and no ransomware crew had claimed the breach at publication."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — Barnes & Noble disclosure report (Dec 15, 07:29 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/"
+            },
+            {
+              "label": "Novita — customer notice (Dec 15, 06:20 UTC)",
+              "url": "https://novita.com/en/blogs/inspirational/data-breach-in-a-system-used-by-novita"
+            },
+            {
+              "label": "RTÉ — Brown Thomas Arnotts disclosure (Dec 15, 15:55 UTC)",
+              "url": "https://www.rte.ie/news/business/2026/1215/1603021-brown-thomas-cyber/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "72",
+              "name": "Accommodation and Food Services"
+            }
+          ],
+          "title": "BonIF warns personal data including encrypted resident registration numbers may have leaked in Dec 12 ransomware attack",
+          "tldr": "BonIF — operator of South Korea's largest porridge franchise, with 2,000+ stores — says ransomware hit its server on Dec 12 and that personal data including employees' encrypted resident registration numbers may have leaked, with impersonation smishing texts already targeting customers and staff.",
+          "source": "MK (Maeil Business)",
+          "url": "https://www.mk.co.kr/en/business/12235269",
+          "summary": "BonIF (Bonjuk, Bon Dosirak; South Korea's largest porridge franchise with 2,000+ stores) says ransomware hit its server at 11:01 PM KST on Dec 12; a server-monitoring provider alerted it 24 minutes later; it blocked the attacker's access, changed server passwords and reported to KISA (per its website notice, CEO Lee Seong-jin, carried by News1; the notice's URL was not returned). Data possibly exposed: names, dates of birth, user IDs, mobile numbers, email and home addresses, and employees' encrypted resident registration numbers; the company says the actually exposed set may be a subset and has not disclosed how many people are affected. The attack halted orders and payments through its BonOrder app and knocked kiosks and POS offline at some locations. Secondary harm is already emerging: impersonation smishing texts targeting customers and staff. MK places the breach in a Korean food-sector string — Hollys (~2.76M records in October) and Pulmuone (~570,000 this month). Bon Group had announced the ransomware attack on Dec 14.",
+          "details": [
+            "Timeline: ransomware hit BonIF's server at 11:01 PM KST on Dec 12; a server-monitoring provider alerted it 24 minutes later; Bon Group had announced the attack on Dec 14.",
+            "Response: blocked the attacker's access, changed server passwords, and reported to KISA (per its website notice — CEO Lee Seong-jin, carried by News1; the notice's URL was not returned).",
+            "Possible exposure: names, dates of birth, user IDs, mobile numbers, email and home addresses, and employees' encrypted resident registration numbers; the company says the actually exposed set may be a subset and has not disclosed how many people are affected.",
+            "Operational hit: orders and payments through the BonOrder app halted; kiosks and POS offline at some locations; impersonation smishing texts already targeting customers and staff.",
+            "Context: MK places the breach in a Korean food-sector string — Hollys (~2.76M records in October) and Pulmuone (~570,000 this month)."
+          ],
+          "links": [
+            {
+              "label": "MK (Maeil Business) — report on the BonIF notice (Dec 15, 23:38 UTC)",
+              "url": "https://www.mk.co.kr/en/business/12235269"
+            },
+            {
+              "label": "News1 English — report on the customer/employee warning (Dec 16, 00:41 UTC)",
+              "url": "https://www.news1.kr/en/industry/1000022141"
+            },
+            {
+              "label": "Asia Business Daily — follow-on report (Dec 16, 08:31 UTC)",
+              "url": "https://www.asiae.co.kr/en/article/2026121617310789622"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            },
+            {
+              "code": "56",
+              "name": "Administrative and Support and Waste Management and Remediation Services"
+            },
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Brain Cipher lists 12 US organizations — six healthcare providers — claiming 128,754 leaked files; none confirmed",
+          "tldr": "The Brain Cipher ransomware group posted a 12-entry US leak batch claiming 128,754 files — six of them healthcare providers — none of which had confirmed by publication, and the group's same-day listings included Nova Scotia Health; all claims are unverified.",
+          "source": "Ransomnews",
+          "url": "https://ransomnews.com/eci-liveops-ceenta-brain-cipher-claims-2026/",
+          "summary": "The batch: Atlas Healthcare Partners (surgery centres), Cantex Continuing Care (nursing/hospice, TX), Care Options for Kids (7,971 files/28.3 GB), CCS Medical (diabetes supplies), CEENTA (eye/ENT clinics), Helping Hands Family (autism therapy, 9,998 files/25.5 GB), Electrical Components International (a wiring maker with 17,000+ employees, owned by London-listed Rosebank; claims include \"customer data for 55 major clients\"), Liveops (outsourced contact centres, 38.55 GB), law firms Flaster Greenberg and Harrison LLP, City Wide Facility Solutions, and Mead & Hunt (architecture/engineering, ~48 GB). File counts total 128,754 and all entries claim files are \"leaked\"; per Ransomnews, the group's files have not been seen and none of the 12 had confirmed by 19:00 UTC Dec 15. IPCRIME's tracker shows Brain Cipher made 22 US listings on Dec 15 — including nshealth.ca (Nova Scotia Health), pelotongroup.com, railpros.com, scentsy.com and sperohealth.com — bringing the group to 116 listings since July 2025, 35 in December alone. Separately, Prompt IT logged Braincipher — a different outfit — claiming Mead & Hunt; treat as a separate group using the same victim name.",
+          "details": [
+            "The batch: Atlas Healthcare Partners, Cantex Continuing Care, Care Options for Kids (7,971 files/28.3 GB), CCS Medical, CEENTA, Helping Hands Family (9,998 files/25.5 GB), Electrical Components International, Liveops (38.55 GB), Flaster Greenberg, Harrison LLP, City Wide Facility Solutions and Mead & Hunt (~48 GB) — six of the 12 are healthcare providers.",
+            "Claims, not confirmations: file counts total 128,754 and every entry claims files are \"leaked\"; per Ransomnews, the group's files have not been seen and none of the 12 had confirmed by 19:00 UTC Dec 15; Electrical Components International's claims include \"customer data for 55 major clients\" (the company is owned by London-listed Rosebank).",
+            "Volume: IPCRIME's tracker shows Brain Cipher made 22 US listings on Dec 15 — including Nova Scotia Health (nshealth.ca), pelotongroup.com, railpros.com, scentsy.com and sperohealth.com — for 116 listings since July 2025, 35 in December alone.",
+            "Name collision: Prompt IT separately logged Braincipher — a different outfit — claiming Mead & Hunt; treat as a separate group using the same victim name."
+          ],
+          "links": [
+            {
+              "label": "Ransomnews — analysis of the Brain Cipher batch (Dec 15, 19:11 UTC)",
+              "url": "https://ransomnews.com/eci-liveops-ceenta-brain-cipher-claims-2026/"
+            },
+            {
+              "label": "Prompt IT — Mead & Hunt listing report (Dec 15, 19:14 UTC)",
+              "url": "https://www.promptit.com/intel/meadhunt-com-braincipher-ransomware/"
+            },
+            {
+              "label": "IPCRIME — leak tracker (updated Dec 16, 5:49 AM ET)",
+              "url": "https://www.ipcrime.com/ransomware-intelligence-dashboard/leak-tracker/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "NSPM-19 orders hardened federal cyber defense while California's ASSURE Act would put auditors inside AI labs",
+          "tldr": "The White House's NSPM-19 orders federal civilian agencies to inventory and harden internet-facing systems in the era of \"Super Intelligence,\" with conditional penalty relief for good-faith reporting by Feb 9, 2027 — while California's ASSURE Act would embed independent auditors inside major AI labs, Sen. Hawley would ban AI-chip exports to Chinese entities of concern, and OpenAI pitches a new federal AI agency.",
+          "source": "Sidley",
+          "url": "https://datamatters.sidley.com/2026/12/15/white-house-issues-nspm-19-strengthening-american-cybersecurity-in-the-era-of-super-intelligence-implications-for-funding-incident-reporting-and-enforcement/",
+          "summary": "NSPM-19 (\"Strengthening American Cybersecurity in the Era of Super Intelligence,\" signed Dec 11, per Sidley's analysis) directs — amid \"SI-enabled intrusions into federal agencies and private companies\" — federal civilian agencies to inventory internet-facing systems by Jan 10, 2027, complete risk assessments by Mar 11, 2027, remove unnecessary internet exposure, and replace end-of-life systems within 12 months; Section 5 directs agencies to use enforcement discretion and, by Feb 9, 2027, stand up conditional penalty relief — defined remediation windows for prompt disclosure and correction of eligible deficiencies — potentially reaching SEC and FTC enforcement. California AB 1 (the \"ASSURE Act,\" Assemblymember Bauer-Kahan, introduced last week) would embed independent auditors inside major AI companies (OpenAI, Anthropic) with standing authority to review safety practices and halt dangerous models mid-build (per Compliance Week). Sen. Hawley's No AI Chips to China Act of 2026 (introduced Dec 14) would ban AI-chip, tech, IP and cloud-service exports to Chinese entities of concern — fines up to $100M for organizations, $1M for individual violators — introduced citing Nvidia's Megaspeed sales, while a bipartisan House International AI Safety Act would fund a US–China AI-safety hotline and $20M for NIST standards work (per MeriTalk). OpenAI (per Axios) pitches a new federal AI agency plus an international companion body with capability limits and inspection powers; Altman took the pitch to G20 leaders at Doral. Also announced: Senate Banking members led by Sen. Warren formally demand Commerce Secretary Lutnick revoke or suspend Nvidia's China-bound licenses ahead of Thursday's hearing (per the Washington Post via AI Policy Daily), and Newsweek details the Banks–Kim Frontier Model Visibility Act's 72-hour incident reporting and 30-day cease-and-desist mechanism.",
+          "details": [
+            "NSPM-19: signed Dec 11, \"Strengthening American Cybersecurity in the Era of Super Intelligence\"; amid \"SI-enabled intrusions into federal agencies and private companies\" it directs federal civilian agencies to inventory internet-facing systems by Jan 10, 2027, complete risk assessments by Mar 11, 2027, remove unnecessary internet exposure, and replace end-of-life systems within 12 months.",
+            "Penalty relief: Section 5 directs agencies to use enforcement discretion and, by Feb 9, 2027, stand up conditional penalty relief — defined remediation windows for prompt disclosure and correction of eligible deficiencies — potentially reaching SEC and FTC enforcement.",
+            "ASSURE Act: California AB 1 (Assemblymember Bauer-Kahan, introduced last week) would embed independent auditors inside major AI companies (OpenAI, Anthropic) with standing authority to review safety practices and halt dangerous models mid-build.",
+            "China chips: Sen. Hawley's No AI Chips to China Act of 2026 (introduced Dec 14) would ban AI-chip/tech/IP/cloud-service exports to Chinese entities of concern, with fines up to $100M for organizations and $1M for individual violators — introduced citing Nvidia's Megaspeed sales; a bipartisan House International AI Safety Act would fund a US–China AI-safety hotline and $20M for NIST standards work.",
+            "OpenAI's pitch: per Axios, OpenAI proposes a new federal AI agency plus an international companion body, with capability limits and inspection powers; Altman took the pitch to G20 leaders at Doral.",
+            "Also announced: Senate Banking members led by Sen. Warren formally demanded Commerce Secretary Lutnick revoke or suspend Nvidia's China-bound licenses ahead of Thursday's hearing (per the Washington Post via AI Policy Daily); Newsweek detailed the Banks–Kim Frontier Model Visibility Act's 72-hour incident reporting and 30-day cease-and-desist mechanism."
+          ],
+          "links": [
+            {
+              "label": "Sidley — NSPM-19 analysis (Dec 15, 16:13 UTC)",
+              "url": "https://datamatters.sidley.com/2026/12/15/white-house-issues-nspm-19-strengthening-american-cybersecurity-in-the-era-of-super-intelligence-implications-for-funding-incident-reporting-and-enforcement/"
+            },
+            {
+              "label": "Compliance Week — ASSURE Act analysis (Dec 16, 00:20 UTC)",
+              "url": "https://www.complianceweek.com/artificial-intelligence/california-bill-could-put-auditors-inside-openai-anthropic-and-add-a-kill-switch/"
+            },
+            {
+              "label": "MeriTalk — Hawley and House bills (Dec 15)",
+              "url": "https://www.meritalk.com/articles/lawmakers-seek-new-guardrails-on-us-china-ai-engagement/"
+            },
+            {
+              "label": "Axios — OpenAI agency pitch exclusive (Dec 15, 11:22 UTC)",
+              "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+            },
+            {
+              "label": "AI Policy Daily — Warren/Lutnick letter (Dec 15)",
+              "url": "https://aipolicydaily.org/archive/daily/2026-12-15/"
+            },
+            {
+              "label": "Newsweek — Banks–Kim bill detail (Dec 15, 17:11 UTC)",
+              "url": "https://www.newsweek.com/trump-admin-could-halt-ai-models-that-pose-national-security-risk-under-bill-12827187"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-15",
       "items": [
