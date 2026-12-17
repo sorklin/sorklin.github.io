@@ -1,7 +1,355 @@
 {
   "version": 3,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "days": [
+    {
+      "date": "2026-12-17",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Anthropic suspends work with Mercor after the data startup's cyberattack",
+          "tldr": "Anthropic has suspended work with Mercor — the $20 billion AI training-data startup whose late-November hack may have affected OpenAI and Google — telling Reuters it has \"no evidence that any of its models or customer data were accessed or affected.\"",
+          "source": "CNA/Reuters",
+          "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026",
+          "summary": "Per Forbes (citing people familiar) and Reuters, Anthropic has suspended work with Mercor after a cyberattack hit the startup that supplies AI training data to OpenAI, Anthropic and Google. Anthropic told Reuters it has \"no evidence that any of its models or customer data were accessed or affected\"; Mercor did not immediately respond. Forbes reported Dec 16 that the late-November attack potentially affected customers including OpenAI and Google, and caused Google to pause its work with the company; the nature of the attack is still unknown. Mercor was valued at $20 billion in November, and this would be its second reported breach of 2026, after the March compromise via LiteLLM. Mercor has not publicly confirmed the incident, and no extortion group has claimed it.",
+          "details": [
+            "The suspension: Anthropic has suspended work with Mercor after a cyberattack hit the AI training-data startup (per Forbes, citing people familiar, and Reuters).",
+            "Anthropic's statement: it told Reuters it has \"no evidence that any of its models or customer data were accessed or affected\"; Mercor did not immediately respond.",
+            "Google pause: Forbes reported Dec 16 that the late-November attack potentially affected customers including OpenAI and Google, and caused Google to pause its work with the company.",
+            "Scale: Mercor was valued at $20 billion in November and supplies AI training data to OpenAI, Anthropic and Google.",
+            "History: this would be Mercor's second reported breach of 2026, after the March supply-chain compromise via LiteLLM.",
+            "Status: Mercor has not publicly confirmed; the nature of the attack is still unknown; no extortion group has claimed the incident."
+          ],
+          "links": [
+            {
+              "label": "CNA/Reuters — Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports (Dec 17, 03:08 UTC)",
+              "url": "https://www.channelnewsasia.com/business/anthropic-halts-work-ai-data-startup-mercor-after-cyberattack-forbes-reports-6722026"
+            },
+            {
+              "label": "Crypto Briefing — Anthropic's no-model/customer-data claim (Dec 16)",
+              "url": "https://cryptobriefing.com/anthropic-cyberattack-no-model-customer-data-access/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Anthropic separately discloses unauthorized access to some of its own business systems",
+          "tldr": "Anthropic says unauthorized access hit certain of its business systems, potentially exposing basic details of some enterprise customers, and attributes the activity to security researchers \"operating under, or in a manner similar to, a bug bounty program\" linked to a startup called Cathedral — per Crypto Briefing and TokenPost, the single reporting cycle returned, with no primary statement URL.",
+          "source": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/anthropic-cyberattack-no-model-customer-data-access/",
+          "summary": "Anthropic says the intrusion hit certain business systems (sales, HR and IT records), potentially exposing names, emails and basic account details of some enterprise customers, whom it notified. It says it found no evidence the access reached its AI models, model weights, or customer conversations, that it detected the activity through third-party software, shut the access down the same day, and saw no evidence of alteration or misuse. The company attributes the activity to researchers \"operating under, or in a manner similar to, a bug bounty program,\" linked to security-research activity by a startup called Cathedral. This is distinct from the Mercor suspension, though both were reported in the same coverage cycle; per Crypto Briefing (Dec 16, 9:55 PM ET) and TokenPost (10:01 PM ET) — treat specifics as reported, not independently confirmed, until Anthropic's own statement surfaces.",
+          "details": [
+            "What was hit: certain business systems — sales, HR and IT records — potentially exposing names, emails and basic account details of some enterprise customers, whom Anthropic notified.",
+            "Scope claim: no evidence the access reached Anthropic's AI models, model weights, or customer conversations.",
+            "Detection and containment: the activity was detected through third-party software; the access was shut down the same day; no evidence of alteration or misuse.",
+            "Attribution: researchers \"operating under, or in a manner similar to, a bug bounty program,\" linked to security-research activity by a startup called Cathedral (per Anthropic's account as reported).",
+            "Distinct incident: separate from the Mercor suspension, though both were reported in the same coverage cycle.",
+            "Hedge: per Crypto Briefing (Dec 16, 9:55 PM ET) and TokenPost (10:01 PM ET) — the single reporting cycle returned; no wire or primary statement URL was returned, so treat details as reported, not independently confirmed."
+          ],
+          "links": [
+            {
+              "label": "Crypto Briefing — report on Anthropic's disclosure (Dec 16)",
+              "url": "https://cryptobriefing.com/anthropic-cyberattack-no-model-customer-data-access/"
+            },
+            {
+              "label": "TokenPost — same-cycle report (Dec 16)",
+              "url": "https://www.tokenpost.com/news/technology/77050"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Bipartisan state attorneys general sue OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms",
+          "tldr": "Attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal lawsuit naming entities associated with Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX plus Alibaba, DeepSeek, Moonshot AI and Z.ai, asking a court to halt frontier-model training until independent safety verification.",
+          "source": "Rhode Island AG",
+          "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+          "summary": "Filed Wednesday Dec 16 in the U.S. District Court for the District of Rhode Island, the complaint alleges abnormally dangerous activity, public nuisance, negligence and COPPA violations and seeks no financial penalties. It asks the court to halt training and release of new high-risk AI until independent verification, appoint company-funded safety monitors, mandate incident disclosure, require 10% of compute for safety research, impose strict liability and protect whistleblowers. An expedited preliminary-injunction motion targets OpenAI, Anthropic, Google, SpaceX and Meta. Anthropic responded that it agrees AI needs oversight but disagrees with the claims. The suit puts frontier-lab safety practices directly before a federal court for the first time in this wave of state action.",
+          "details": [
+            "Who filed: attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire; filed Wednesday Dec 16, 2026, in the U.S. District Court for the District of Rhode Island.",
+            "Who is named: entities associated with Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX, plus Alibaba, DeepSeek, Moonshot AI and Z.ai.",
+            "Claims: abnormally dangerous activity, public nuisance, negligence and COPPA violations; no financial penalties sought.",
+            "Relief sought: a halt to training and release of new high-risk AI until independent verification; company-funded safety monitors; mandated incident disclosure; 10% of compute devoted to safety research; strict liability; whistleblower protections.",
+            "Injunction: an expedited preliminary-injunction motion targets OpenAI, Anthropic, Google, SpaceX and Meta.",
+            "Response: Anthropic says it agrees AI needs oversight but disagrees with the claims."
+          ],
+          "links": [
+            {
+              "label": "Rhode Island AG — press release on the lawsuit (Dec 16)",
+              "url": "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent"
+            },
+            {
+              "label": "NPR — report on the lawsuit (Dec 16)",
+              "url": "https://www.npr.org/2026/12/16/nx-s1-6080100/state-lawsuits-ai-safety-openai-anthropic"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Congress and the White House pile on AI oversight: Kelly's three-bill examiner package, Landsman's FAIR Act",
+          "tldr": "Sen. Mark Kelly introduced three AI-safety bills centered on federal examiners inside frontier labs, Rep. Greg Landsman proposed an FDA-like federal AI regulator, House Democrats released an \"AI Bill of Rights\" framework, and President Trump said Amazon and Microsoft will sign the White House Accord on Super Intelligence.",
+          "source": "Sen. Kelly",
+          "url": "https://www.kelly.senate.gov/newsroom/press-releases/Kelly-Pushes-to-Protect-Americans-from-Most-Advanced-AI-Models-with-New-Legislation/",
+          "summary": "Sen. Mark Kelly (D-AZ) introduced three bills: the AI Risk Assessment and Safety Act (a NIST/DOE framework plus a joint AI Safety Council), the Independent AI Examiner Act (federal examiners inside frontier labs, 24-hour national-security incident reporting, an \"emergency brake\" pausing models, penalties up to $10M/day or 1% of revenue) and the Defense AI Accountability Act (DoD safety cases, 72-hour incident reporting, contractor penalties). Rep. Greg Landsman (D-OH) introduced the FAIR Act — an FDA-like agency with five commissioners licensing general-purpose AI models, registration within 30 days, penalties up to $10M and a 30-day autonomous-breach notification duty; the current Congress ends Jan 3, so it must be reintroduced. Speaker-designate Jeffries released a House Democratic \"AI Bill of Rights\" framework — mandatory pre-deployment frontier reviews, RSI regulation, whistleblower protections, data-center local control and no tax breaks for data centers — to inform legislation from Jan 3. President Trump said Amazon and Microsoft will sign the non-binding, \"morally binding\" White House Accord on Super Intelligence, joining Nvidia and OpenAI; the Accord urges external auditors and internal controls on cybersecurity, biosecurity and chemical threats so models \"do not hack or access technical systems in unintended ways.\"",
+          "details": [
+            "Kelly's three bills: the AI Risk Assessment and Safety Act (NIST/DOE framework plus a joint AI Safety Council), the Independent AI Examiner Act (federal examiners inside frontier labs; 24-hour national-security incident reporting; an \"emergency brake\" pausing models; penalties up to $10M/day or 1% of revenue) and the Defense AI Accountability Act (DoD safety cases; 72-hour incident reporting; contractor penalties).",
+            "FAIR Act: Rep. Greg Landsman (D-OH) proposed an FDA-like agency with five commissioners licensing general-purpose AI models; registration within 30 days; penalties up to $10M; a 30-day autonomous-breach/cyberattack notification duty; the current Congress ends Jan 3, so the bill must be reintroduced.",
+            "House Democrats: Speaker-designate Jeffries released an \"AI Bill of Rights\" framework — mandatory pre-deployment frontier reviews, RSI regulation, whistleblower protections, data-center local control, no tax breaks for data centers — to inform legislation from Jan 3.",
+            "Accord: President Trump said Amazon and Microsoft will sign the non-binding, \"morally binding\" White House Accord on Super Intelligence, joining Nvidia and OpenAI; it urges external auditors and internal controls on cybersecurity, biosecurity and chemical threats so models \"do not hack or access technical systems in unintended ways.\"",
+            "Timing: all announced Wednesday Dec 16 (Kelly release ~10:55 AM ET; Landsman release ~8:33 AM ET, CNBC ~7:50 AM ET; Roll Call 6:22 PM ET; Reuters ~7:41 PM ET)."
+          ],
+          "links": [
+            {
+              "label": "Sen. Kelly — press release on the three bills (Dec 16)",
+              "url": "https://www.kelly.senate.gov/newsroom/press-releases/Kelly-Pushes-to-Protect-Americans-from-Most-Advanced-AI-Models-with-New-Legislation/"
+            },
+            {
+              "label": "Rep. Landsman — press release on the FAIR Act (Dec 16)",
+              "url": "https://landsman.house.gov/media/press-releases/landsman-bill-would-create-independent-federal-ai-agency"
+            },
+            {
+              "label": "CNBC — report on the FAIR Act (Dec 16)",
+              "url": "https://www.cnbc.com/2026/12/16/ai-commission-greg-landsman.html"
+            },
+            {
+              "label": "Roll Call — report on the Jeffries framework (Dec 16)",
+              "url": "https://rollcall.com/2026/12/16/jeffries-unveils-democrats-ai-bill-of-rights-framework"
+            },
+            {
+              "label": "Investing.com/Reuters — report on the Accord signers (Dec 16)",
+              "url": "https://www.investing.com/news/stock-market-news/trump-says-amazon-microsoft-will-be-allowed-to-sign-white-house-accord-5091367"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Yotpo breach cascade spreads across New Zealand — six more retailers notify customers",
+          "tldr": "Six more retailers — this time in New Zealand — are notifying customers that data downloaded from the Yotpo e-commerce platform breach included names, email addresses and order details, with no passwords or payment data, per a Stuff live blog.",
+          "source": "Stuff",
+          "url": "https://www.stuff.co.nz/nz-news/361070681/hacks-outages-and-ai-warnings-your-guide-whats-actually-going-stuffs-finn-hogan",
+          "summary": "The Yotpo breach — already tied to Barnes & Noble, Novita and Brown Thomas Arnotts in this week's disclosures — has hit a wave of New Zealand retailers: pharmacy retailer Bargain Chemist, furniture/homewares retailer Mocka, fashion label Kowtow, plus Kathmandu, Ruby and The Sleep Store. All cite Yotpo notifications that an unauthorized third party accessed one of its internal systems and downloaded customer data — names, email addresses, some phone numbers and order details, with no passwords, payment card or banking details; Bargain Chemist says its prescription/dispensary systems are separate. Yotpo says it engaged outside experts and contained the access. The New Zealand breadth is the new development in a cascade that now spans multiple countries.",
+          "details": [
+            "New notifications: Bargain Chemist (pharmacy), Mocka (furniture/homewares), Kowtow (fashion), Kathmandu, Ruby and The Sleep Store all notified customers, citing Yotpo notifications.",
+            "Data involved: names, email addresses, some phone numbers and order details; no passwords, payment card or banking details (per the notifications reported by Stuff).",
+            "Bargain Chemist: says its prescription/dispensary systems are separate from the affected platform.",
+            "Yotpo's response: the company says it engaged outside experts and contained the access.",
+            "Context: the breach was previously tied to Barnes & Noble, Novita and Brown Thomas Arnotts; the New Zealand breadth is the new development (Stuff live blog published Dec 17, 05:38 UTC)."
+          ],
+          "links": [
+            {
+              "label": "Stuff — live blog carrying the NZ customer notifications (Dec 16–17)",
+              "url": "https://www.stuff.co.nz/nz-news/361070681/hacks-outages-and-ai-warnings-your-guide-whats-actually-going-stuffs-finn-hogan"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Goldwin says up to 7.44 million records may have leaked in the hack of its Japanese e-commerce system",
+          "tldr": "Japanese apparel maker Goldwin disclosed that up to 7,443,198 personal-information records may have leaked in the unauthorized access to its e-commerce system, per its IR disclosure — the single primary source returned — with the online store back online Dec 17.",
+          "source": "Japan IR",
+          "url": "https://japanir.jp/en/company/company-8111/ir/8111-20261217-02_wp_disclosure_update/",
+          "summary": "Goldwin (TSE-listed; The North Face and other outdoor brands) disclosed the maximum number of personal-information records potentially subject to leakage in the unauthorized access to its e-commerce system: 7,443,198 records, per its second IR report dated Dec 17, 12:42 JST. It says the cause has been identified, security measures are being implemented with an external forensic organization, and the Goldwin Online Store resumed service at 10:00 JST Dec 17. Credit-card exposure is limited to the last four digits for some customers; full numbers, expiry dates and security codes were unaffected. As the single-primary story returned this run, first-report details such as the intrusion date and entry vector remain unreported.",
+          "details": [
+            "Disclosure: Goldwin's second report (IR disclosure dated Dec 17, 12:42 JST / Dec 16 10:42 PM ET) sets the maximum number of personal-information records potentially subject to leakage at 7,443,198.",
+            "The company: Goldwin is TSE-listed and operates The North Face and other outdoor brands in Japan.",
+            "Response: the cause has been identified; security measures are being implemented with an external forensic organization; the Goldwin Online Store resumed service at 10:00 JST Dec 17.",
+            "Card data: credit-card exposure is limited to the last four digits for some customers; full numbers, expiry dates and security codes were unaffected.",
+            "Hedge: the IR disclosure is the single primary source returned this run; first-report details (intrusion date, entry vector) are not yet covered."
+          ],
+          "links": [
+            {
+              "label": "Japan IR — Goldwin second report (Dec 17)",
+              "url": "https://japanir.jp/en/company/company-8111/ir/8111-20261217-02_wp_disclosure_update/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "CISA adds 22 actively exploited vulnerabilities to the KEV catalog — Cisco ASA/FTD CVSS-10.0 RCE among them",
+          "tldr": "CISA's Dec 16 KEV batch is led by a CVSS-10.0 Cisco ASA/FTD heap-overflow RCE exploited since November and a FortiWeb auth bypass that defeats an earlier fix, with public proof-of-concept code circulating and most entries due for federal remediation by Dec 19.",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA's catalog version 2026.12.16, pushed Dec 16 ~17:50 UTC (12:50 PM ET), adds 22 actively exploited vulnerabilities — 18 due for federal agencies by Dec 19 and four by Dec 30. The batch includes Cisco ASA/FTD CVE-2026-131524 (heap-overflow RCE in the VPN web server, CVSS 10.0, no workaround; Cisco says active exploitation has been observed since November) and Fortinet FortiWeb CVE-2026-142383 (GUI path-confusion auth bypass to superadmin, CVSS 9.8, defeats the CVE-2025-64446 fix; honeypot hits within two hours of exposure and a public PoC circulating; fixed in 8.0.6/7.6.10/7.4.14/7.2.13). Also added: SAP NetWeaver CVE-2026-120017 (SAML signature bypass; per Help Net Security citing Onapsis, used to log in as SAP*/DDIC), Veeam Service Provider Console CVE-2026-58072/58073 (path traversal plus agent-impersonation auth bypass; exploited per Canada's Cyber Centre), F5 BIG-IP CVE-2026-41225 (iControl REST), Claris FileMaker CVE-2026-86934, Next.js CVE-2025-29927 (middleware bypass) and Windows HTTP.sys CVE-2026-145705 (MSRC's Dec 16 revision switched exploitation evidence to yes), plus older Apple, Zyxel, Tomcat, Apache, Liferay, Grafana, Adobe AEM, Argo CD and ADOdb entries. Separately, vCenter CVE-2026-123903 (added Dec 15, due Dec 18) is now tied to ransomware intrusions per multiple reports.",
+          "details": [
+            "The batch: catalog version 2026.12.16, pushed Dec 16 ~17:50 UTC (12:50 PM ET); 22 entries, of which 18 are due for federal remediation by Dec 19 and four by Dec 30.",
+            "Cisco ASA/FTD: CVE-2026-131524, heap-overflow RCE in the VPN web server, CVSS 10.0, no workaround; Cisco's PSIRT says active exploitation has been observed since November.",
+            "Fortinet FortiWeb: CVE-2026-142383, GUI path-confusion auth bypass to superadmin, CVSS 9.8, defeats the CVE-2025-64446 fix; honeypot hits within two hours of exposure and a public PoC circulating; fixed in 8.0.6/7.6.10/7.4.14/7.2.13.",
+            "SAP NetWeaver: CVE-2026-120017, SAML signature bypass (SAP Note 3849308); per Help Net Security citing Onapsis, used to log in as SAP*/DDIC.",
+            "Veeam: Service Provider Console CVE-2026-58072/58073, path traversal plus agent-impersonation auth bypass; exploited per Canada's Cyber Centre.",
+            "Also added: F5 BIG-IP CVE-2026-41225 (iControl REST), Claris FileMaker CVE-2026-86934, Vercel Next.js CVE-2025-29927 (middleware bypass), Microsoft Windows HTTP.sys CVE-2026-145705 (MSRC's Dec 16 revision switched exploitation evidence to yes), plus older Apple, Zyxel, Tomcat, Apache, Liferay, Grafana, Adobe AEM, Argo CD and ADOdb entries.",
+            "Related: vCenter CVE-2026-123903 (added to KEV Dec 15, due Dec 18) is now tied to ransomware intrusions per multiple reports.",
+            "Patch-now adjacent: GitLab/ExifTool CVE-2026-151084 (CVSS 9.8, already patched but not in KEV) per the same run of reporting."
+          ],
+          "links": [
+            {
+              "label": "CISA — alert on the 22 KEV additions (Dec 16)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "Zero Hunt Research — security-incidents tracker (Dec 16–17)",
+              "url": "https://zerohunt.ai/blog/security-incidents-december-15-16-2026-tracker/"
+            },
+            {
+              "label": "AI Security Times — KEV batch explainer (Dec 17)",
+              "url": "https://aisecuritytimes.com/cybersecurity/cisa-kev-22-exploited-vulnerabilities-december-16-2026-cisco-asa-fortiweb-next-js"
+            },
+            {
+              "label": "ITD — KEV explainer (Dec 17)",
+              "url": "https://itdef.net/en/learn/cisa-kev-2026-12-16"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "42",
+              "name": "Wholesale Trade"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "n0n dumps a 23-victim batch including Amazon, Shopify, Ford, CVS Health and Accenture — all unconfirmed claims",
+          "tldr": "The n0n group listed 23 organisations in one coordinated drop — including Amazon, Shopify, Ford, CVS Health and Accenture — while 2027 Dataleaks mass-listed about 40 organisations; per RansomLook and Ransomnews trackers, none of the claims is confirmed and the returned rows carry no evidence volumes.",
+          "source": "RansomLook",
+          "url": "https://www.ransomlook.io/recent?window=",
+          "summary": "The n0n group listed 23 organisations in one coordinated drop — per RansomLook and Ransomnews trackers, as of ~10:15 UTC Dec 17: Accenture, Canadian Tire, Shopify, Kinsa, Ford Motor, The Trade Desk, GuidedQuest, SHE Media, Amazon, CVS Health, CHM Insurance Services, National Dental, Lehigh Valley Center for Independent Living, Gaia, Home Centre, Sonepar, Harman International, Puma Biotechnology, Harley-Davidson, Shionogi (US commercial data estate), Aspire Lifestyles, Amount and ALDO Group. None of the companies has confirmed, and the returned tracker rows carry no evidence volumes. Separately, 2027 Dataleaks mass-listed ~40 organisations Dec 16 (UTC), including legalaid.nsw.gov.au (Legal Aid NSW, already in a confirmed incident), marylandattorneygeneral.gov (Maryland AG), Ramboll, Page Executive, Nayax, Metro Finance (claimed 688,623 payment rows), Schellman, Slater Gordon and CNY Fertility. All operator claims — unverified, do not present as fact; n0n's Dec 15 \"NOT PAID, LEAKED\" HSBC flip also remains without company confirmation.",
+          "details": [
+            "n0n batch: 23 organisations listed in one coordinated drop, per RansomLook and Ransomnews trackers as of ~10:15 UTC Dec 17: Accenture, Canadian Tire, Shopify, Kinsa, Ford Motor, The Trade Desk, GuidedQuest, SHE Media, Amazon, CVS Health, CHM Insurance Services, National Dental, Lehigh Valley Center for Independent Living, Gaia, Home Centre, Sonepar, Harman International, Puma Biotechnology, Harley-Davidson, Shionogi (US commercial data estate), Aspire Lifestyles, Amount and ALDO Group.",
+            "Status: none of the companies has confirmed; the returned tracker rows carry no evidence volumes.",
+            "2027 Dataleaks: mass-listed ~40 organisations Dec 16 (UTC), including legalaid.nsw.gov.au (Legal Aid NSW, already in a confirmed incident), marylandattorneygeneral.gov (Maryland AG), Ramboll, Page Executive, Nayax, Metro Finance (claimed 688,623 payment rows), Schellman, Slater Gordon and CNY Fertility.",
+            "Hedge: all operator claims — unverified; do not present as fact.",
+            "Carry-over: n0n's Dec 15 \"NOT PAID, LEAKED\" HSBC flip remains without company confirmation."
+          ],
+          "links": [
+            {
+              "label": "RansomLook — recent posts (as of Dec 17 ~11:15 UTC)",
+              "url": "https://www.ransomlook.io/recent?window="
+            },
+            {
+              "label": "Ransomnews — daily ransomware tracker (as of Dec 17 11:19 UTC)",
+              "url": "https://ransomnews.com/ransomware-attacks-today/"
+            },
+            {
+              "label": "Skylance Security — ransomware tracker (Dec 16–17)",
+              "url": "https://skylancesecurity.com/briefings/ransomware"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Japan's ITOCHU Techno-Solutions halts its AI know-how cloud StageCrew after credentials leak",
+          "tldr": "ITOCHU Techno-Solutions (CTC) stopped its StageCrew cloud service — which uses AI to document veteran employees' know-how — after confirming a credential leak from an intrusion that also reached a contracted customer's separate system, per INTERNET Watch and Nikkei via an aggregator.",
+          "source": "iHolyShit",
+          "url": "https://www.iholyshit.com/en/japan-ctc-stagecrew-credentials-leaked-20261217",
+          "summary": "StageCrew, CTC's corporate cloud service that uses AI to document veteran employees' know-how and drive automation, was entered by a suspicious IP around 4 AM JST Dec 12; the same IP reached a contracted customer's separate system between noon and 2:30 PM the same day. An anomaly alert at 3 PM Dec 12 prompted an AI/web-service halt; on Dec 14 CTC determined stored credentials may have leaked, stopped the entire service and asked customers to rotate credentials; the leak was formally confirmed Dec 15 and announced Dec 16. Current, past and trial users may be affected; affected items, counts and restart timing are unknown, and the service has been fully stopped since Dec 14 evening with no restart date. CTC says other services and internal systems show no impact and has published the attacker IP on its status page.",
+          "details": [
+            "The service: StageCrew, CTC's (ITOCHU Techno-Solutions') corporate cloud service that uses AI to document veteran employees' know-how and drive automation.",
+            "Timeline: a suspicious IP entered around 4 AM JST Dec 12 and reached a contracted customer's separate system between noon and 2:30 PM the same day; an anomaly alert at 3 PM Dec 12 prompted an AI/web-service halt.",
+            "Credential leak: on Dec 14 CTC determined stored credentials may have leaked, stopped the entire service and asked customers to rotate credentials; the leak was formally confirmed Dec 15 and announced Dec 16.",
+            "Exposure: current, past and trial users may be affected; affected items, counts and restart timing are unknown; the service has been fully stopped since Dec 14 evening with no restart date.",
+            "Containment: CTC says other services and internal systems show no impact and has published the attacker IP on its status page.",
+            "Sourcing: per INTERNET Watch and Nikkei via the iHolyShit aggregator; CTC's own notice URL was not returned."
+          ],
+          "links": [
+            {
+              "label": "iHolyShit — CTC StageCrew timeline, aggregating INTERNET Watch and Nikkei (Dec 16–17)",
+              "url": "https://www.iholyshit.com/en/japan-ctc-stagecrew-credentials-leaked-20261217"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Supply-chain: confirmed credential exfiltration from AI-native deployment platform bex via public CI logs",
+          "tldr": "Socket says seven commits planted credential-harvesting hooks in the bex deployment platform's CI scripts and turned its public GitHub Actions logs into the exfiltration channel — so the targeted secrets are treated as disclosed — while JFrog details a PyPI package pair installing a Telegram-controlled backdoor that steals developer and cloud credentials.",
+          "source": "Socket",
+          "url": "https://socket.dev/blog/bex-compromise",
+          "summary": "Socket says seven commits pushed to bex-co/bex — an open-source, self-hosted \"AI-native alternative to Render\" with about 2,000 GitHub stars — on Dec 15 planted credential-harvesting hooks in CI scripts and patched the repo's own log redactor, turning world-readable GitHub Actions logs into the exfiltration channel; encoded \"EXFILB64::\" output is visible in public run logs, so Socket treats the targeted secrets (Kubernetes Secrets, cloud/Terraform/code-signing tokens, GitHub App keys, API keys for ~24 AI model providers) as disclosed, not at risk. The same pattern hit the Redis organization's GitHub on Dec 14; Socket records the resemblance without attributing a common actor. In parallel, JFrog details PyPI asyn-scan (versions 1.4.0–1.4.3, uploaded Dec 15) fetching a remote pickle that installs a Telegram-controlled Linux backdoor stealing AWS, Azure, Vault, SSH, git, npm, PyPI and Cargo credentials; a follow-on package, port-thread (1.0–1.1), reuses the loader — both quarantined or removed by Dec 16. The reports extend the fake-Anthropic-SDK malware chain documented earlier this month.",
+          "details": [
+            "bex: seven commits pushed to bex-co/bex on Dec 15 planted credential-harvesting hooks in CI scripts and patched the repo's own log redactor, turning world-readable GitHub Actions logs into the exfiltration channel (per Socket).",
+            "Impact: encoded \"EXFILB64::\" output is visible in public run logs, so Socket treats the targeted secrets — Kubernetes Secrets, cloud/Terraform/code-signing tokens, GitHub App keys, API keys for ~24 AI model providers — as disclosed, not merely at risk.",
+            "Redis link: the same pattern hit the Redis organization's GitHub on Dec 14; Socket records the resemblance without attributing a common actor.",
+            "PyPI pair: JFrog (Dec 16) details asyn-scan (versions 1.4.0–1.4.3, uploaded Dec 15) fetching a remote pickle that installs a Telegram-controlled Linux backdoor stealing AWS/Azure/Vault/SSH/git/npm/PyPI/Cargo credentials; port-thread (versions 1.0–1.1, Dec 15–16) reuses the loader; both were quarantined or removed by Dec 16 (tracked as kam193's 2026-12-asyn-scan campaign).",
+            "Context: the reports extend the fake-Anthropic-SDK malware chain documented earlier this month."
+          ],
+          "links": [
+            {
+              "label": "Socket — bex compromise report (Dec 15, updated Dec 16)",
+              "url": "https://socket.dev/blog/bex-compromise"
+            },
+            {
+              "label": "JFrog — asyn-scan pickle backdoor analysis (Dec 16)",
+              "url": "https://research.jfrog.com/post/port-scanner-to-telegram-backdoor/"
+            },
+            {
+              "label": "Corgea — asyn-scan/port-thread IOCs (Dec 16)",
+              "url": "https://corgea.com/research/asyn-scan-port-thread-pypi-remote-pickle-telegram-backdoor-december-2026"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "items": [
