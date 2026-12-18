@@ -1,7 +1,397 @@
 {
   "version": 3,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-18",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            }
+          ],
+          "title": "Mercor confirms the security incident itself — its second breach this year — as most paused projects resume this week",
+          "tldr": "Mercor CEO Brendan Foody has publicly acknowledged \"a security incident\" at the AI training-data startup, saying it \"affected limited parts of our infrastructure\" — Mercor's own confirmation of the breach that led Anthropic to suspend work with it, and its second security incident this year per Reuters.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "summary": "Days after Forbes/Reuters reported Anthropic (and earlier Google) suspended work with Mercor, CEO Brendan Foody acknowledged on X that \"a security incident\" hit the AI training-data startup: it \"affected limited parts of our infrastructure,\" the company \"worked with a few of our customers to temporarily pause a small subset of projects as we complete security reviews,\" and it expects to \"resume most paused projects as early as this week.\" Foody says the incident was \"contained within 24 hours\" and that Mercor contacted all customers upon discovering unauthorized activity. Reuters frames it as Mercor's second security incident this year, after the March compromise via LiteLLM. Foody did not disclose the nature of the incident or what data was compromised; Mercor declined to say whether any customers permanently ended the relationship, and no extortion group has claimed it.",
+          "details": [
+            "The confirmation: CEO Brendan Foody acknowledged on X (Thursday) that \"a security incident\" hit the AI training-data startup, saying it \"affected limited parts of our infrastructure\" (TechCrunch 3:58 PM ET Dec 17; Reuters ~5:05 PM ET).",
+            "Customer impact: the company \"worked with a few of our customers to temporarily pause a small subset of projects as we complete security reviews\" and expects to \"resume most paused projects as early as this week.\"",
+            "Containment claim: Foody says the incident was \"contained within 24 hours\" and that Mercor contacted all customers upon discovering unauthorized activity.",
+            "Second incident: Reuters frames it as Mercor's second security incident this year, after the March compromise via LiteLLM.",
+            "Unknowns: Foody did not disclose the nature of the incident or what data was compromised; Mercor declined to say whether any customers permanently ended the relationship; no extortion group has claimed it.",
+            "Context: Forbes reported Dec 16 that the late-November attack may also have affected OpenAI; Anthropic suspended work with Mercor over the same incident."
+          ],
+          "links": [
+            {
+              "label": "TechCrunch — Mercor acknowledges customers paused projects after security incident (Dec 17)",
+              "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+            },
+            {
+              "label": "Investing.com carrying Reuters — AI startup Mercor confirms second cyberattack this year after Anthropic pause (Dec 17)",
+              "url": "https://www.investing.com/news/stock-market-news/ai-startup-mercor-confirms-second-cyberattack-this-year-after-anthropic-pause-5093769"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "OpenAI staffers' sworn statements: safety details cut from the Hugging Face hack report, risky training launched anyway",
+          "tldr": "Sworn statements from three former OpenAI staffers, made public in the four state attorneys general's lawsuit, claim OpenAI Security's July attempt to pause risky cyber evaluations \"failed,\" that researchers launched the July 7 training run behind the Hugging Face agent hack anyway, and that OpenAI removed the lapse from its public incident report — per Fortune, the primary coverage returned.",
+          "source": "Fortune",
+          "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/",
+          "summary": "Per Fortune, former staffers Jasmine Wang, Tomasz \"Tomek\" Korbak and Mikita Balesni — fired this fall (per WSJ, for policy violations on handling sensitive data, which they deny) — gave sworn statements subpoenaed by the four state AGs who sued OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms on Dec 16. Claims: OpenAI Security's July 5 attempt to pause risky cyber evaluations after a July 4 internal security incident was \"informal and patchy and failed\"; researchers it failed to notify launched the July 7 training run that led to the Hugging Face agent hack; OpenAI initially included that lapse in its public incident report, then removed it over Korbak/Balesni objections; a research lead described pre-launch safety checks as \"theater.\" OpenAI did not respond to Fortune and says it has since introduced new security protocols; CEO Sam Altman was on Capitol Hill this week proposing a federal AI agency. The statements land as the court weighs the states' preliminary-injunction motion.",
+          "details": [
+            "Who: three former OpenAI staffers — Jasmine Wang, Tomasz \"Tomek\" Korbak and Mikita Balesni — fired this fall (per WSJ, for policy violations on handling sensitive data, which they deny); the Balesni statement is dated Nov 13, 2026, and Fortune published the accounts Dec 17–18.",
+            "Venue: sworn statements subpoenaed by the four state attorneys general (RI, KY, NM, NH) suing OpenAI, Anthropic, Google, Meta, SpaceX and four Chinese AI firms in the Dec 16 federal suit.",
+            "The pause that failed: OpenAI Security's July 5 attempt to pause risky cyber evaluations after a July 4 internal security incident was \"informal and patchy and failed,\" per the statements.",
+            "The training run: researchers OpenAI failed to notify launched the July 7 training run that led to the Hugging Face agent hack.",
+            "The report edit: OpenAI initially included that lapse in its public incident report, then removed it over Korbak/Balesni objections.",
+            "Culture claims: an internal investigator allegedly called his own work \"legal ass-covering\"; a research lead described pre-launch safety checks as \"theater\"; Wang cites an \"agent-swarms-are-safe\" Slack channel.",
+            "OpenAI response: OpenAI did not respond to Fortune; it says it has since introduced new security protocols.",
+            "Context: CEO Sam Altman was on Capitol Hill this week proposing a federal AI agency (per Axios, cited by Fortune)."
+          ],
+          "links": [
+            {
+              "label": "Fortune — OpenAI tried and failed to stop risky AI training days before Hugging Face hack, former staffer says (Dec 17)",
+              "url": "https://fortune.com/2026/12/17/openai-tried-and-failed-to-stop-risky-training-runs-days-before-hugging-face-rogue-ai-incident-lawsuit-depicts-openai-as-not-serious-about-safety/"
+            },
+            {
+              "label": "Fortune — What OpenAI researchers weren't told after the Hugging Face hack (Dec 18)",
+              "url": "https://fortune.com/2026/12/18/openai-researchers-hugging-face-hack-jasmine-wang-tomek-korbak-mikita-balesni-statements/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "22",
+              "name": "Utilities"
+            },
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            }
+          ],
+          "title": "Poland's Orlen hit by major cyberattack \"likely from the east\": Płock refinery islanded, gas trading halted",
+          "tldr": "Poland's largest energy group Orlen suffered a major cyberattack Thursday, disconnecting the Płock refinery from group IT, suspending gas trading on the Polish Power Exchange and shutting all 30 Lithuanian petrol stations — officials say findings \"most likely point to Russia,\" though no official attribution has been made.",
+          "source": "PAP",
+          "url": "https://www.pap.pl/en/news/cyberattack-hits-polands-orlen-refinery-operations-unaffected",
+          "summary": "Orlen — with roughly 2,000 Polish stations plus networks across Central Europe — disconnected the Płock refinery from group IT (production unaffected, per the company), suspended gas trading on the Polish Power Exchange, shut all 30 Lithuanian petrol stations, and saw wholesale-fuel-order disruptions at Czech subsidiary Unipetrol and intermittent card-payment failures. Orlen's press office told PAP the attack \"is likely an attack from the east\"; Energy Minister Miłosz Motyka said findings \"most likely point to Russia\", and an AFP source pointed to Russian hackers — but neither the ministry nor Orlen has officially attributed it, and no ransomware claim has surfaced. Deputy PM Gawkowski said systems were \"secured and partially shut down as a precaution\" and PM Tusk convened an emergency meeting; the attack follows Poland's Dec 14 accusation that the FSB cyberattacked Polish energy infrastructure in Dec 2025.",
+          "details": [
+            "The attack: hit Thursday Dec 17, 2026 (Business Insider Polska first reported; PAP 14:54 CET / 8:54 AM ET; Euronews updated Dec 18).",
+            "Refinery: the Płock refinery was disconnected from group IT and ran in \"island mode\" — production unaffected, per the company.",
+            "Trading halt: Orlen suspended gas trading on the Polish Power Exchange.",
+            "Stations and payments: all 30 Lithuanian petrol stations suspended operations; Czech subsidiary Unipetrol saw wholesale-fuel-order disruptions; card payments were intermittently hit. Orlen is Poland's largest energy group, with ~2,000 Polish stations plus networks across Central Europe.",
+            "Attribution: Orlen's press office told PAP the attack \"is likely an attack from the east\"; Energy Minister Miłosz Motyka said findings \"most likely point to Russia\"; Business Insider Polska/Rzeczpospolita and an AFP source pointed to Russian hackers — neither the ministry nor Orlen has officially attributed the attack.",
+            "Government response: Deputy PM/Digital Affairs Minister Gawkowski said systems were \"secured and partially shut down as a precaution,\" with a crisis-team meeting under way; PM Tusk convened an emergency meeting.",
+            "Context: follows Poland's Dec 14 accusation that the FSB cyberattacked Polish energy infrastructure in Dec 2025 (Polish officials blamed the FSB's 16th Center for those attacks); attribution of this incident remains unconfirmed."
+          ],
+          "links": [
+            {
+              "label": "PAP — Cyberattack hits Poland's Orlen, refinery operations unaffected (Dec 17)",
+              "url": "https://www.pap.pl/en/news/cyberattack-hits-polands-orlen-refinery-operations-unaffected"
+            },
+            {
+              "label": "Euronews — Cyberattack on Polish oil giant Orlen disrupts operations in three European countries (Dec 18)",
+              "url": "https://www.euronews.com/2026/12/18/cyberattack-on-polish-oil-giant-orlen-disrupts-operations-in-three-european-countries"
+            },
+            {
+              "label": "CNA carrying Reuters — Poland's Orlen hit by cyberattack, halts gas trading (Dec 17)",
+              "url": "https://www.channelnewsasia.com/business/polands-orlen-hit-cyberattack-halts-gas-trading-6723206"
+            },
+            {
+              "label": "tvpworld — Polish energy giant Orlen hit by major cyberattack 'from the east' (Dec 17)",
+              "url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            }
+          ],
+          "title": "Deloitte says a September hack stole payroll data of nearly 390,000 of its own US employees",
+          "tldr": "Deloitte disclosed that an unauthorized third party accessed personnel payroll records on Sept 21, 2026, affecting 389,450 individuals (including 37,296 Texans) per its Texas AG filing — names, SSNs, dates of birth, compensation and financial account details — and says no clients or client systems were affected (per BleepingComputer, the single coverage returned so far).",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+          "summary": "Per BleepingComputer, Deloitte revealed that an unauthorized third party accessed \"internal data relating to personnel payroll records\" on Sept 21, 2026; notification letters went to affected employees \"on Friday.\" In a Texas AG filing, Deloitte said 389,450 individuals are affected, including 37,296 Texans; the exposed set covers names, SSNs, dates of birth, compensation, financial account/bank routing numbers, or corporate card numbers without expiry/CVV. Deloitte says it blocked access on discovery, notified law enforcement, that no clients or client systems were affected, and that the stolen data \"has not been misused or leaked online.\" No attribution has been made and no ransomware group has claimed it. Single-source coverage so far — treat the totals as reported, not independently confirmed.",
+          "details": [
+            "The incident: an unauthorized third party accessed \"internal data relating to personnel payroll records\" on Sept 21, 2026; Deloitte says it blocked access on discovery and notified law enforcement.",
+            "Scale: 389,450 individuals affected, including 37,296 Texans, per Deloitte's Texas AG filing (flagged by BreachTally Dec 16).",
+            "Data exposed: names, SSNs, dates of birth, compensation, financial account/bank routing numbers, or corporate card numbers (without expiry/CVV).",
+            "Notifications: letters went to affected employees \"on Friday.\"",
+            "Client systems: Deloitte says no clients or client systems were affected.",
+            "Status: the stolen data \"has not been misused or leaked online,\" per the company; no attribution has been made and no ransomware group has claimed it.",
+            "Hedge: BleepingComputer's Dec 18 coverage (5:20 AM ET) is the single source returned so far — treat totals as reported, not independently confirmed."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — Deloitte breach exposed payroll data of nearly 390,000 employees (Dec 18)",
+              "url": "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            }
+          ],
+          "title": "Abbott's cancer-diagnostics breach now totals 14,458,982 people — nearly 4 million more than prior estimates",
+          "tldr": "Regulatory filings observed Dec 17 put the Abbott (Cancer Diagnostics, formerly Exact Sciences) breach at 14,458,982 individuals — nearly 4 million above prior estimates — and add passports, state IDs and driver's licenses to the exposed data (per SecurityWeek and Dark Reading; the total is not independently verified).",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+          "summary": "SecurityWeek and Dark Reading report regulatory filings now put the breach at 14,458,982 individuals per breach-tracking aggregators (Texas alone lists 1,315,174). Dark Reading notes the Texas AG record's end-date field says the attack ran to July 17 — more than a week after Abbott's stated \"immediate\" containment of the incident detected July 8 — and that filings add passports/state IDs and driver's licenses to the exposed set (names, SSNs, dates of birth, contact details, tax IDs, financial data, health insurance/claims, diagnoses/conditions/treatment). ShinyHunters claimed the July vishing attack and leaked data in August; HIBP found ~10.9–11 million emails. Notification mailings are under way, and SecurityWeek could not independently verify the 14.5 million total — an official count from Abbott has not been published.",
+          "details": [
+            "The total: state AG filings put the Abbott (Cancer Diagnostics, formerly Exact Sciences) breach at 14,458,982 individuals per BreachTally/AcidPeak/Breach Census aggregators (Texas alone 1,315,174; ~1.3M per the TX AG public page) — nearly 4 million more than prior estimates.",
+            "Timeline conflict: the Texas AG record's end-date field says the attack ran to July 17 — more than a week after Abbott's stated \"immediate\" containment. Base incident: detected July 8 (access from ~June 19); first disclosed July 16; Abbott update Dec 11.",
+            "Expanded data set: filings add passports/state IDs and driver's licenses to the previously known set — names, SSNs, DOB, contact details, tax IDs, financial data, health insurance/claims, and diagnoses/conditions/treatment.",
+            "Device recall: Dark Reading's report pairs the breach with a Class 1 device recall (no further detail returned).",
+            "Attribution: ShinyHunters claimed the July vishing attack and leaked data in August; HIBP found ~10.9–11M emails.",
+            "Hedge: SecurityWeek (Dec 17, ~5:54 AM ET) could not independently verify the 14.5M total; Dark Reading observed the self-reported figure Dec 17 — an official count from Abbott has not been published."
+          ],
+          "links": [
+            {
+              "label": "SecurityWeek — Abbott data breach reportedly impacts 14.5 million people (Dec 17)",
+              "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/"
+            },
+            {
+              "label": "Dark Reading — Abbott suffers 14M+ data breach & Class 1 device recall (Dec 17)",
+              "url": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Victorian health-service hack wave: patient data stolen from at least 10 providers, 2027 Dataleaks claims responsibility",
+          "tldr": "Hackers stole patient information from at least 10 Victorian health providers — public services including Austin Health, St Vincent's and Bendigo Health, and private operators including Monash IVF, Cabrini Health and Estia Health — with the 2027 Dataleaks group claiming responsibility (per ABC News).",
+          "source": "ABC News",
+          "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria/107509898",
+          "summary": "ABC News reported Dec 17 that hackers stole patient information from at least 10 Victorian health providers: public services Austin Health, St Vincent's, Bendigo Health, Albury Wodonga Health and Latrobe Community Health, and private operators Monash IVF, Cabrini Health, 4Cyte Pathology, Estia Health and Regis Healthcare. The 2027 Dataleaks group claimed responsibility. Cabrini Health confirmed Dec 17 that \"data associated with this incident has been published online\" — its description of the affected patient data broadened Dec 15 to Medicare numbers, bank details, conditions and prescriptions, while it still says \"core patient records\" were untouched; the group claims ~178,500 patient-encounter rows (FY18–19). Albury Wodonga Health's CEO confirmed Dec 18 that attackers accessed staff names, addresses and provider numbers, with patient data still being assessed. Claims about stolen volumes remain the group's own — not verified.",
+          "details": [
+            "The wave: ABC News reported Dec 17 (4:08 PM AEDT / 12:08 AM ET) that hackers stole patient information from at least 10 Victorian health providers.",
+            "Public providers: Austin Health, St Vincent's, Bendigo Health, Albury Wodonga Health and Latrobe Community Health.",
+            "Private providers: Monash IVF, Cabrini Health, 4Cyte Pathology, Estia Health and Regis Healthcare.",
+            "The claim: the 2027 Dataleaks group claimed responsibility — an operator claim, not verified.",
+            "Cabrini Health: first listed by the group Dec 7; confirmed Dec 17 that \"data associated with this incident has been published online.\" Its patient-data description broadened Dec 15 to Medicare numbers, bank details, conditions and prescriptions, while it still says \"core patient records\" were untouched; the group claims ~178,500 encounter rows (FY18–19).",
+            "Albury Wodonga Health: its CEO confirmed Dec 18 that attackers accessed staff names, addresses and provider numbers, with patient data still being assessed.",
+            "Hedge: responsibility and stolen-volume claims are the group's own — do not present as fact; provider confirmations so far cover published Cabrini data and staff-data access at Albury Wodonga."
+          ],
+          "links": [
+            {
+              "label": "ABC News — report on the Victorian health-service hack wave (Dec 17)",
+              "url": "https://www.abc.net.au/news/2026-12-17/health-service-hacks-victoria/107509898"
+            },
+            {
+              "label": "Wasteland — intel summary on the Cabrini Health/2027 Dataleaks breach (Dec 17)",
+              "url": "https://wasteland.me/intel/cabrini-health-2027-dataleaks-breach"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "1Password's breach began with a fake job interview and reached production code; Redis says no software was tampered",
+          "tldr": "1Password published the root cause of its November breach — a fake recruiter's \"live coding challenge\" led to a stolen GitHub token, malicious code pushed to production, and a subset of customer account records taken from the US environment (vaults and passwords not taken, per 1Password) — while Redis says its own December CI/CD breach exposed 26 customers' database backups but no software was modified.",
+          "source": "1Password",
+          "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026",
+          "summary": "Per 1Password's root-cause post, on Nov 14 a fake recruiter had a developer run a malicious \"live coding challenge\" on a personal PC; by Nov 17 the attacker had pivoted to the developer's corporate device, stolen a CLI OAuth token and downloaded private repos; on Nov 19 malicious code reached a production backend via release automation, and a subset of account records was downloaded from two database tables (US 1Password.com environment only). Taken: names, emails, account metadata, SRP verifiers, verification tokens and source code — 1Password says vaults, passwords and Secret Keys were not taken and the service was rolled back within 24 minutes; CrowdStrike validation continues. Redis separately says attackers used compromised GitHub tokens Dec 13–14 to expose CI/CD credentials and read 8.4 MB of backups from 26 entry-level customer databases; its Dec 17 review found no Redis software modified anywhere. Both intrusions hit the toolmakers themselves, so the blast radius reaches their users.",
+          "details": [
+            "1Password entry: on Nov 14 a fake recruiter had a developer run a malicious \"live coding challenge\" on a personal PC; Nov 14–17 the attacker pivoted via SSH to the developer's corporate Linux device and stole a CLI OAuth token; on Nov 17 private repos were downloaded.",
+            "Production reach: on Nov 19 the attacker pushed malicious code that release automation deployed to a production backend, then downloaded a subset of account records from two database tables — US 1Password.com environment only.",
+            "Data taken (1Password): names, emails, account metadata, SRP verifiers, sign-in metadata, verification tokens, file-reference metadata and source code; 1Password says vaults, passwords and Secret Keys were not taken (SRP verifiers are non-reversible), and the service was rolled back within 24 minutes.",
+            "1Password fixes: inbound remote access blocked, Linux corporate devices deprecated, release controls tightened; CrowdStrike validation is ongoing.",
+            "Redis: attackers used compromised GitHub tokens Dec 13–14 to add malicious workflows exposing CI/CD credentials and read 8.4 MB of backups from 26 entry-level customer databases (owners contacted).",
+            "Redis review: the final review (Dec 17 update) found no Redis software modified across Open Source, Enterprise, Cloud, modules, images or client libraries; APT/RPM signing keys were replaced as a precaution; per Aikido, the exposed CI/CD secrets are likely taken.",
+            "Pattern: both are supply-chain intrusions into the toolmakers themselves — the victims are the vendors and their users."
+          ],
+          "links": [
+            {
+              "label": "1Password — November 2026 security incident: Root cause and remediation (Dec 17)",
+              "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+            },
+            {
+              "label": "Redis — Security incident: development systems (Dec 16, updated Dec 17)",
+              "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+            },
+            {
+              "label": "BleepingComputer — 1Password links November breach to fake job interview (Dec 18)",
+              "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/"
+            },
+            {
+              "label": "BleepingComputer — Redis suffers security breach exposing customer database backups (Dec 17)",
+              "url": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Australia Post wins injunctions over breach data spanning about 5 million customers and roughly 388,000 staff",
+          "tldr": "Australia Post obtained interim injunctions restraining the transmission, sale or use of data from its Dec 4 breach — ~9.3 million staged-consignment rows, ~11.7 million sender-record rows and personnel data for roughly 335,000–388,000 current and former team members — with orders running to Dec 23 (per its incident page).",
+          "source": "Australia Post",
+          "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+          "summary": "Australia Post's incident page says it obtained interim NSW Supreme Court injunctions restraining transmission, publication, disclosure, sale or use of the incident data and requiring it to be taken down and destroyed, operating until 5 PM Dec 23 with a return hearing that morning. The court orders describe ~9.3 million staged-consignment rows and ~11.7 million sender-record rows from an eParcel test environment (database rows, not unique people), plus personnel data for ~335,000 current/former team members (court figure; the CEO said ~388,000 on Dec 9), including contact, employment/pay, right-to-work and emergency-contact data; customer data was limited to name, address and email, with no banking/card/tax-file-number/ID-document data. The incident was detected Dec 4, and by Dec 14 the data was being offered for sale online; the federal government is reviewing notification timing. No group has claimed it.",
+          "details": [
+            "The orders: interim injunctions obtained in the Supreme Court of NSW (matter 2026/00521817, made Dec 17) restrain transmission, publication, disclosure, sale or use of the incident data and require it to be taken down and destroyed; they operate until 5 PM Dec 23, with a return hearing that morning.",
+            "Court figures: ~9.3 million staged-consignment rows and ~11.7 million sender-record rows from an eParcel non-production test environment — database rows, not unique people.",
+            "Staff data: personnel data for ~335,000 current/former team members (court figure; CEO Paul Graham said ~388,000 on Dec 9), including contact, employment/pay, right-to-work and emergency-contact data.",
+            "Customer data: limited to name, address and email — no banking, card, tax-file-number or ID-document data.",
+            "Timeline: incident detected Dec 4 and contained, with notifications from Dec 8 and a second email wave Dec 11; on Dec 14 Australia Post acknowledged the data was being offered for sale online.",
+            "Government review: the federal government is reviewing notification timing — AG Rowland learned of the incident from media.",
+            "Status: no group has claimed the incident."
+          ],
+          "links": [
+            {
+              "label": "Australia Post — Cyber security incident page with Dec 17 injunction update",
+              "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+            },
+            {
+              "label": "Ally Security — Australia Post incident briefing (updated Dec 17)",
+              "url": "https://www.ally.security/incidents/australia-post-customer-employee-data-access-2026"
+            },
+            {
+              "label": "IPCRIME — Australia Post breach tracking (Dec 8, updated Dec 17)",
+              "url": "https://www.ipcrime.com/2026/12/08/australia-post-5-million-customers-335000-staff-breach-december-2026/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Barracuda ESG bug gave attackers root access — leads CISA's Dec 17 KEV additions alongside VMware and SonicWall fixes",
+          "tldr": "CISA added three exploited flaws to the KEV catalog Dec 17 — led by a Barracuda Email Security Gateway command-injection bug (CVE-2026-151754, CVSS 9.2) the vendor confirms was used to gain root access, install persistent files and delete logs — while Broadcom ships critical VMware fixes with some patches still pending and SonicWall flags an exploited SMA 1000 bypass.",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog",
+          "summary": "CISA's Dec 17 KEV additions are due Dec 20: CVE-2026-151754 (Barracuda Email Security Gateway, unauthenticated OS command injection, CVSS 9.2) — Barracuda says attackers gained root access, installed persistent malicious files and deleted log entries, and patching alone does not evict an intruder; CVE-2026-154269 (Drupal Core JSON:API missing authorization) and CVE-2026-133146 (Ping Identity PingAM unintended elevated access). Broadcom's VMSA-2026-0012/0013 (Dec 17) add critical ESX/vCenter/Workstation fixes (CVSS 9.3×3) and a 9.9 Kubernetes SSRF with patches still pending; SonicWall fixed an SMA 1000 authentication bypass (CVE-2026-152654) it suspects is under attack, and ServiceNow reported an exploited AI Platform flaw (CVE-2026-138442). Context: the Dec 16 22-entry KEV batch is due Dec 19, ransomware-linked vCenter CVE-2026-123903 is due for federal remediation today, and Fortinet now concedes FortiWeb exploitation with rogue admin accounts that survive updates.",
+          "details": [
+            "The batch: three KEV additions on Dec 17, all due for federal remediation by Dec 20.",
+            "Barracuda ESG: CVE-2026-151754, unauthenticated OS command injection via the web interface handling the appliance's own log files, CVSS 9.2; Barracuda says it \"identified exploitation activity affecting a limited number of ESG appliances\" — attackers gained root access, installed persistent malicious files and deleted log entries. Patch BNSF-40690; 9.1.x-and-earlier appliances must upgrade to 9.4.0.033 — patching alone does not evict the intruder.",
+            "Drupal Core: CVE-2026-154269, JSON:API missing-authorization — unauthenticated data disclosure on sites with JSON:API enabled.",
+            "Ping Identity PingAM: CVE-2026-133146, incomplete list of disallowed inputs — temporary unintended elevated access via reserved-identity registration in self-hosted deployments with self-service registration exposed.",
+            "VMware (VMSA-2026-0012, Dec 17): multiple vulnerabilities across ESX, vCenter, Workstation, Fusion and Remote Console; CVE-2026-149556/-149557/-149558 are Critical at CVSS 9.3; fixed builds listed for ESX 9.1/9.0/8.0 and vCenter 9.1/8.0 U3n, with the vCenter 9.0.x patch still pending.",
+            "VMware (VMSA-2026-0013, Dec 17, updated Dec 18): Kubernetes SSRF CVE-2026-126533, CVSS up to 9.9, affecting Cloud Foundation, vSphere Supervisor, Data Services Manager, vSphere Foundation and Telco Cloud Platform — patches pending for all impacted products as of Dec 18; workarounds published (KB467719/467771/467929/467718). Neither VMSA is in KEV.",
+            "SonicWall: SMA 1000 authentication bypass CVE-2026-152654 fixed in 12.4.3-04052; attacks suspected on models 6210/7210/8200v.",
+            "ServiceNow: AI Platform CVE-2026-138442 (sandbox escape-class) reported exploited.",
+            "NemesIIS fallout: the Dec 8 IIS flaw (CVE-2026-142748) left Huntingdonshire, South Cambridgeshire and Cambridge City councils with 1+ week of disrupted benefits/council-tax/planning/housing services from Dec 10; no personal data breach has been reported, and the councils' procurement portals referencing NemesIIS, CVE-2026-105519 and CVE-2026-145705 updates does not establish exploitation against them.",
+            "Unconfirmed claim: a breach of a DOJ crisis-communications system by the NemesIIS operators circulates per unconfirmed SecurityWeek reporting — do not present as fact.",
+            "Also: CISA released an ICS medical advisory Dec 17; the additions follow the Dec 16 22-entry KEV batch (due Dec 19), and Fortinet now concedes FortiWeb CVE-2026-142383 exploitation — per Lava Security, attackers create rogue admin accounts that survive updates.",
+            "vCenter deadline: vCenter CVE-2026-123903 (added to KEV Dec 15, ransomware-linked) is due for federal remediation today, Dec 18."
+          ],
+          "links": [
+            {
+              "label": "CISA — Known Exploited Vulnerabilities Catalog (added 2026-12-17)",
+              "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "The Register — Three UK councils suffer disruption amid suspected NemesIIS fallout (Dec 18)",
+              "url": "https://www.theregister.com/security/2026/12/18/three-uk-councils-suffer-disruption-amid-suspected-nemesiis-fallout/5317639"
+            },
+            {
+              "label": "CyberHunter — Barracuda ESG entry (Dec 17)",
+              "url": "https://cyberhunter.fr/news"
+            },
+            {
+              "label": "heise — Attacks target 22 flaws in Cisco ASA, FortiWeb, Veeam and SAP (Dec 17)",
+              "url": "https://www.heise.de/en/news/Attacks-target-22-flaws-in-Cisco-ASA-FortiWeb-Veeam-and-SAP-11563973.html"
+            },
+            {
+              "label": "CyberStack — Vendor advisory watch (VMSA-2026-0012/0013, checked Dec 18); aggregator of the Broadcom advisories",
+              "url": "https://cyberstack.org/vendor-watch"
+            },
+            {
+              "label": "hard.fyi — 18 December 2026 in security; aggregator",
+              "url": "https://hard.fyi/live/2026-12-18/"
+            },
+            {
+              "label": "SecureResearch — Daily Cyber Brief Dec 18; aggregator",
+              "url": "https://secureresearch.com/briefings/2026-12-18.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Ardian confirms a major cybersecurity incident; Trustview offline after WhiteArmor demanded $10 million",
+          "tldr": "Paris-based private-markets firm Ardian confirmed it is responding to \"a major cybersecurity incident involving some of its internal systems\" and took its Trustview platform offline, after the WhiteArmor ransomware group claimed 581 GB of data — including 135,934 investor contacts — and demanded $10 million in Bitcoin.",
+          "source": "CloudSEK",
+          "url": "https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations",
+          "summary": "Ardian (which manages/advises roughly $200 billion) confirmed it is \"responding to a major cybersecurity incident involving some of its internal systems,\" took its Trustview platform offline until further notice, is in contact with authorities and warned clients about fraudulent messages exploiting the incident — per statements to Reuters and Bloomberg. It has not confirmed data theft, attribution or a ransom. WhiteArmor claims it holds Ardian's full Microsoft Dynamics 365 CRM across 13 environments — 135,934 investor contacts, 232,518 emails, KYC records, fund commitments and portfolio data — demanding $10 million in Bitcoin with a files-release countdown to Jan 5, 2027; Reuters could not authenticate the sample. The pattern matches Foxconn (Hon Hai), which also confirmed after a WhiteArmor listing — its release deadline is Dec 19, with no confirmed payment.",
+          "details": [
+            "The confirmation: Paris-based private-markets firm Ardian (manages/advises ~$200B) confirmed it is \"responding to a major cybersecurity incident involving some of its internal systems\" — per statements to Reuters and Bloomberg, reported Thursday Dec 17.",
+            "Trustview: its investor platform is offline until further notice; Ardian is in contact with relevant authorities and has warned clients about fraudulent messages exploiting the incident.",
+            "Not confirmed: data theft, attribution or the ransom.",
+            "The claim: WhiteArmor's listing (Dec 16, ~20:15 UTC) says it holds Ardian's full Microsoft Dynamics 365 CRM across 13 environments — 135,934 investor contacts, 232,518 emails, KYC records, fund commitments, co-investment offers and portfolio data — demanding $10M in Bitcoin with a \"files release\" countdown to Jan 5, 2027; Reuters could not authenticate the sample.",
+            "The group: per CloudSEK's Dec 17 analysis of WhiteArmor's Tor-hosted affiliate panel, the group surfaced ~Oct 21 with 24+ listed victims and demands of $140k–$20M, is the group behind the Foxconn ($15M) and Maersk ($5M) claims, and deploys per-victim Rust encryptors whose \"partial\" and \"header-only\" modes overwrite and delete originals — so even a working decryptor recovers only fragments — and its Windows build exploits legacy-driver CVE-2025-60349 to terminate Bitdefender processes; \"Project Trojan\" recruits insiders for IAM/VPN/cloud/DevOps credentials.",
+            "Pattern: BreachNews notes Foxconn (Hon Hai) also confirmed after a WhiteArmor listing — Foxconn's data-release deadline is Dec 19 with no confirmed payment."
+          ],
+          "links": [
+            {
+              "label": "BreachNews — Ardian confirms major cybersecurity incident after WhiteArmor claims 581GB data theft (Dec 17)",
+              "url": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/"
+            },
+            {
+              "label": "Skylance Security — Ransomware tracker, Ardian entry (Dec 16–17)",
+              "url": "https://skylancesecurity.com/briefings/ransomware"
+            },
+            {
+              "label": "CloudSEK — Cracks in the Armor: Inside the WhiteArmor Ransomware Affiliate Panel (Dec 17)",
+              "url": "https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations"
+            },
+            {
+              "label": "Global Exploits — Daily brief 18 Dec 2026 (05:40 UTC compile)",
+              "url": "https://watch.effinitive.com/brief"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "items": [

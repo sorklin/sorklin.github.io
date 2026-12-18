@@ -31780,6 +31780,15 @@
           "label": "cyble.com",
           "url": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/"
         }
+      ],
+      "story_links": [
+        {
+          "feed": "news",
+          "date": "2026-12-18",
+          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
+          "title": "Abbott's cancer-diagnostics breach now totals 14,458,982 people — nearly 4 million more than prior estimates",
+          "matched": "ShinyHunters"
+        }
       ]
     },
     {
@@ -37976,15 +37985,6 @@
         {
           "label": "CSA",
           "url": "https://labs.cloudsecurityalliance.org/research/csa-research-note-unc3753-silent-ransom-vishing-physical-int/"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-12-11",
-          "url": "https://www.monashivfgroup.com.au/statement-from-monash-ivf/",
-          "title": "Monash IVF wins NSW Supreme Court injunction as 2027 Dataleaks wave tied to Silent Ransom Group passes eight deadlines",
-          "matched": "Silent Ransom Group"
         }
       ]
     },
