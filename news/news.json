@@ -1,7 +1,336 @@
 {
   "version": 3,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "days": [
+    {
+      "date": "2026-12-19",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            }
+          ],
+          "title": "Anthropic paused its work with Mercor after the late-November hack — the third big customer tied to the incident",
+          "tldr": "Anthropic has paused its work with Mercor after a late-November hack at the ~$20 billion training-data startup — per Forbes, cited via The Next Web (the only source returned carrying the report).",
+          "source": "The Next Web",
+          "url": "https://thenextweb.com/news/mercor-hack-anthropic-pauses-work-foody-confirms",
+          "summary": "Forbes (Richard Nieva and Anna Tong), citing four sources, reports that Anthropic paused its work with Mercor, and two sources said the pause began about two weeks ago. An Anthropic spokesperson said there is no evidence the attack reached any of its models or customer data; Mercor declined comment to Forbes. Mercor CEO Brendan Foody had confirmed the incident on X on Dec 17, saying \"limited parts\" of infrastructure were affected, it was contained within 24 hours, and work would resume \"as early as this week.\" Anthropic joins Google (reported by Forbes on Dec 11) and OpenAI as customers tied to the incident; Mercor's separate March breach linked to LiteLLM led Meta to freeze work, which Forbes reports has still not resumed.",
+          "details": [
+            "The pause: Forbes (Richard Nieva, Anna Tong), citing four sources, reports Anthropic paused its work with Mercor; two sources said the pause began about two weeks ago (reported via The Next Web — Forbes' original report URL was not returned).",
+            "Anthropic's position: a spokesperson said there is no evidence the attack reached any of its models or customer data.",
+            "Mercor's position: the company declined comment to Forbes; CEO Brendan Foody confirmed the incident on X on Dec 17 — \"limited parts\" of infrastructure affected, contained within 24 hours, work resuming \"as early as this week.\"",
+            "Context: Mercor is a ~$20 billion startup selling expert-made training data to AI labs; Anthropic joins Google (Forbes, Dec 11) and OpenAI as customers tied to the incident.",
+            "Earlier breach: Mercor's March LiteLLM-linked breach led Meta to freeze work with the company — still not resumed per Forbes."
+          ],
+          "links": [
+            {
+              "label": "The Next Web — picks up Forbes' Anthropic-pause report (Dec 18)",
+              "url": "https://thenextweb.com/news/mercor-hack-anthropic-pauses-work-foody-confirms"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Lutnick's \"brick the chip\" rule, Monday House votes, Senate summons for Nvidia's board",
+          "tldr": "Commerce Secretary Howard Lutnick says a rule requiring chipmakers to build location-tracking software that \"bricks\" restricted chips reaching China is coming \"over the next month,\" while the House schedules Monday votes on five export-control bills and Nvidia's board is summoned to testify — per Fortune, Politico, CNBC, WIRED and an AI Policy Daily roundup.",
+          "source": "Fortune",
+          "url": "https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/",
+          "summary": "At Thursday's heated Senate Banking hearing (Dec 17), Lutnick said Commerce is \"working on a rule\" requiring chipmakers to build location-tracking software that \"bricks\" restricted chips if they reach China — \"I think you'll see that over the next month\" (Fortune, Dec 18). Politico reports the House will vote Monday on five bills to tighten chip export controls — restricting chip and equipment sales, targeting theft of AI models, and raising penalties — under suspension of the rules, with an uncertain path to law this year. Senate Banking Chair Tim Scott and ranking member Elizabeth Warren asked Nvidia board chair Harvey Jones and three national-security-committee directors to testify at a January hearing, with subpoenas threatened (per an AI Policy Daily roundup of TechCrunch and The Hill coverage). A New York Times investigation found Nvidia ran a yearslong covert pressure campaign, including lobbying of up to ~$5 million in 2025 and a RAND analyst drafting rules escorted out of Commerce in Aug 2025. CNBC reports Nvidia has sent neocloud providers compliance documents requiring them to report export-control violations and vet downstream customers; providers expect shipment delays. WIRED runs the security critique: a built-in kill switch \"becomes a way a bad actor could potentially disable a whole bunch of chips\" (CSET's Jacob Feldgoise), and Nvidia's chief security officer has publicly opposed backdoors and kill switches.",
+          "details": [
+            "Kill-switch rule: at Thursday's Senate Banking hearing (Dec 17), Lutnick said Commerce is \"working on a rule\" requiring chipmakers to build location-tracking software that \"bricks\" restricted chips if they reach China — \"I think you'll see that over the next month\" (Fortune, Dec 18).",
+            "House votes: per Politico (9:05 PM ET Dec 18), the House votes Monday on five bills tightening chip export controls — restricting chip and equipment sales, targeting theft of AI models, raising penalties — under suspension of the rules; their path to law this year is uncertain.",
+            "Senate summons: Senate Banking Chair Tim Scott and ranking member Elizabeth Warren asked Nvidia board chair Harvey Jones and three national-security-committee directors to testify at a January hearing, with subpoenas threatened (per an AI Policy Daily roundup of TechCrunch and The Hill coverage).",
+            "NYT investigation: Nvidia ran a yearslong covert pressure campaign — lobbying of up to ~$5 million in 2025, and a RAND analyst drafting rules escorted out of Commerce in Aug 2025.",
+            "Neocloud vetting: per CNBC (8:21 AM ET Dec 18), Nvidia has sent neoclouds compliance documents requiring them to report export-control violations and vet downstream customers; providers expect shipment delays.",
+            "Security critique: WIRED (Dec 18) quotes CSET's Jacob Feldgoise — a built-in kill switch \"becomes a way a bad actor could potentially disable a whole bunch of chips\"; Nvidia's chief security officer has publicly opposed backdoors and kill switches."
+          ],
+          "links": [
+            {
+              "label": "Fortune — Lutnick kill-switch rule (Dec 18)",
+              "url": "https://fortune.com/2026/12/18/howard-lutnick-commerce-department-nvidia-chipmakers-kill-switch-ai-tech-geopolitics-china/"
+            },
+            {
+              "label": "Politico — House Monday votes on chip-export bills (Dec 18)",
+              "url": "https://www.politico.com/live-updates/2026/12/18/congress/house-sets-monday-votes-on-chip-export-controls-amid-nvidia-scandal-01221774"
+            },
+            {
+              "label": "CNBC — Nvidia neocloud compliance documents (Dec 18)",
+              "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
+            },
+            {
+              "label": "AI Policy Daily — Dec 18 roundup (Dec 18)",
+              "url": "https://aipolicydaily.org/archive/daily/2026-12-18/"
+            },
+            {
+              "label": "WIRED — kill-switch security analysis (Dec 18)",
+              "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "CISA adds 10 exploited vulnerabilities — eight Mitel MiCollab, two Acronis Backup",
+          "tldr": "CISA's Dec 18 Known Exploited Vulnerabilities batch adds eight Mitel MiCollab CVEs that Mitel itself confirms are being exploited, plus two Acronis Backup plugin-for-cPanel & WHM flaws — federal agencies must patch the Mitel entries by Dec 21, per CISA (the primary source).",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA added 10 vulnerabilities to the KEV catalog on Dec 18 (catalog version 2026.12.18, released 2:46 PM ET): eight Mitel MiCollab CVEs — 2026-146857 (SQL injection), 2026-146859/146888/155112 (OS command injection), 2026-146868 (unrestricted upload, also covering MiVoice Business SVI), 2026-146879 (hard-coded credentials), 2026-155111 (insecure default) and 2026-155117 (untrusted search path) — and two Acronis Backup plugin-for-cPanel & WHM CVEs, 2026-152070 (improper authorization) and 2026-152079 (OS command injection), both local privilege escalation. Federal due dates are Dec 21, 2026 for the Mitel entries and Jan 1, 2027 for Acronis. Per TechBullion's catalog review (Dec 19), Mitel's advisory MISA-2026-0015 (first issued Dec 2, revision 3.0 on Dec 17) confirms active exploitation of all eight, with fixes in MiCollab 10.3 HF1 (10.3.0.105) and MiVB SVI R2.1.0.9-6, and Acronis's SEC-12765/SEC-12778 fixes ship in version 1.9.3 HF5; the catalog now lists 1,861 vulnerabilities. Fifteen older KEV entries also hit their federal due dates on Dec 19, covering Zyxel firewalls, Apple, Tomcat, Argo CD, Next.js, Liferay, SAP NetWeaver, Cisco ASA/FTD, FortiWeb and F5 BIG-IP, among others.",
+          "details": [
+            "The additions: the Dec 18 KEV batch (catalog version 2026.12.18, released 19:46 UTC / 2:46 PM ET) adds 10 vulnerabilities; the catalog now lists 1,861.",
+            "Mitel MiCollab (8): CVE-2026-146857 (SQL injection); CVE-2026-146859, CVE-2026-146888, CVE-2026-155112 (OS command injection); CVE-2026-146868 (unrestricted upload, also covering MiVoice Business SVI); CVE-2026-146879 (hard-coded credentials); CVE-2026-155111 (insecure default); CVE-2026-155117 (untrusted search path).",
+            "Acronis Backup (2): CVE-2026-152070 (improper authorization) and CVE-2026-152079 (OS command injection) in the Backup plugin for cPanel & WHM — both local privilege escalation.",
+            "Federal deadlines: Dec 21, 2026 for the Mitel entries; Jan 1, 2027 for Acronis.",
+            "Vendor confirmation: per TechBullion's catalog review (Dec 19), Mitel advisory MISA-2026-0015 (first issued Dec 2, revision 3.0 on Dec 17) confirms active exploitation of all eight; fixes are MiCollab 10.3 HF1 (10.3.0.105) and MiVB SVI R2.1.0.9-6; Acronis SEC-12765/SEC-12778 fixes ship in version 1.9.3 HF5.",
+            "Same-day expiries: 15 older KEV entries hit their federal due dates Dec 19 — Zyxel firewalls, Apple, Tomcat, Argo CD, Next.js, Liferay, SAP NetWeaver, Cisco ASA/FTD, FortiWeb and F5 BIG-IP among them."
+          ],
+          "links": [
+            {
+              "label": "CISA — KEV alert (Dec 18)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "CISA — KEV catalog entries (as of Dec 18)",
+              "url": "https://www.cisa.gov/%69%6e%64%65%78.%70%68%70/known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "TechBullion — catalog review with vendor-advisory cross-check (Dec 19)",
+              "url": "https://techbullion.com/cyber-today-cisa-mitel-micollab-acronis-19-december-2026/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Quest Diagnostics put a number on its October Quanum breach: 2.45 million people, including SSNs and test results",
+          "tldr": "Quest is notifying about 2.45 million people after unauthorized access to its Quanum Lab Services Manager system, with data possibly including SSNs, diagnosis codes and test results — per protect.computer's analysis of the Dec 18 Form 8-K (the single source returned).",
+          "source": "Protect.Computer",
+          "url": "https://protect.computer/news/2026-12-19-quest-diagnostics-2-45-million-notified-quanum-breach/",
+          "summary": "Per protect.computer, citing Quest's Form 8-K (Item 8.01, signed Dec 18) and BleepingComputer's report on the filing, Quest is notifying roughly 2.45 million people by mail after unauthorized access to Quanum Lab Services Manager, a system certain clients use to place test orders and look up results. The data varies by person and may include name, contact information, gender, date of birth, SSN, the test ordered, diagnosis codes and results, and health-insurance plan/group/member IDs. Quest first learned of the access on Oct 21, is notifying regulators, has posted a substitute notice, and arranged complimentary identity monitoring through Kroll; it says operations were not materially disrupted. BleepingComputer's \"one in three U.S. adults\" framing is that outlet's, not the filing's.",
+          "details": [
+            "Scale: ~2.45 million people notified by mail (per protect.computer's analysis of the Form 8-K — the single source returned; the SEC filing and BleepingComputer URLs were not returned).",
+            "System: unauthorized access to Quanum Lab Services Manager, which certain clients use to place test orders and look up results.",
+            "Data: varies by person; may include name, contact information, gender, date of birth, SSN, the test ordered, diagnosis codes and results, and health-insurance plan/group/member IDs.",
+            "Timeline: Quest first learned of the access Oct 21; the Form 8-K (Item 8.01) is signed and dated Dec 18.",
+            "Response: notifying regulators; substitute notice posted; complimentary identity monitoring through Kroll; operations not materially disrupted per the filing as reported.",
+            "Framing caveat: BleepingComputer's \"one in three U.S. adults\" framing is that outlet's, not the filing's."
+          ],
+          "links": [
+            {
+              "label": "Protect.Computer — 8-K analysis, single returned source (Dec 19)",
+              "url": "https://protect.computer/news/2026-12-19-quest-diagnostics-2-45-million-notified-quanum-breach/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Nojima leaks up to ~18.48 million member records; Don Quijote's majica leaks 748,515",
+          "tldr": "Two Japanese retailers disclosed breaches detected Dec 16 — Nojima says up to ~18.48 million customer records leaked from an internal data-analysis system, and Don Quijote says records naming 748,515 customers, including majica card and passport numbers, were reached — per CyberSIXT's accounts of each company's notice (single source returned for each).",
+          "source": "CyberSIXT",
+          "url": "https://cybersixt.com/originals/nojima-mobile-data-breach",
+          "summary": "Per CyberSIXT's accounts of the two company notices (both dated Dec 18, with Japanese media reporting on Dec 19): Nojima, the electronics retailer, says an intruder broke into an internal data-analysis system and leaked information on up to ~18.48 million customers — all Nojima Mobile membership members — plus records of 398 employees. Customer records include email, date of birth, gender, postcode, district-level address and point-card numbers; the company says names, phone numbers, full street addresses, credit-card data and passwords were not included. It detected the intrusion Dec 16 and cut it off immediately, and says the membership service and app are unaffected with no secondary damage found. It is Nojima's second large breach in about six weeks — a November incident exposed 7,179,818 people via Nojima Online and five other sites — and the new notice does not mention the earlier breach or give a cause. Don Quijote's parent, Pan Pacific International Holdings, says an intruder entered a majica e-money server through an unnamed vulnerability and reached the customer-inquiry store, the majica campaign-management server and a business-partner server; the records naming 748,515 customers include 566,967 phone numbers, 261,457 names, 256,815 majica card numbers, 124,181 emails, 26,654 addresses, 24,894 dates of birth, 1,212 Visa prepaid numbers, 582 bank accounts, 547 credit cards (no security codes or expiry dates) and 169 passport numbers, plus 36 campaign-system majica numbers and contact details for 645 business partners. PPIH shut the servers and blocked malicious traffic on Dec 16; as of 3:00 PM JST Dec 18 no secondary damage had been reported, and affected customers will be contacted individually.",
+          "details": [
+            "Nojima scale: up to ~18.48 million customers — all Nojima Mobile membership members — plus records of 398 employees (per CyberSIXT's account of Nojima's notice — single returned source).",
+            "Nojima data: customer records include email, date of birth, gender, postcode, district-level address and point-card numbers; the company says names, phone numbers, full street addresses, credit-card data and passwords were not included; employee records include names, staff codes, store, internal email and encrypted passwords.",
+            "Nojima timeline: intrusion detected Dec 16 and cut off immediately; membership service and app unaffected; no secondary damage found; second large breach in about six weeks (November: 7,179,818 people via Nojima Online and five other sites); the new notice does not mention the earlier breach or give a cause.",
+            "Don Quijote scale: records naming 748,515 customers per PPIH's notice via CyberSIXT — phone numbers 566,967; names 261,457; majica card numbers 256,815; emails 124,181; addresses 26,654; dates of birth 24,894; Visa prepaid numbers 1,212; bank accounts 582; credit cards 547 (no security codes or expiry); passport numbers 169; plus 36 campaign-system majica numbers and contact details for 645 business partners.",
+            "Don Quijote entry: an intruder entered a majica e-money server through an unnamed vulnerability, reaching the customer-inquiry store, the majica campaign-management server and a business-partner server; the initial intrusion date is unknown.",
+            "Don Quijote response: servers shut and malicious traffic blocked Dec 16; as of 15:00 JST Dec 18 no secondary damage reported; affected customers to be contacted individually.",
+            "Pending: PIPC and police reports for both companies; the primary notices (ITmedia/NHK) URLs were not returned."
+          ],
+          "links": [
+            {
+              "label": "CyberSIXT — Nojima breach analysis citing Nojima's notice and Japanese media (Dec 19) — single returned source",
+              "url": "https://cybersixt.com/originals/nojima-mobile-data-breach"
+            },
+            {
+              "label": "CyberSIXT — Don Quijote/majica breach analysis citing the PPIH/PPIFS notice and NHK (Dec 19) — single returned source",
+              "url": "https://cybersixt.com/originals/don-quijote-majica-data-breach"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            },
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "AP: Illinois and Nevada health-exchange customer data exposed via vendor Vimo",
+          "tldr": "Vimo, a technology-services vendor that helps run health insurance exchanges, said Dec 18 that customer data in Illinois and Nevada was \"exposed\" after a Dec 11 attack on its systems — per AP, which frames it within a December wave of attacks on US government systems, at least some believed carried out with AI tools.",
+          "source": "AP News",
+          "url": "https://apnews.com/article/cybersecurity-insurance-exchange-states-nevada-illinois-f433c78b582c13abe3d9099df4444e68",
+          "summary": "Per AP: Vimo said on Dec 11 that its systems were attacked, and on Friday (Dec 18) said customer data in Illinois and Nevada was \"exposed,\" without detailing what was compromised. AP frames the incident within several attacks known to have hit US government computer systems this month — not all clearly connected, with \"at least some\" believed carried out with AI tools. Government-service disruptions reported in the December wave include incidents in Alberta, seven US states, Greece and Nova Scotia.",
+          "details": [
+            "Vendor: Vimo, a technology-services vendor that helps run health insurance exchanges.",
+            "Timeline: Vimo said Dec 11 that its systems were attacked; on Dec 18 it said customer data in Illinois and Nevada was \"exposed,\" without detailing what was compromised (per AP).",
+            "Framing: AP places the incident within several attacks known to have hit US government computer systems this month — not all clearly connected, with \"at least some\" believed carried out with AI tools.",
+            "Related wave: government-service disruptions reported in the December wave include incidents in Alberta, seven US states, Greece and Nova Scotia.",
+            "Open questions: what data and how many people; whether other state exchanges using Vimo disclose; any link across the December government-system wave."
+          ],
+          "links": [
+            {
+              "label": "AP News — state health-exchange exposure (Dec 18)",
+              "url": "https://apnews.com/article/cybersecurity-insurance-exchange-states-nevada-illinois-f433c78b582c13abe3d9099df4444e68"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Two PyPI stealer waves: 14 wallet-themed packages and 11 \"qorin\" packages",
+          "tldr": "One actor used four PyPI accounts to publish 14 wallet-themed credential stealers with .pth persistence (per OX Security), and 11 \"qorin\" packages fetched their C2 address from a Polygon smart contract (per Corgea) — both waves since taken down by PyPI.",
+          "source": "OX Security",
+          "url": "https://www.ox.security/blog/one-actor-four-pypi-accounts-fourteen-wallet-themed-packages-steal-credentials-on-import/",
+          "summary": "OX Security (Dec 18) reports one actor used four PyPI accounts (garudadev, tnguyen92, lantran03, huyledev) to publish 14 wallet/keystore-themed packages between 13:12 and 13:48 UTC on Dec 18; version 1.0.1 of all 14 followed at 14:08 UTC, adding a .pth file so the stealer runs on every Python interpreter start. The stealer reads environment secrets, ~/.ssh/id_rsa, ~/.npmrc, ~/.pypirc, ~/.git-credentials, wallet/keystore/mnemonic files and the clipboard, exfiltrating via a single GET to b1twallet[.]org/px; all 14 were taken down by ~15:19–15:33 UTC on Dec 18. Vigilance (advisory VIGI-006-2026, Dec 18) corroborates and notes OSV covered only four packages' 1.0.0 versions as of 14:26 UTC. Corgea (Dec 19) reports 11 packages (qorin-ui, qorin-widgets, quartz-tools, orbit-sync, nexo-utils, cobalt-sync, hexrelay, driftlink, veltra-tools, pexalink, nimbus-link) published between 06:14 and 10:54 UTC on Dec 19 run a setup.py infostealer at pip install, targeting .env files, SSH keys, git/npm credentials and MetaMask/Foundry wallets; their C2 URL is fetched via a read-only eth_call to a Polygon contract (0xbcaCf14d6a2f5A20b40B1eE807ab806677278dF8), resolving to an ntfy.sh topic that can be changed without republishing. PyPI quarantined all 11 (returning 404s by ~12:15 UTC on Dec 19); the set is tracked as MAL-2026-22080..22096, with Amazon Inspector first reporting four of them at 09:18 UTC and researcher kam193 cataloguing the rest. No download counts were published for either wave.",
+          "details": [
+            "Wave 1 (Dec 18): one actor used four PyPI accounts (garudadev, tnguyen92, lantran03, huyledev) to publish 14 wallet/keystore-themed packages between 13:12 and 13:48 UTC; version 1.0.1 of all 14 followed at 14:08 UTC, adding a .pth file so the stealer runs on every Python interpreter start (per OX Security — primary).",
+            "Wave 1 behavior: reads environment secrets, ~/.ssh/id_rsa, ~/.npmrc, ~/.pypirc, ~/.git-credentials, wallet/keystore/mnemonic files and the clipboard; exfiltrates via a single GET to b1twallet[.]org/px; all 14 taken down by ~15:19–15:33 UTC Dec 18.",
+            "Wave 1 corroboration: Vigilance (VIGI-006-2026, Dec 18) corroborates and notes OSV covered only four packages' 1.0.0 versions as of 14:26 UTC.",
+            "Wave 2 (Dec 19): 11 packages (qorin-ui, qorin-widgets, quartz-tools, orbit-sync, nexo-utils, cobalt-sync, hexrelay, driftlink, veltra-tools, pexalink, nimbus-link) published 06:14–10:54 UTC run a setup.py infostealer at pip install, targeting .env files, SSH keys, git/npm credentials and MetaMask/Foundry wallets (per Corgea — primary).",
+            "Wave 2 C2: the C2 URL is fetched via a read-only eth_call to Polygon contract 0xbcaCf14d6a2f5A20b40B1eE807ab806677278dF8, resolving to an ntfy.sh topic — changeable without republishing.",
+            "Takedown/tracking: PyPI quarantined all 11 (~404 responses by ~12:15 UTC Dec 19); tracked as MAL-2026-22080..22096 — Amazon Inspector first reported four at 09:18 UTC; researcher kam193 catalogued the rest.",
+            "Unknown: no download counts were published for either wave."
+          ],
+          "links": [
+            {
+              "label": "OX Security — 14 PyPI wallet stealers (Dec 18)",
+              "url": "https://www.ox.security/blog/one-actor-four-pypi-accounts-fourteen-wallet-themed-packages-steal-credentials-on-import/"
+            },
+            {
+              "label": "Vigilance — VIGI-006-2026 advisory (Dec 18)",
+              "url": "https://vigihq.com/reports/vigi-006-2026"
+            },
+            {
+              "label": "Corgea — qorin-ui Polygon dead-drop research (Dec 19)",
+              "url": "https://corgea.com/research/qorin-ui-pypi-polygon-dead-drop-wallet-stealer-december-2026"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Paris prosecutors open a criminal investigation into the Ardian attack",
+          "tldr": "The Paris prosecutor's office opened an investigation for hacking and extortion in an organised band over the cyberattack on Ardian, the ~$200 billion private-equity firm — per franceinfo/AFP and Nouvel Obs — while WhiteArmor's claimed $10 million ransom countdown runs to Jan 5.",
+          "source": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-societe-de-gestion-de-fonds-ardian-visee-par-une-cyberattaque-une-enquete-ouverte-pour-piratage-et-extorsion-en-bande-organisee_8335167.html",
+          "summary": "The Paris prosecutor's office announced on Dec 18 that it has opened an investigation for hacking and extortion in an organised band over the cyberattack on Ardian — the ~$200 billion private-equity firm (formerly Axa Private Equity) — assigning it to the police cybercrime brigade (franceinfo/AFP; Nouvel Obs). Ardian had confirmed a \"major cybersecurity incident\" affecting internal systems on Dec 17 and took its Trustview investor portal offline; its website now warns clients against impersonation attempts. France's markets regulator, the AMF, told AFP it is \"in close contact\" with the firm. WhiteArmor claimed the attack on Dec 16 (first recorded 19:15 UTC per Ransomnews/Ransomtracker): per BreachNews, the group claims Ardian's full Microsoft Dynamics 365 CRM across 13 environments — 135,934 investor contacts, 232,518 emails, KYC records, fund commitments and portfolio-company data (~581 GB; Reuters says \"more than 500 GB\") — and demands $10 million in Bitcoin with a files release counting down to Jan 5, 2027; FrenchBreaches (via Nouvel Obs) adds investor-commitment details totalling €570 million. All volume figures are the group's and unverified; Ardian has not confirmed data theft, and Reuters could not authenticate the sample.",
+          "details": [
+            "Investigation: the Paris prosecutor's office announced Dec 18 an investigation for hacking and extortion in an organised band over the Ardian cyberattack, assigned to the police cybercrime brigade (franceinfo 15:21 CET / AFP; Nouvel Obs 18:15 CET).",
+            "Ardian status: the ~$200 billion private-equity firm (formerly Axa Private Equity) confirmed a \"major cybersecurity incident\" on Dec 17 and took its Trustview investor portal offline; its website now warns clients against impersonation attempts.",
+            "Regulator: France's markets regulator, the AMF, told AFP it is \"in close contact\" with the firm.",
+            "The claim: WhiteArmor claimed the attack Dec 16 (first recorded 19:15 UTC per Ransomnews/Ransomtracker); per BreachNews it claims Ardian's full Microsoft Dynamics 365 CRM across 13 environments — 135,934 investor contacts, 232,518 emails, KYC records, fund commitments, portfolio-company data (~581 GB; Reuters says \"more than 500 GB\") — and demands $10 million in Bitcoin with a files release counting down to Jan 5, 2027.",
+            "FrenchBreaches detail (via Nouvel Obs): investor-commitment details totalling €570 million.",
+            "Hedge: all volume figures are the group's and unverified; Ardian has not confirmed data theft, and Reuters could not authenticate the sample."
+          ],
+          "links": [
+            {
+              "label": "franceinfo — investigation opened (Dec 18)",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-societe-de-gestion-de-fonds-ardian-visee-par-une-cyberattaque-une-enquete-ouverte-pour-piratage-et-extorsion-en-bande-organisee_8335167.html"
+            },
+            {
+              "label": "Nouvel Obs — what we know (Dec 18)",
+              "url": "https://www.nouvelobs.com/justice/20261218.OBS258634/demande-de-rancon-enquete-ouverte-ce-que-l-on-sait-de-la-cyberattaque-qui-a-vise-ardian.html"
+            },
+            {
+              "label": "BreachNews — claim detail, updated Dec 18",
+              "url": "https://breachnews.com/ransomware/ardian-confirms-major-cybersecurity-incident-whitearmor/"
+            },
+            {
+              "label": "Ransomnews — updated Dec 19",
+              "url": "https://ransomnews.com/ardian-cyberattack-trustview-2026/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Kmart confirms customer data taken via the Yotpo breach; Aldi discloses its own incident",
+          "tldr": "Australian retailers Kmart and Aldi reported separate cybersecurity incidents on Saturday — Kmart after customer data held on e-commerce marketing platform Yotpo was accessed, and Aldi citing internal applications and supplier systems with no customer data affected — per Reuters (via StreetInsider, the single source returned).",
+          "source": "StreetInsider",
+          "url": "https://www.streetinsider.com/Reuters/Australian+retailers+Kmart%2C+Aldi+disclose+cyberattacks/27497687.html",
+          "summary": "Per Reuters: Kmart, owned by Wesfarmers, apologised after an \"unauthorised third party\" accessed customer information held on Yotpo's website — names, email addresses, order numbers and products ordered. Yotpo confirmed no phone numbers, addresses, passwords, payment details or Kmart account information were accessed, and says the incident is contained; it became aware of third-party claims alleging access to its data on Dec 10, and by Dec 14 outside experts had advised that the unauthorized access it identified had been contained. Aldi's Australian business said it was \"aware of a security incident\" affecting some internal applications and supplier systems, with no customer data affected and supply chains not disrupted. Reuters places both in the string of Australian incidents that has disrupted operations during the Christmas shopping period; Prime Minister Anthony Albanese said this week the government is probing whether criminal groups are behind the wave. The Yotpo platform breach has already surfaced at other retailers — Barnes & Noble, Novita, Brown Thomas Arnotts and six New Zealand retailers disclosed earlier in December — with Kmart newly confirmed and Aldi's incident appearing separate and new.",
+          "details": [
+            "Kmart: apologised after an \"unauthorised third party\" accessed customer information held on e-commerce marketing platform Yotpo's website — names, email addresses, order numbers and products ordered (per Reuters, datelined Sydney Dec 19; reported via StreetInsider — the single source returned carrying the Reuters wire).",
+            "Yotpo: confirmed no phone numbers, addresses, passwords, payment details or Kmart account information were accessed, and says the incident is contained; it became aware of third-party claims alleging access to its data on Dec 10, and by Dec 14 outside experts advised that the unauthorized access it identified had been contained.",
+            "Aldi: said it was \"aware of a security incident\" affecting some internal applications and supplier systems — no customer data affected, supply chains not disrupted; the incident appears separate and new.",
+            "Context: Reuters places both in the string of Australian incidents that has disrupted operations during the Christmas shopping period; Prime Minister Anthony Albanese said this week the government is probing whether criminal groups are behind the wave.",
+            "Platform cascade: other Yotpo-brand disclosures earlier in December include Barnes & Noble, Novita, Brown Thomas Arnotts and six New Zealand retailers; Kmart is newly confirmed."
+          ],
+          "links": [
+            {
+              "label": "StreetInsider — Reuters syndication, single returned source (Dec 18)",
+              "url": "https://www.streetinsider.com/Reuters/Australian+retailers+Kmart%2C+Aldi+disclose+cyberattacks/27497687.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "2027 Dataleaks lists 115+ victims in about two weeks, legal and healthcare dominating",
+          "tldr": "The 2027 Dataleaks group has named 115 victims on its leak site in the last 30 days, with legal (37) and healthcare (27) the largest identified sectors — per Breachsense and Ransomware.live trackers as of Dec 18 (listings, not confirmed breaches).",
+          "source": "Breachsense",
+          "url": "https://www.breachsense.com/ransomware-groups/2027dataleaks/",
+          "summary": "Per Breachsense's tracker (figures as of Dec 18), 2027 Dataleaks has named 115 victims on its leak site, most recently on Dec 18, with a sector identified for 89 of them: Legal 37, Healthcare 27, Financial Services 11. Ransomware.live counts 117 victims (117 this month, rank #70 of 411 groups; top sectors Professional Services 46 and Healthcare 34) and shows Dec 18 additions including IQVIA (healthcare analytics), Knights PLC (UK legal), Chiomenti (Italian legal), Macquarie University Hospital (Australia), Legal Aid NSW, the Maryland Attorney General's office, Metro Finance, Rambøll, RWK Goodman, Page Executive, Nayax and Patria Investments — many of the same organisations first mass-listed on Dec 16. The group is the one behind the confirmed Victorian health-provider wave (Monash IVF and Cabrini Health publications). Per the group's own listing texts (via Ransomware.live), archives are described in operational detail — for example, Legal Aid NSW's 6,763-file archive with 264 trust-payment emails — but these remain the attackers' claims, not company confirmations; tracker counts are listings, not confirmed breaches.",
+          "details": [
+            "Breachsense count (as of Dec 18): 115 victims named on the leak site — 115 in the last 30 days, most recent post Dec 18; sector identified for 89: Legal 37, Healthcare 27, Financial Services 11.",
+            "Ransomware.live count: 117 victims (117 this month; rank #70 of 411 groups; top sectors Professional Services 46, Healthcare 34), page checked Dec 19.",
+            "Dec 18 additions: IQVIA (healthcare analytics), Knights PLC (UK legal), Chiomenti (Italian legal), Macquarie University Hospital (Australia), Legal Aid NSW, the Maryland Attorney General's office, Metro Finance, Rambøll, RWK Goodman, Page Executive, Nayax and Patria Investments — many of the same organisations first mass-listed Dec 16.",
+            "Victorian wave link: the group is the one behind the confirmed Victorian health-provider wave (Monash IVF and Cabrini Health publications).",
+            "Hedge: archive descriptions (for example, Legal Aid NSW's 6,763-file archive with 264 trust-payment emails) come from the group's own listing texts — attackers' claims, not company confirmations; tracker counts are listings, not confirmed breaches."
+          ],
+          "links": [
+            {
+              "label": "Breachsense — group tracker (as of Dec 18)",
+              "url": "https://www.breachsense.com/ransomware-groups/2027dataleaks/"
+            },
+            {
+              "label": "Ransomware.live — group page, checked Dec 19 (leak-site index — claim-context only)",
+              "url": "https://www.ransomware.live/group/2027%20Dataleaks"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-18",
       "items": [
