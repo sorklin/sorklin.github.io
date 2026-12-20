@@ -1,7 +1,304 @@
 {
   "version": 3,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "days": [
+    {
+      "date": "2026-12-20",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Hackers siphoned about ₹92.5 crore (~$10M) from Bank of Maharashtra by compromising its OTP and maker-checker controls",
+          "tldr": "Attackers compromised Bank of Maharashtra's OTP system and maker-checker dual-approval mechanism and stole Rs 92,54,71,502 (~$10M) from corporate accounts between Dec 14 and 17, per Pune police.",
+          "source": "The Indian Express",
+          "url": "https://indianexpress.com/article/cities/pune/cyber-attack-bank-of-maharashtra-otp-system-hacked-bcci-mukhya-mantri-gram-sadak-yojana-11013166/",
+          "summary": "Pune Police Commissioner Amitesh Kumar said attackers infiltrated the bank's network and compromised its OTP system — police later said the \"maker-checker\" dual-approval mechanism was also tampered with — stealing Rs 92,54,71,502 (roughly €9–10M) from corporate accounts between Dec 14 and 17. The haul includes Rs 3.5 crore from an account linked to the BCCI and about Rs 88 crore from the Mukhya Mantri Gram Sadak Yojana account (MRRDA); the Indian Express adds a Sumeet Facilities account and says funds were routed through about 57 beneficiary accounts at 57 banks in 1,113 transactions. The bank disclosed a \"cyber security incident\" in a Regulation 30 filing on Dec 19 saying it expects no \"material impact\" on operations; it did not confirm the amount. Pune police formed a 200-member probe team; there is no attribution and no recovery figure yet. Per the Indian Express, investigators say it is too early to classify the intrusion method, and there is no evidence it was AI-assisted.",
+          "details": [
+            "Amount and method: Rs 92,54,71,502 (~₹92.5 crore, roughly €9–10M) stolen from corporate accounts between Dec 14 and 17, 2026, after attackers compromised the bank's OTP system; police later said the \"maker-checker\" dual-approval mechanism was also tampered with.",
+            "Where the money went: Rs 3.5 crore from an account linked to the BCCI and about Rs 88 crore from the Mukhya Mantri Gram Sadak Yojana account (MRRDA); per the Indian Express, a Sumeet Facilities account was also hit, with funds routed through about 57 beneficiary accounts at 57 banks in 1,113 transactions.",
+            "Disclosure: The bank's Regulation 30 filing on Dec 19 discloses a \"cyber security incident\" and says it expects no \"material impact\" on operations; it did not confirm the amount. An FIR was registered early Dec 19 and Pune police gave further detail Dec 20.",
+            "Response and open questions: Pune police formed a 200-member probe team; no attribution and no recovery figures yet. Per the Indian Express, investigators say it is too early to classify the intrusion method, and there is no evidence it was AI-assisted."
+          ],
+          "links": [
+            {
+              "label": "The Indian Express — Pune police report on the OTP hack (Dec 19)",
+              "url": "https://indianexpress.com/article/cities/pune/cyber-attack-bank-of-maharashtra-otp-system-hacked-bcci-mukhya-mantri-gram-sadak-yojana-11013166/"
+            },
+            {
+              "label": "The Hindu — PTI wire report (Dec 19)",
+              "url": "https://www.thehindu.com/news/national/maharashtra/cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcci-state-scheme-accounts-hit/article71836276.ece"
+            },
+            {
+              "label": "Economic Times — the bank's Regulation 30 disclosure (Dec 19)",
+              "url": "https://economictimes.indiatimes.com/industry/banking/finance/banking/bank-of-maharashtra-reports-cybersecurity-incident-says-no-material-operational-impact-is-expected/articleshow/136872741.cms"
+            },
+            {
+              "label": "Indian Express — explainer (Dec 20)",
+              "url": "https://indianexpress.com/article/explained/bcci-targeted-inside-bank-of-maharashtra-cyberattack-11013560/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "71",
+              "name": "Arts, Entertainment, and Recreation"
+            }
+          ],
+          "title": "Konami disclosed a breach of its Konami Style store exposing up to 2.24 million customer accounts",
+          "tldr": "Konami says unauthorized access hit systems storing Konami Style customer-registration data from July 2003 through Dec 16, 2026 — up to 2.24 million accounts and up to 6 million shipping records — per BleepingComputer (the primary source).",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+          "summary": "Japanese gaming giant Konami says unauthorized access hit systems storing Konami Style customer-registration data from July 24, 2003 through Dec 16, 2026, when the intrusion was detected. Up to 2.24 million accounts are exposed (name, date of birth, phone, address, email, purchase history, login ID; passwords not included), plus up to 6 million shipping records (name, phone, address) and possibly some already-sold digital game codes. Konami says no credit-card data leaked; it cut external access, suspended the store, reported to Japan's Personal Information Protection Commission, and will email affected customers. No attacker details and no ransomware claim as of the BleepingComputer report. With records reaching back 23 years, the long retention period is as notable as the count.",
+          "details": [
+            "Timeline: Intrusion detected Dec 16, 2026; disclosed Dec 19. The affected systems held Konami Style customer-registration data from July 24, 2003 through Dec 16, 2026.",
+            "Accounts: Up to 2.24 million accounts — name, date of birth, phone, address, email, purchase history, login ID; passwords not included.",
+            "Shipping records: Up to 6 million shipping records — name, phone, address — plus possibly some already-sold digital game codes.",
+            "What was not taken and what Konami did: No credit-card data leaked, per Konami; it cut external access, suspended the store, reported to Japan's Personal Information Protection Commission, and will email affected customers.",
+            "Unknowns: No attacker details and no ransomware claim as of the BleepingComputer report."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — Konami breach disclosure (Dec 19)",
+              "url": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"
+            },
+            {
+              "label": "tlp:clear — notes on the Konami disclosure (Dec 20)",
+              "url": "https://tlpclear.fr/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Australia's Department of Home Affairs took online services offline after a cyber incident",
+          "tldr": "The department responsible for Australia's cyber-security policy says it is \"responding to a cyber incident affecting a limited number of non-core online services\" and took some forms and portals offline — per The Guardian (the primary source).",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more",
+          "summary": "The department said it took some online forms and portals offline as a precaution after a cyber incident affecting \"a limited number of non-core online services,\" with alternative arrangements where possible; a later update (per ABC) says the incident involves a public-facing system supporting a discrete business function, identified through the department's own monitoring. The Guardian (Kat Wong, Josh Taylor) frames the incident inside the ongoing attack wave that has hit Kmart and Aldi — Aldi has confirmed an incident affecting internal applications and supplier systems with no customer data affected — and notes the Attorney-General's Department's Dec 11 family-dispute-resolution-register breach as the earlier government hit. No actor has been named and no data theft confirmed. Analysts quoted by ABC note the unusually limited detail; one speculates an autonomous AI agent could be involved — pure speculation.",
+          "details": [
+            "What happened: The department said it is \"responding to a cyber incident affecting a limited number of non-core online services\" and took some online forms and portals offline as a precaution, with alternative arrangements where possible. The notice was posted on the department site Sunday morning Dec 20 AEDT.",
+            "Scope per ABC: A later update says the incident involves a public-facing system supporting a discrete business function, identified through the department's own monitoring.",
+            "Context: The Guardian frames the incident inside the ongoing attack wave that has hit Kmart and Aldi — Aldi confirmed an incident affecting internal applications and supplier systems with no customer data affected — following the Attorney-General's Department's Dec 11 family-dispute-resolution-register breach.",
+            "Unknowns: No actor named, no data-theft confirmation. Analysts quoted by ABC note the unusually limited detail; one speculates an autonomous AI agent could be involved — pure speculation."
+          ],
+          "links": [
+            {
+              "label": "The Guardian — Home Affairs incident in the national attack wave (Dec 19–20)",
+              "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+            },
+            {
+              "label": "ABC News — public-facing system identified through own monitoring (Dec 20)",
+              "url": "https://www.abc.net.au/news/2026-12-20/australias-home-affairs-hit-by-cyber-attack-on-online-services/107521296"
+            },
+            {
+              "label": "SBS News — services taken offline (Dec 20)",
+              "url": "https://www.sbs.com.au/news/article/home-affairs-takes-some-online-services-offline-after-cyber-incident/55zqoryef"
+            },
+            {
+              "label": "Al Jazeera — government department hit (Dec 20)",
+              "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Critical LiteLLM proxy flaws let any valid virtual key steal the master key and execute code in the container",
+          "tldr": "BerriAI disclosed five critical LiteLLM proxy advisories on Dec 18 letting any holder of a valid virtual key read the master key and provider API keys and execute code in the container — per The Hacker News and OX Security.",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "summary": "LiteLLM, the widely used open-source AI gateway, shipped five critical advisories on Dec 18 covering its proxy server: any holder of a valid virtual key could read the proxy's master key, the provider API keys and the environment, reach the proxy_admin interface, and execute code inside the container. Fixes are in versions 1.108.33, 1.112.9, 1.113.7 and 1.114.1; no CVE identifiers were assigned and no exploitation has been reported. The disclosure lands on an already-sensitive history: Mercor's March breach — which led Meta to freeze its work with the AI training-data startup — was linked to LiteLLM, per The Hacker News. Operators running an exposed LiteLLM proxy should treat every key in the deployment as potentially compromised and upgrade.",
+          "details": [
+            "Disclosure: BerriAI published five advisories for the LiteLLM proxy on Dec 18 — per The Hacker News (7:02 AM ET) and OX Security's full breakdown (9:41 PM ET).",
+            "Impact: Any holder of a valid virtual key could read the proxy's master key, the provider API keys and the environment, reach proxy_admin, and execute code in the container.",
+            "Fixes: Versions 1.108.33, 1.112.9, 1.113.7 and 1.114.1.",
+            "CVEs and exploitation: No CVE identifiers assigned; no exploitation reported.",
+            "Continuity: Mercor's March breach — which led Meta to freeze its work with the AI training-data startup — was linked to LiteLLM."
+          ],
+          "links": [
+            {
+              "label": "The Hacker News — critical LiteLLM proxy flaws (Dec 18)",
+              "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html"
+            },
+            {
+              "label": "OX Security — admin takeover and key theft breakdown (Dec 18)",
+              "url": "https://www.ox.security/blog/litellm-proxy-vulnerabilities-admin-takeover-key-theft/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            }
+          ],
+          "title": "Malicious \"fixes\" posted in OpenAI Codex and Claude Code bug reports tricked developers into running a malware one-liner",
+          "tldr": "Threat actors replied to GitHub bug reports with tailored fake fixes pushing a PowerShell malware one-liner, and the developer who filed a Claude Code bug apparently ran one — per BleepingComputer (the single source returned).",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/",
+          "summary": "Per BleepingComputer (Ax Sharma — the single source returned), threat actors reply to bug reports on high-profile repositories with fake fixes that reuse the original report's error strings and version numbers and claim the \"fix\" worked — then instruct the reader to paste a PowerShell one-liner that assembles the domain syslog[.]sbs from fragments and executes its payload in memory. A researcher identified 50 malicious comments from 36 accounts across 45 repositories; BleepingComputer verified them in OpenAI Codex, Anthropic Claude Code, Bambu Studio and v2rayN issues. On one Claude Code issue, the developer who filed the bug replied that the command appeared to fix their problem and apparently ran it; that thread was hidden as abuse and locked. The loader (base64+XOR, serving runtime.exe masquerading as Sysinternals WinObj from 135.126.63[.]96) was flagged by only 7 of roughly 60 VirusTotal vendors, and the final payload remains undetermined. The personalization suggests the comments may be AI-generated — unconfirmed.",
+          "details": [
+            "The lure: Threat actors reply to GitHub bug reports with fake fixes that reuse the original report's error strings and version numbers and claim the \"fix\" worked, then instruct the reader to paste a PowerShell one-liner assembling the domain syslog[.]sbs from fragments and executing its payload in memory — per BleepingComputer (the single source returned).",
+            "Scale: A researcher identified 50 malicious comments from 36 accounts across 45 repositories; BleepingComputer verified them in OpenAI Codex, Anthropic Claude Code, Bambu Studio and v2rayN issues (an Audacity one was deleted).",
+            "Confirmed victim: On one Claude Code issue, the developer who filed the bug replied that the command appeared to fix their problem and apparently ran it; that thread was hidden as abuse and locked.",
+            "Loader: Base64+XOR loader serving runtime.exe masquerading as Sysinternals WinObj from 135.126.63[.]96; classified \"Unknown Loader\" on ThreatFox; flagged by only 7 of about 60 VirusTotal vendors; final payload undetermined.",
+            "Possible AI generation: The personalization suggests the comments may be AI-generated — unconfirmed. Anyone who ran a command should rotate credentials from a clean machine (per BleepingComputer)."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — fake fixes in Codex and Claude Code bug reports (Dec 19)",
+              "url": "https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "One GitHub account ran secret-stealing code in the CI and preview builds of 11 open-source projects",
+          "tldr": "A since-deleted GitHub account opened 20 pull requests that made CI and preview builds run attacker code automatically, exfiltrating Google's Gemini CLI API key among other secrets — per SafeDep, OX Security and StepSecurity.",
+          "source": "SafeDep",
+          "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase",
+          "summary": "Over roughly 23 hours on Dec 18–19, the GitHub account massimotest2028 (since deleted) opened 20 pull requests against 11 repositories — Google's Gemini CLI, Genesis-Embodied-AI/genesis-world, Supabase, tRPC, MUI, Chakra UI, Excalidraw, nodejs.org, Strapi and two others — each rewiring a command that CI or a Vercel/Netlify preview build runs automatically, so attacker code ran within seconds without any merge, per SafeDep (the primary source). In Gemini CLI, a poisoned npm script exfiltrated the GEMINI_API_KEY, RSA-encrypted, as a public Actions artifact; genesis-world leaked private-repo details and CI secret names. Seven web projects' preview builds uploaded encrypted data to ntfy[.]sh, with contents unconfirmed — nodejs.org says no secrets leaked from its builds — and two attempts failed. OX Security adds that the Vercel payload read PID-1 process memory for stsCredentials: short-lived AWS STS tokens belonging to the build platform rather than the project, so project-side rotation would not touch them. StepSecurity notes the pace and per-target tailoring suggest AI assistance. No response from Google, Vercel or Netlify was returned in the sources, and the artifacts were still publicly downloadable at report time.",
+          "details": [
+            "The campaign: Account massimotest2028 (since deleted) opened 20 pull requests against 11 repositories over about 23 hours on Dec 18–19 — Google Gemini CLI, Genesis-Embodied-AI/genesis-world, Supabase, tRPC, MUI, Chakra UI, Excalidraw, nodejs.org, Strapi and two others — each rewiring a command that CI or a Vercel/Netlify preview build runs automatically, so attacker code ran within seconds without any merge (per SafeDep).",
+            "Gemini CLI: A poisoned npm script exfiltrated the GEMINI_API_KEY, RSA-encrypted, as a public Actions artifact; genesis-world leaked private-repo details and CI secret names.",
+            "Preview builds: Seven web projects' preview builds uploaded encrypted data to ntfy[.]sh — contents unconfirmed; nodejs.org says no secrets leaked from its builds; two attempts failed.",
+            "Platform-level tokens: OX Security says the Vercel payload read PID-1 process memory for stsCredentials — short-lived AWS STS tokens belonging to the build platform, not the project, so project-side rotation would not touch them.",
+            "AI-assistance read: StepSecurity notes the pace and per-target tailoring suggest AI assistance. No response from Google, Vercel or Netlify returned in sources; artifacts were still publicly downloadable at report time."
+          ],
+          "links": [
+            {
+              "label": "SafeDep — fork/pull-request secret theft analysis (Dec 19)",
+              "url": "https://safedep.io/blog/fork-pull-request-secret-theft-gemini-cli-supabase"
+            },
+            {
+              "label": "OX Security — build secrets and AWS credentials analysis (Dec 19)",
+              "url": "https://www.ox.security/blog/fork-pull-requests-build-secrets-aws-credentials/"
+            },
+            {
+              "label": "StepSecurity — massimotest2028 pull-request CI attack (Dec 19)",
+              "url": "https://www.stepsecurity.io/blog/massimotest2028-pull-request-ci-attack"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "The ICO reprimanded HMRC after a 2023 Oracle WebLogic hack stole the data of 8.5 million people who were never notified",
+          "tldr": "The UK Information Commissioner's Office reprimanded HM Revenue & Customs over a 2023 hack that stole names and addresses of 8.5 million people who were never told — per The Record and the ICO reprimand.",
+          "source": "ICO",
+          "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/",
+          "summary": "The UK's data-protection regulator reprimanded HM Revenue & Customs after a 2023 compromise of its systems via the Oracle WebLogic vulnerability CVE-2017-10271 stole the names and addresses of 8.5 million people — none of whom were ever notified, per The Record. The ICO's reprimand is the formal record of the finding. The scale makes this one of the largest UK breaches on paper, and the failure to notify kept it out of public view for three years; the disclosure lands only through regulatory action rather than the tax agency's own account.",
+          "details": [
+            "The reprimand: The UK Information Commissioner's Office reprimanded HM Revenue & Customs over the breach (reprimand published Dec 18).",
+            "The hack: A 2023 compromise via the Oracle WebLogic vulnerability CVE-2017-10271.",
+            "The data: Names and addresses of 8.5 million people were stolen.",
+            "The failure: The 8.5 million people affected were never notified — the disclosure became public only through the ICO's action."
+          ],
+          "links": [
+            {
+              "label": "The Record — British tax agency hacked and never told victims (Dec 18)",
+              "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims"
+            },
+            {
+              "label": "ICO — reprimand to HM Revenue & Customs (Dec 18)",
+              "url": "https://ico.org.uk/action-weve-taken/enforcement/2026/12/hm-revenue-customs/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Acronis fixes three new flaws in its Backup plugin for cPanel and WHM in version 1.9.3 HF6",
+          "tldr": "Acronis shipped hotfix 6 for version 1.9.3 of its Backup plugin for cPanel & WHM covering three new vulnerabilities — two local privilege escalation, one TOCTOU — per The Hacker News (the single source returned).",
+          "source": "The Hacker News",
+          "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+          "summary": "Acronis's Backup plugin for cPanel & WHM picked up three new flaws on top of the two that joined CISA's Known Exploited Vulnerabilities catalog on Dec 18: CVE-2026-155513 and CVE-2026-152080, both local privilege escalation, and CVE-2026-155514, a time-of-check-time-of-use flaw — per The Hacker News (the single source returned). All three are fixed in version 1.9.3 HF6. The earlier pair — CVE-2026-152070 (improper authorization) and CVE-2026-152079 (OS command injection), both local privilege escalation — carry a Jan 1, 2027 federal patch deadline, so cPanel/WHM hosting operators patching this week should move straight to HF6 and cover all five at once.",
+          "details": [
+            "New flaws: CVE-2026-155513 and CVE-2026-152080 (both local privilege escalation) plus CVE-2026-155514 (time-of-check-time-of-use) in the Acronis Backup plugin for cPanel & WHM — per The Hacker News (the single source returned).",
+            "Fix: Version 1.9.3 HF6.",
+            "Context: The plugin's first two flaws — CVE-2026-152070 (improper authorization) and CVE-2026-152079 (OS command injection), both local privilege escalation — were added to CISA's Known Exploited Vulnerabilities catalog on Dec 18, with a Jan 1, 2027 federal patch deadline."
+          ],
+          "links": [
+            {
+              "label": "The Hacker News — Acronis Backup plugin vulnerabilities (Dec 19)",
+              "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Reported customer-data theft hits two Tauron Polska Energia retail subsidiaries",
+          "tldr": "Polish media reported Dec 17 that customer data at two Tauron Polska Energia retail subsidiaries may have been stolen, with the company issuing recommendations to customers — per rp.pl and Polsat News.",
+          "source": "rp.pl",
+          "url": "https://www.rp.pl/bezpieczenstwo/art45654711-mozliwy-wyciek-danych-klientow-taurona-wicepremier-zabral-glos",
+          "summary": "Polish media reported on Dec 17 that customer data at two Tauron Polska Energia retail subsidiaries may have been stolen. Per rp.pl, the deputy prime minister commented publicly on the reported leak, and Polsat News reports Tauron issued recommendations to its customers. No scope, data types or actor appear in the returned sources, and the report has not been confirmed by the company — treat as reported, not confirmed. The story lands in a Polish energy-and-fuel sector already coping with the Orlen disclosure of Dec 18.",
+          "details": [
+            "What was reported: Polish media reported Dec 17 that customer data at two Tauron Polska Energia retail subsidiaries may have been stolen.",
+            "Company response: Tauron issued recommendations to its customers (per Polsat News).",
+            "Political response: The deputy prime minister commented publicly on the reported leak (per rp.pl).",
+            "Status: Reported, not confirmed — no scope, data types or actor appear in the returned sources."
+          ],
+          "links": [
+            {
+              "label": "rp.pl — reported Tauron customer-data leak, deputy PM comments (Dec 17)",
+              "url": "https://www.rp.pl/bezpieczenstwo/art45654711-mozliwy-wyciek-danych-klientow-taurona-wicepremier-zabral-glos"
+            },
+            {
+              "label": "Polsat News — Tauron issues customer recommendations (Dec 17)",
+              "url": "https://www.polsatnews.pl/wiadomosc/2026-12-17/mozliwy-cyberatak-w-tauronie-koncern-wydal-zalecenia-dla-klientow/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Extortion group Ven0m published Swiss Valais victims it says it reached through provider JM Contactless",
+          "tldr": "Ven0m listed Swiss Valais victims including the Great St Bernard road tunnel operator, the Valais state employees' union, a municipality and a Kimai unit, claiming it reached them through IT provider JM Contactless SA — per tlp:clear (the single source returned; claims unverified).",
+          "source": "tlp:clear",
+          "url": "https://tlpclear.fr/",
+          "summary": "Ven0m — first seen Dec 10 and credited with 26 claims by ransomware.live — added Swiss victims it presents as fallout from its claimed Dec 13 compromise of IT provider JM Contactless SA: the Great St Bernard road tunnel website, the Valais state employees' union FMEP, the municipality of Liddes and Kimai Valais; it says it holds data on 30+ projects. Per French-language site Cyberattaque.org (the single source, relayed by tlp:clear), the tunnel archive holds 3,241 files including source code of the control room's maintenance-management application, private keys and certificates, and staff data — nothing indicating control of physical installations. No victim or authority has confirmed any of this, and the claim is distinct from a separate Ven0m claim of 62 Swiss airports. Ransomware.live counted 26 victims claimed across groups on Dec 19 overall, with ven0m among the most active 48-hour groups (7).",
+          "details": [
+            "The group: Ven0m, first seen Dec 10 and credited with 26 claims by ransomware.live, posted the claims the evening of Dec 19.",
+            "The claim: It presents the Swiss victims as fallout from its claimed Dec 13 compromise of IT provider JM Contactless SA: the Great St Bernard road tunnel website, the Valais state employees' union FMEP, the municipality of Liddes, and Kimai Valais; it says it holds data on 30+ projects.",
+            "The archive: Per Cyberattaque.org (the single source, relayed by tlp:clear), the tunnel archive holds 3,241 files including source code of the control room's maintenance-management application, private keys and certificates, and staff data — nothing indicating control of physical installations.",
+            "Status: No victim or authority has confirmed — reported claims, not established fact. Distinct from a separate Ven0m claim of 62 Swiss airports.",
+            "Context: Ransomware.live counted 26 victims claimed across groups on Dec 19 overall, with ven0m among the most active 48-hour groups (7)."
+          ],
+          "links": [
+            {
+              "label": "tlp:clear — daily notes (Dec 20)",
+              "url": "https://tlpclear.fr/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "items": [
