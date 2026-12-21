@@ -21258,6 +21258,15 @@
           "label": "unit42.paloaltonetworks.com",
           "url": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/"
         }
+      ],
+      "story_links": [
+        {
+          "feed": "news",
+          "date": "2026-12-21",
+          "url": "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident",
+          "title": "Vortex's Grifols leak page flipped to \"leaked\" with 51 GB of claimed data while TeamInc and Caliburn deadlines passed",
+          "matched": "Vortex"
+        }
       ]
     },
     {
@@ -21297,6 +21306,15 @@
         {
           "label": "cybersecuritydive.com",
           "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/"
+        }
+      ],
+      "story_links": [
+        {
+          "feed": "news",
+          "date": "2026-12-21",
+          "url": "https://www.ransomware.live/id/Q2xpY2tidXMgJiBIb3NwaXRhbCBBbGJlcnQgRWluc3RlaW5AV2hpdGVhcm1vcg",
+          "title": "WhiteArmor posted claimed ClickBus and Hospital Israelita Albert Einstein archives of about 226 GB; no Foxconn drop",
+          "matched": "Whitearmor"
         }
       ]
     },
@@ -28345,6 +28363,15 @@
           "label": "www.bitdefender.com",
           "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-october-2025"
         }
+      ],
+      "story_links": [
+        {
+          "feed": "news",
+          "date": "2026-12-21",
+          "url": "https://frenchbreaches.com/en/alertes/oph-aubervilliers-cyberattack-ransomware-mxv8ajkmu75rrk6a5m9",
+          "title": "Qilin claimed 455,678 files from the Aubervilliers social-housing provider amid IT disruptions",
+          "matched": "Qilin"
+        }
       ]
     },
     {
@@ -31779,15 +31806,6 @@
         {
           "label": "cyble.com",
           "url": "https://cyble.com/blog/shinyhunters-mposters-vs-returning-operators/"
-        }
-      ],
-      "story_links": [
-        {
-          "feed": "news",
-          "date": "2026-12-18",
-          "url": "https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/",
-          "title": "Abbott's cancer-diagnostics breach now totals 14,458,982 people — nearly 4 million more than prior estimates",
-          "matched": "ShinyHunters"
         }
       ]
     },
