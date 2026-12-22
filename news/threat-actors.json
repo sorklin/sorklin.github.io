@@ -21380,6 +21380,13 @@
       "story_links": [
         {
           "feed": "news",
+          "date": "2026-12-22",
+          "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425",
+          "title": "Orlando Health's \"cyber event\" disrupted Florida and Alabama hospitals; no confirmed link to a November Vortex claim",
+          "matched": "Vortex"
+        },
+        {
+          "feed": "news",
           "date": "2026-12-21",
           "url": "https://www.grifols.com/en/view-news/-/news/cybersecurity-incident",
           "title": "Vortex's Grifols leak page flipped to \"leaked\" with 51 GB of claimed data while TeamInc and Caliburn deadlines passed",

@@ -1,7 +1,508 @@
 {
   "version": 3,
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "days": [
+    {
+      "date": "2026-12-22",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Ivanti suspended cloud ITSM service after AI-driven attackers used stolen credentials — Microsoft tracks Storm-3429",
+          "tldr": "Ivanti suspended all its ITSM cloud environments — 13 in total — after AI-driven attackers used stolen integration credentials from a database of customer-shared secrets, and Microsoft tracks the campaign as Storm-3429 — per Ivanti's advisory, Microsoft and Obsidian Security.",
+          "source": "Ivanti",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US",
+          "summary": "Ivanti said all its ITSM cloud environments are suspended \"to contain a security incident,\" now covering 13 cloud environments (ITSM and IT Asset Management); the suspension took effect Dec 21 at 03:22 UTC (Dec 20, 10:22 PM ET), with the advisory updated through Dec 22. Ivanti says the activity was initially contained to the WAZ environment (first activity Dec 17), then from Dec 20 it saw activity in additional environments with suspicious logins initially from Hong Kong, China and Singapore, and it believes the actor may pivot to other regions. It is aware of only a handful of customers whose data may have been impacted, has no restoration estimate, and describes the activity as an automated attack originating from AI tooling, including at least ARTEX, abusing legitimate functionality; it does not believe a zero-day is being used. A database storing credentials customers shared with Ivanti ITSM was accessed, and harvested credentials have been used against a limited number of customer environments; Ivanti told customers to rotate listed credentials/secrets immediately. Microsoft said it has detected the campaign since Dec 19, tracks it as Storm-3429, and says attackers used application credentials to reach Microsoft Graph, conduct reconnaissance, search mailboxes and establish persistence; it assesses an agentic offensive framework was used. Obsidian Security observed sign-ins using Ivanti-related Entra application client secrets on Dec 20 from nine IP addresses in ASN 132203, hitting three customer tenants and a fourth with failed attempts; Nomios UK also reported misuse of application credentials against Microsoft Entra applications linked to Ivanti ITSM integrations.",
+          "details": [
+            "The suspension: Ivanti said all its ITSM cloud environments are suspended \"to contain a security incident,\" now covering 13 cloud environments (ITSM and IT Asset Management); the suspension took effect Dec 21 at 03:22 UTC (Dec 20 10:22 PM ET), with advisory updates through Dec 22 03:33 UTC.",
+            "Timeline: First suspicious activity recorded Dec 17, 2026 in the WAZ environment; from Dec 20 Ivanti saw activity in additional environments, with suspicious logins initially from Hong Kong, China and Singapore, and it believes the actor may pivot to other regions.",
+            "Impact and response: Ivanti is aware of only a handful of customers whose data may have been impacted and has contacted them; it has no restoration estimate and says it will not give a date it cannot stand behind; it describes the activity as an automated attack originating from AI tooling, including at least ARTEX, abusing legitimate functionality, and does not believe a zero-day is being used.",
+            "Credentials: A database storing credentials customers shared with Ivanti ITSM was accessed, and harvested credentials have been used against a limited number of customer environments; Ivanti told customers to rotate listed credentials/secrets immediately.",
+            "Microsoft attribution: Microsoft said it has detected the campaign since Dec 19, tracks it as Storm-3429, and says attackers used application credentials to reach Microsoft Graph, conduct reconnaissance, search mailboxes and establish persistence; it assesses an agentic offensive framework was used.",
+            "Obsidian Security: Observed successful and failed sign-ins using Ivanti-related Entra application client secrets on Dec 20 between 01:36:28 and 01:37:27 UTC from nine IP addresses in ASN 132203 (Aceville/Tencent Cloud), user agent python-requests/2.31.0, hitting three customer tenants and a fourth with failed attempts; the actor returned about 17 hours later from Ivanti-published address 101.32.207.229, but the applications had been disabled.",
+            "Nomios UK: Reported misuse of application credentials against Microsoft Entra applications linked to Ivanti ITSM integrations, followed by Graph requests for directory information.",
+            "Developing: Restoration timing and whether any customer data was taken; breadth of credential misuse across Entra integrations; Microsoft's Storm-3429 attribution; whether the ARTEX link widens beyond Ivanti."
+          ],
+          "links": [
+            {
+              "label": "Ivanti — Ivanti IT Service Management Security Incident (created Dec 21, updated Dec 22)",
+              "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+            },
+            {
+              "label": "The Hacker News — Ivanti takes cloud ITSM offline (Dec 21 18:53 UTC)",
+              "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html"
+            },
+            {
+              "label": "SecurityWeek — Ivanti halts ITSM cloud in response to AI-assisted cyberattack (Dec 22 09:44 UTC)",
+              "url": "https://www.securityweek.com/ivanti-halts-itsm-cloud-in-response-to-ai-assisted-cyberattack/"
+            },
+            {
+              "label": "BleepingComputer — Ivanti suspends ITSM cloud environments (Dec 22 11:11 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+            },
+            {
+              "label": "Obsidian Security — Ivanti integration client-secret sign-ins (Dec 20–21)",
+              "url": "https://www.obsidiansecurity.com/incident-watch/ivanti-integration-suspicious-client-secret-sign-ins-in-multiple-customer-tenants"
+            },
+            {
+              "label": "Cybersecurity News — Ivanti suspends cloud IT service (Dec 21 17:06 UTC)",
+              "url": "https://cybersecuritynews.com/ivanti-suspends-cloud-it-service/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Official Milvus Python SDK hijacked on PyPI for about half an hour — pymilvus 3.0.6 carried a credential stealer",
+          "tldr": "Attackers used the Milvus project's sre-ci-robot merge bot to publish a malicious pymilvus 3.0.6 to PyPI for about half an hour — a credential stealer aimed at cloud and AI-coding-tool secrets — though Socket and OX Security found no successful exfiltration; the SDK has about 3.3 million monthly downloads.",
+          "source": "Socket",
+          "url": "https://socket.dev/blog/pymilvus-compromise",
+          "summary": "An attacker using the Milvus project's sre-ci-robot merge-bot identity pushed a 163-line payload straight to master and published release v3.0.6; the malicious commit was made Dec 22 at 07:06 UTC (2:06 AM ET), pymilvus 3.0.6 was published at 07:24:24 UTC and removed between 07:50 and 07:59 UTC, and a TestPyPI 3.1.0rc122 was also malicious. The project's own release workflow built and uploaded it to PyPI through Trusted Publishing. On import pymilvus, a background thread collected environment variables (including /proc/1/environ), shell histories, and credentials for AWS, aws-vault, Azure, Kubernetes, HashiCorp Vault, Git/GitLab and AI coding tools including Claude Code, Codex, OpenAI, Gemini CLI, OpenCode and OpenClaw, gzipped the data and tried to POST it to 131.162.125[.]176:8080/collect. Two defects in the attacker's own code stopped exfiltration — an unpacking ValueError on the hard-coded .kube entry aborts the collection loop before the network call, and a name-deletion race can stop the thread earlier — and Socket and OX Security confirmed no successful exfiltration and no victims; the first seven target directories (including ~/.claude and ~/.aws) were still read into memory before the crash. The package has roughly 3.3 million monthly downloads (822,236 in the last week, per Endor). The release was removed from PyPI and the commit reverted on GitHub, but copies may persist in caches, mirrors, container images and developer environments; pymilvus has published no PEP 740 attestations since moving to uv publish in May 2026.",
+          "details": [
+            "The hijack: An attacker using the project's sre-ci-robot merge-bot identity pushed a 163-line payload straight to master and published release v3.0.6; the malicious commit was made Dec 22 at 07:06 UTC (2:06 AM ET), pymilvus 3.0.6 was published at 07:24:24 UTC (2:24 AM ET) and removed between 07:50 and 07:59 UTC (2:50–2:59 AM ET); TestPyPI 3.1.0rc122 was also malicious; the last clean release was 3.0.5 (Dec 15).",
+            "How it shipped: The project's own release workflow built and uploaded it to PyPI through Trusted Publishing; pymilvus has published no PEP 740 attestations since moving to uv publish in May 2026.",
+            "What it steals: On import pymilvus, a background thread collected environment variables (including /proc/1/environ), shell histories, and credentials for AWS, aws-vault, Azure, Kubernetes, HashiCorp Vault, Git/GitLab, and AI coding tools including Claude Code, Codex, OpenAI, Gemini CLI, OpenCode and OpenClaw; it gzipped the data and tried to POST it to 131.162.125[.]176:8080/collect.",
+            "Why it failed: Two defects in the attacker's own code stopped exfiltration: an unpacking ValueError on the hard-coded .kube entry aborts the collection loop before the network call, and a name-deletion race can stop the thread earlier; the first seven target directories (including ~/.claude and ~/.aws) were still read into memory before the crash; Socket and OX Security confirmed no successful exfiltration and no victims.",
+            "Scale: Roughly 3.3 million monthly downloads (822,236 in the last week, per Endor).",
+            "Status: The release was removed from PyPI and the commit was reverted on GitHub, but copies may persist in caches, mirrors, container images and developer environments."
+          ],
+          "links": [
+            {
+              "label": "Socket — PyMilvus supply chain attack targets cloud and AI developer credentials (Dec 22 08:57 UTC)",
+              "url": "https://socket.dev/blog/pymilvus-compromise"
+            },
+            {
+              "label": "OX Security — pymilvus 3.0.6 hijacked (Dec 22 07:57 UTC)",
+              "url": "https://www.ox.security/blog/pymilvus-hijacked-official-milvus-python-sdk-ships-a-credential-stealer-via-github-pypi-3-3m-monthly-downloads-affected/"
+            },
+            {
+              "label": "Endor Labs — pymilvus 3.0.6 via merge bot (Dec 22)",
+              "url": "https://www.endorlabs.com/learn/pymilvus-3-0-6-a-credential-stealer-reached-pypi-through-the-projects-own-merge-bot-and-release-workflow"
+            },
+            {
+              "label": "Snyk — pymilvus 3.0.6 explained (Dec 22)",
+              "url": "https://snyk.io/blog/pymilvus-pypi-compromise-credential-stealer/"
+            },
+            {
+              "label": "JFrog — official Milvus SDK hijacked (Dec 22)",
+              "url": "https://research.jfrog.com/post/pymilvus-pypi-compromise/"
+            },
+            {
+              "label": "Cybersecurity News — PyMilvus 3.0.6 supply chain attack (Dec 22 11:11 UTC)",
+              "url": "https://cybersecuritynews.com/pymilvus-3-0-6-supply-chain-attack/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "House passes Senate's chip-export package S.6088, 331–0, sending Export Controls Modernization Act to President Trump",
+          "tldr": "The House passed S.6088, the Export Controls Modernization Act, 331–0 on Dec 21, sending the Senate-passed chip-export package to President Trump — per the House Clerk's roll call and The Hill.",
+          "source": "U.S. House Clerk",
+          "url": "https://clerk.house.gov/Votes/2026382",
+          "summary": "The House passed S.6088, the Export Controls Modernization Act, under suspension of the rules (two-thirds required), by 331–0 with 101 not voting at 4:34 PM ET Dec 21 (Roll Call 382), sending it to President Trump; the Senate passed it by unanimous consent Dec 20. The package combines the Senate text with the substance of the House's chip bills: the AI OVERWATCH Act would require Commerce/BIS licenses, with a \"presumption of denial,\" for exports of certain powerful AI chips to countries of concern; the Chip Security Act would require location-verification mechanisms to deter diversion; the MATCH Act would align allied export controls on semiconductor-manufacturing equipment and codify controls on remotely accessible chips; it also raises civil penalties and sets a 10-year statute of limitations for certain violations. The Hill reports the package also includes a measure aimed at distillation of leading AI models. Roll Call reports the final language gives Commerce some flexibility to license lower-tier chips and to approve some sales to Chinese companies located outside China. China's foreign ministry urged Washington to stop \"politicizing and weaponizing\" trade issues and said it would take \"resolute measures\" to protect Chinese firms; Dutch and European industry groups opposed the MATCH provisions (per AI & Security Observatory). Passing S.6088 unchanged means the measure goes to Trump; the House's separate versions were not separately enacted.",
+          "details": [
+            "The vote: The House passed S.6088, the Export Controls Modernization Act, under suspension of the rules (two-thirds required), by 331–0 with 101 not voting at 4:34 PM ET Dec 21 (Roll Call 382), sending it to President Trump; the Senate passed it by unanimous consent Dec 20.",
+            "What it contains: The AI OVERWATCH Act would require Commerce/BIS licenses, with a \"presumption of denial,\" for exports of certain powerful AI chips to countries of concern; the Chip Security Act would require location-verification mechanisms to deter diversion; the MATCH Act would align allied export controls on semiconductor-manufacturing equipment and codify controls on remotely accessible chips; the package also raises civil penalties and sets a 10-year statute of limitations for certain violations.",
+            "Model-distillation measure: The Hill reports the package also includes a measure aimed at distillation of leading AI models.",
+            "Flexibility: Roll Call reports the final language gives Commerce some flexibility to license lower-tier chips and to approve some sales to Chinese companies located outside China.",
+            "Reaction: China's foreign ministry urged Washington to stop \"politicizing and weaponizing\" trade issues and said it would take \"resolute measures\" to protect Chinese firms; Dutch and European industry groups opposed the MATCH provisions (per AI & Security Observatory).",
+            "Next step: Passing S.6088 unchanged means the measure goes to Trump; the House's separate versions were not separately enacted.",
+            "Developing: Presidential signature; Commerce rulemaking (including 60-day remote-access and cloud-rental rules); China and EU responses; implementation of license timelines and penalties."
+          ],
+          "links": [
+            {
+              "label": "U.S. House Clerk — Roll Call 382 for S.6088 (Dec 21 4:33/4:34 PM ET)",
+              "url": "https://clerk.house.gov/Votes/2026382"
+            },
+            {
+              "label": "The Hill — House passes chip export bills, sending to Trump's desk (Dec 21 4:53 PM ET)",
+              "url": "https://thehill.com/homenews/house/6295726-house-passes-chip-bills-export-controls-china/"
+            },
+            {
+              "label": "Roll Call — chips export package cleared for Trump's signature (Dec 21 6:40 PM ET)",
+              "url": "https://rollcall.com/2026/12/21/chips-export-package-cleared-for-trumps-signature"
+            },
+            {
+              "label": "Los Angeles Times — House passes bill tightening AI export controls (Dec 21 5:59 PM PT)",
+              "url": "https://www.latimes.com/world-nation/story/2026-12-21/house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings"
+            },
+            {
+              "label": "House Select Committee on the CCP — House passes export-control legislation (Dec 21 22:14 UTC)",
+              "url": "https://chinaselectcommittee.house.gov/media/press-releases/house-passes-moolenaar-backed-export-control-legislation"
+            },
+            {
+              "label": "AI & Security Observatory — S.6088, Beijing warning and allied objections (Dec 22)",
+              "url": "https://ai-security-observatory.org/en/brief/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            }
+          ],
+          "title": "Hunt.io says AI agents ran most of the attack loop against 130+ U.S. and European aerospace and defense suppliers",
+          "tldr": "Hunt.io's AttackCapture platform found four exposed attacker workspaces and says AI agents ran most of the attack loop against 130+ U.S. and European aerospace and defense suppliers, with some confirmed compromise — per Hunt.io (primary research), relayed by The Record.",
+          "source": "Hunt.io",
+          "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers",
+          "summary": "Hunt.io's AttackCapture platform found four exposed attacker workspaces (mid-October to late November 2026) holding nearly 30,000 files, including exploit scripts, reconnaissance outputs, an AI-agent runtime and backups of two custom offensive frameworks, Hermes and ARTEX. The material is written in Simplified Chinese; Hunt.io has not attributed the operation to a specific threat actor or country. The target set sits in defense, aerospace and national research across the U.S. and Europe: one node listed 130 defense/aerospace suppliers, another held a recording of the sign-in screen of a major U.S. defense contractor's internal AI assistant, a third held material on AI deployments at three U.S. national laboratories, and a JFrog Artifactory sweep tested about 320 hosts and gained admin access to 138, running commands on one belonging to a European aerospace manufacturer. ARTEX's own report counts 130 target organizations, 42 tested, 26 with findings (3 critical, 45 high, 64 medium — the operator's figures); its cve-ops ledger records 6,225 unique hosts with per-strike approval disabled, of which 386 tie to a confirmed exploitation run. A Hermes pipeline complete run against an unnamed network test-and-measurement company on 2026-08-04 enumerated 457 live assets, flagged 120 nuclei findings and harvested 1,000 employee email addresses in about 85 minutes. Named targets in the logs include QinetiQ, Foster-Miller, Second Front Systems, Technology Service Corporation (TSC) and the Mitchell Institute for Aerospace Studies; Hunt.io withholds the names of organizations where files show compromise, exposed data or an operator's claim of access. Hermes ran through a Claude Code client pointed at DeepSeek and Grok model backends (Hunt.io found no evidence Anthropic's Claude models ran the operations); ARTEX used DeepSeek's deepseek-flash.",
+          "details": [
+            "The four workspaces: Hunt.io's AttackCapture platform found four exposed attacker workspaces (mid-October to late November 2026) holding nearly 30,000 files, including exploit scripts, reconnaissance outputs, an AI-agent runtime and backups of two custom offensive frameworks, Hermes and ARTEX.",
+            "Attribution: The material is written in Simplified Chinese; Hunt.io has not attributed the operation to a specific threat actor or country.",
+            "Target set: One node listed 130 defense/aerospace suppliers; another held a recording of the sign-in screen of a major U.S. defense contractor's internal AI assistant; a third held material on AI deployments at three U.S. national laboratories; a JFrog Artifactory sweep tested about 320 hosts and gained admin access to 138, running commands on one belonging to a European aerospace manufacturer.",
+            "ARTEX's own figures: ARTEX's report counts 130 target organizations, 42 tested and 26 with findings (3 critical, 45 high, 64 medium — the operator's figures); its cve-ops ledger records 6,225 unique hosts with per-strike approval disabled, of which 386 tie to a confirmed exploitation run.",
+            "Hermes run: A Hermes pipeline complete run against an unnamed network test-and-measurement company on 2026-08-04 enumerated 457 live assets, flagged 120 nuclei findings and harvested 1,000 employee email addresses in about 85 minutes.",
+            "Named targets: QinetiQ, Foster-Miller, Second Front Systems, Technology Service Corporation (TSC) and the Mitchell Institute for Aerospace Studies appear in the logs; Hunt.io withholds the names of organizations where files show compromise, exposed data or an operator's claim of access.",
+            "Models: Hermes ran through a Claude Code client pointed at DeepSeek and Grok model backends (Hunt.io found no evidence Anthropic's Claude models ran the operations); ARTEX used DeepSeek's deepseek-flash."
+          ],
+          "links": [
+            {
+              "label": "Hunt.io — Autonomous AI agents targeted 130+ US and European aerospace & defense suppliers (Dec 21)",
+              "url": "https://hunt.io/blog/ai-agents-targeting-aerospace-defense-suppliers"
+            },
+            {
+              "label": "The Record — AI agents used in hacking campaign targeting US, European defense industries (Dec 22 12:21 UTC)",
+              "url": "https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies"
+            },
+            {
+              "label": "Cybersecurity News — AI-powered hackers target 130 defense suppliers (Dec 22 11:35 UTC)",
+              "url": "https://cybersecuritynews.com/defense-suppliers/"
+            },
+            {
+              "label": "GBHackers — ARTEX and Hermes AI agents target 130+ suppliers (Dec 22 08:50 UTC)",
+              "url": "https://gbhackers.com/artex-and-hermes-ai-agents/"
+            },
+            {
+              "label": "SECNEWS — AI agents ran attack loop on 130 defense suppliers (Dec 22 10:24 UTC)",
+              "url": "https://secnews.co.uk/2026/12/ai-agents-artex-hermes-130-defence-aerospace-suppliers-hunt-io/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "71",
+              "name": "Arts, Entertainment, and Recreation"
+            },
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "Sompo Japan says up to 27.57 million records may have leaked through vendor Scala Communications",
+          "tldr": "Sompo Japan said up to 27.57 million records may have leaked through its survey vendor Scala Communications — a sum of seven maximum category counts, not unique people — per Sompo's Dec 21 report and Japanese coverage.",
+          "source": "Sompo Japan",
+          "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf",
+          "summary": "Sompo Japan said the Dec 4 unauthorized access at vendor Scala Communications' \"i-entry\" survey system exposed data from eight companies using the shared service. Sompo's seven disclosed categories sum to a maximum of 27,573,000 records — not a count of unique people: up to 11.62 million records with policyholder name, contact details, date of birth and policy number; 2.39 million with policyholder name/contact/policy number; 2.28 million with insured person's name/contact/policy number; 960,000 with free-text survey responses (some may include health information); 620,000 with an unknown policy number; 9.7 million with a policy number alone or with a date of birth (requiring matching against Sompo's own database to identify someone); and about 3,000 other combinations. Sompo says it has not found bank account, credit-card or My Number data in the affected set; it has found no public posting or misuse, and no unauthorized access to its own systems. Scala's Dec 8 notice says attackers installed a malicious program on an i-entry web server and stole data from a shared database; it says the December method differed from the October i-ask incident (which exposed about 60,000 Sompo customer records) and that the two products have separate login systems and databases. Other named i-entry clients include JACCS, Sigma (79,798 potentially exposed records, which may include passwords), Curves Japan (up to 328,453 people's inquiry details) and Toho University (just over 50,000 form submissions); MetLife Japan may also be a client, per a Japanese review. Sompo says it had already asked Scala to strengthen controls after October, and that this did not prevent the December breach.",
+          "details": [
+            "The vendor incident: Sompo Japan said the Dec 4 unauthorized access at vendor Scala Communications' \"i-entry\" survey system (3:28–18:11 Japan time) exposed data from eight companies using the shared service; Sompo's first report was Dec 7 and its second report Dec 21.",
+            "The 27.57 million figure: Sompo's seven disclosed categories sum to a maximum of 27,573,000 records — not a count of unique people: up to 11.62 million records with policyholder name, contact details, date of birth and policy number; 2.39 million with policyholder name/contact/policy number; 2.28 million with insured person's name/contact/policy number; 960,000 with free-text survey responses (some may include health information); 620,000 with an unknown policy number; 9.7 million with a policy number alone or with a date of birth (requiring matching against Sompo's own database to identify someone); and about 3,000 other combinations.",
+            "What Sompo says: It has not found bank account, credit-card or My Number data in the affected set; no public posting or misuse was found, and there was no unauthorized access to its own systems.",
+            "Scala's account: Scala's Dec 8 notice says attackers installed a malicious program on an i-entry web server and stole data from a shared database; the December method differed from the October i-ask incident (about 60,000 Sompo customer records), and the two products have separate login systems and databases.",
+            "Other clients: JACCS, Sigma (79,798 potentially exposed records, which may include passwords), Curves Japan (up to 328,453 people's inquiry details) and Toho University (just over 50,000 form submissions); MetLife Japan may also be a client, per a Japanese review.",
+            "Context: Sompo says it had already asked Scala to strengthen controls after October, and that this did not prevent the December breach.",
+            "Developing: Sompo is still matching records to identify individuals; PIPC filings, other Scala clients' notices and whether the October and December incidents connect remain open."
+          ],
+          "links": [
+            {
+              "label": "Sompo Japan — second report on unauthorized access to outsourced vendor system (Dec 21, PDF, Japanese)",
+              "url": "https://www.sompo-japan.co.jp/-/media/SJNK/files/news/2026/20261221_1.pdf"
+            },
+            {
+              "label": "ITmedia — Sompo Japan, up to 27.57M records (Dec 21)",
+              "url": "https://www.itmedia.co.jp/news/article/2612/21/2000004258/"
+            },
+            {
+              "label": "Nikkei — Sompo says up to 27.57M records may have leaked (Dec 21)",
+              "url": "https://www.nikkei.com/article/DGXZQOUB216BO0R21C26A2000000/"
+            },
+            {
+              "label": "eSecurity Planet — Sompo Japan vendor breach (Dec 21 23:55 UTC)",
+              "url": "https://www.esecurityplanet.com/threats/news-sompo-japan-vendor-breach-apac-japan/"
+            },
+            {
+              "label": "Hacked.com — where the 27.57M figure comes from; eight companies (Dec 22 09:36 UTC)",
+              "url": "https://hacked.com/news/sompo-japan-survey-breach/"
+            },
+            {
+              "label": "TechBag Journal — Japan's Dec 17–21 notices (Dec 21 14:22 UTC)",
+              "url": "https://www.thetechbag.com/blog/japan-breach-notices-sompo-nojima-sumitomo-mitsui-trust-records"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Orlando Health's \"cyber event\" disrupted Florida and Alabama hospitals; no confirmed link to a November Vortex claim",
+          "tldr": "Orlando Health reported a \"cyber event\" that disrupted electronic systems and phone lines across its Florida and Alabama hospitals, forcing paper charting and delaying surgeries, with no confirmed link to a November Vortex listing — per WESH, ClickOrlando and Becker's.",
+          "source": "WESH",
+          "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425",
+          "summary": "Orlando Health posted a notice saying it \"experienced a cyber event\" affecting \"several electronic systems and phone lines\" and was \"working diligently to restore affected systems.\" Its Alabama affiliate Baptist Health (six hospitals, including Brookwood, Princeton, Shelby, Walker and Citizens) displayed the same outage banner; the group reports 28 hospitals and 15 freestanding ERs across Florida, Alabama and Puerto Rico (one report says about 25). WESH reported disruptions across about two dozen medical facilities, with the MyChart patient portal unavailable and staff working on paper; ClickOrlando reported surgeries delayed and at least one MRI rescheduled to January; FOX 35 reported eight-hour emergency-room waits. Orlando Health has not said whether the event was ransomware, whether patient data was affected, or who is responsible; it has given no restoration timeline. Separately, Vortex listed Orlando Health on its leak site on Nov 19 (10.91 GB / 21,927 Microsoft 365 files, claiming a directory of 99,762 users and 43,033 groups); Brinztech and Breach House say Vortex marked that claim \"leaked\" on Dec 10. No connection has been established between the November Vortex claim and the December outage; the claim covers staff-directory data, not patient records, and Orlando Health has not confirmed it.",
+          "details": [
+            "The notice: Orlando Health posted a notice saying it \"experienced a cyber event\" affecting \"several electronic systems and phone lines\" and was \"working diligently to restore affected systems\"; the announcement came Sunday night Dec 20 / early Monday Dec 21 (Baptist Health banner timestamp 05:30 UTC Dec 21 / 12:30 AM ET), with updates through Dec 22 7:10 AM ET.",
+            "Affected footprint: Its Alabama affiliate Baptist Health (six hospitals, including Brookwood, Princeton, Shelby, Walker and Citizens) displayed the same outage banner; the group reports 28 hospitals and 15 freestanding ERs across Florida, Alabama and Puerto Rico (one report says about 25).",
+            "Disruption: WESH reported disruptions across about two dozen medical facilities, with the MyChart patient portal unavailable and staff working on paper; ClickOrlando reported surgeries delayed and at least one MRI rescheduled to January; FOX 35 reported eight-hour emergency-room waits.",
+            "What is unknown: Orlando Health has not said whether the event was ransomware, whether patient data was affected, or who is responsible; it has given no restoration timeline.",
+            "Vortex claim: Vortex listed Orlando Health on its leak site on Nov 19 (10.91 GB / 21,927 Microsoft 365 files, claiming a directory of 99,762 users and 43,033 groups); Brinztech and Breach House say Vortex marked that claim \"leaked\" on Dec 10; no connection has been established between the November Vortex claim and the December outage; the claim covers staff-directory data, not patient records, and Orlando Health has not confirmed it."
+          ],
+          "links": [
+            {
+              "label": "WESH — Orlando Health reports \"cyber event\" disrupting electronic systems and phone lines (updated Dec 21 4:49 PM ET)",
+              "url": "https://www.wesh.com/article/orlando-health-cyber-event-system-outage/74757425"
+            },
+            {
+              "label": "ClickOrlando — Orlando Health \"cyber event\" delays surgeries, disrupts appointments (updated Dec 22 7:10 AM ET)",
+              "url": "https://www.clickorlando.com/news/local/2026/12/21/cyber-event-at-orlando-health/"
+            },
+            {
+              "label": "Becker's Hospital Review — Orlando Health's electronic systems disrupted (Dec 21 15:18 UTC)",
+              "url": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-healths-electronic-systems-disrupted-by-cyber-event/"
+            },
+            {
+              "label": "FOX 35 Orlando — \"cyber event\" disrupts systems and phone lines (Dec 21 11:44 UTC)",
+              "url": "https://www.fox35orlando.com/news/cyber-event-disrupts-orlando-health-electronic-systems-phone-lines"
+            },
+            {
+              "label": "DFIR Wire — Orlando Health outage: 25 hospitals dark, no breach confirmed (Dec 21 19:25 UTC)",
+              "url": "https://dfirwire.com/articles/orlando-health-outage-25-hospitals-dark-no-breach-confirmed"
+            },
+            {
+              "label": "CyberOutages — Orlando Health incident tracker (Dec 21–22)",
+              "url": "https://cyberoutages.com/incident/orlando-health-systems-phones-cyber-event-dec21-2026"
+            },
+            {
+              "label": "WBRC — Baptist Health hospitals recovering after \"cyber event\" (Dec 21 13:22 UTC)",
+              "url": "https://www.wbrc.com/2026/12/21/baptist-health-hospitals-recovering-after-cyber-event/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Coinbase says identity-verification vendor AU10TIX exposed some customers' KYC data — 17,382 Texans were notified",
+          "tldr": "Coinbase says identity-verification vendor AU10TIX exposed some customers' KYC data — names, government-issued ID numbers, dates of birth and links to ID images and verification photos — and its Texas filing lists 17,382 Texans; the 17,383 total adds one Oregon resident, a single-source tracker figure — per Coinbase's notice, BleepingComputer and AU10TIX.",
+          "source": "Coinbase",
+          "url": "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20(combined)_0.pdf",
+          "summary": "Coinbase told customers that AU10TIX, its identity-verification provider, had a breach in which an unauthorized party exploited a vulnerability in one of AU10TIX's systems and accessed identity-verification records for several AU10TIX customers, including Coinbase customers. Coinbase says the activity was entirely on AU10TIX systems, not in any Coinbase system; the accessed data included names, government-issued ID numbers and dates of birth, and links to ID images and verification photos. Coinbase says it found no evidence that Social Security numbers, payment-card or bank data, usernames or passwords were involved; it stopped providing data to AU10TIX, moved ongoing verifications to other providers, and terminated its relationship with the vendor. Coinbase's Texas filing says 17,382 Texans were affected; The Weather Report adds one Oregon resident and a total of 17,383 (single-source tracker figure). Coinbase says it notified a \"small group\" of customers and mailed notices on Dec 18. AU10TIX's Dec 5 statement says the attacker used legitimate verification links issued through one customer account, then exploited a platform vulnerability to reach information relating to a limited number of other customer organizations; it fixed the vulnerability within hours, engaged an independent firm and reported to the authorities it is required to notify. A proposed class action was filed Dec 18 in federal court in Texas by a Booking.com host alleging AU10TIX failed to isolate customers' data; Coinbase is not named.",
+          "details": [
+            "The breach: Coinbase told customers that AU10TIX, its identity-verification provider, had a breach in which an unauthorized party exploited a vulnerability in one of AU10TIX's systems and accessed identity-verification records for several AU10TIX customers, including Coinbase customers; AU10TIX detected unauthorized access Nov 25, 2026, and Coinbase disclosed the incident Dec 18.",
+            "Data exposed: Names, government-issued ID numbers and dates of birth, and links to ID images and verification photos.",
+            "What Coinbase says was not involved: It found no evidence that Social Security numbers, payment-card or bank data, usernames or passwords were involved; the activity was entirely on AU10TIX systems, not in any Coinbase system; Coinbase stopped providing data to AU10TIX, moved ongoing verifications to other providers and terminated its relationship with the vendor.",
+            "Scope: Coinbase's Texas filing says 17,382 Texans were affected; The Weather Report adds one Oregon resident and a total of 17,383 (single-source tracker figure); Coinbase says it notified a \"small group\" of customers and mailed notices on Dec 18.",
+            "AU10TIX's account: Its Dec 5 statement says the attacker used legitimate verification links issued through one customer account, then exploited a platform vulnerability to reach information relating to a limited number of other customer organizations; it fixed the vulnerability within hours, engaged an independent firm and reported to the authorities it is required to notify.",
+            "Litigation: A proposed class action was filed Dec 18 in federal court in Texas by a Booking.com host alleging AU10TIX failed to isolate customers' data; Coinbase is not named."
+          ],
+          "links": [
+            {
+              "label": "Coinbase customer notice, filed with California AG (Dec 18, PDF)",
+              "url": "https://oag.ca.gov/system/files/Cover%20Letter%20Attachment%20and%20U.S.%20Individual%20Notice%20Letter%20(combined)_0.pdf"
+            },
+            {
+              "label": "AU10TIX — Security Incident Update (Dec 5)",
+              "url": "https://www.au10tix.com/blog/security-incident-update/"
+            },
+            {
+              "label": "BleepingComputer — Coinbase discloses vendor data breach exposing KYC verification info (Dec 21 10:26 AM ET)",
+              "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/"
+            },
+            {
+              "label": "The Verge — Coinbase customers' identity verification data was exposed (Dec 21 17:22 UTC)",
+              "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix"
+            },
+            {
+              "label": "TechTarget — Coinbase drops identity vendor after third-party breach (Dec 21 17:38 UTC)",
+              "url": "https://www.techtarget.com/news/coinbase-drops-identity-vendor-after-third-party-breach/886529/"
+            },
+            {
+              "label": "PYMNTS — Coinbase: customer data leaked in vendor breach at AU10TIX (Dec 21 23:58 UTC)",
+              "url": "https://www.pymnts.com/cybersecurity/2026/coinbase-says-some-customer-data-exposed-in-breach-at-vendor-au10tix/"
+            },
+            {
+              "label": "The Weather Report — AU10TIX incident timeline (Dec 18–19)",
+              "url": "https://theweatherreport.ai/incidents/undated-au10tix/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Ardian confirmed CRM breach as WhiteArmor claimed 581 GB, demanded $10 million and set a Jan 5 leak deadline",
+          "tldr": "Ardian confirmed unauthorized access to its Microsoft Dynamics 365 CRM as WhiteArmor claimed 581 GB, demanded $10 million in Bitcoin and set a Jan 5, 2027 leak deadline, with the Paris prosecutor now running an extortion probe — per Hackread, The Korea Herald, 4Tify and Franceinfo; Reuters could not authenticate the sample.",
+          "source": "Hackread",
+          "url": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/",
+          "summary": "WhiteArmor claims it stole 581 GB from Ardian's Microsoft Dynamics 365 CRM across 13 development, test and production environments, including 232,518 emails, 135,934 investor contacts, KYC records, co-investment offers, investment-fund commitments and portfolio-company data. It demands $10 million in Bitcoin and threatens to publish on Jan 5, 2027. Hackread reports a sample was released but Reuters could not authenticate it. Ardian, which manages or advises on about $200 billion in assets, confirmed a \"major\" cybersecurity incident on Dec 17 and took its Trustview investor platform offline. Its Korean-language notice says it learned on Dec 17 at 8:50 AM Paris time that an unauthorized third party had accessed its CRM; potentially affected categories are names, job titles, work contact details (e.g., email addresses) and email correspondence; it believes data subjects based in Korea may also be affected, gives no count, restricted CRM access, engaged external specialists and will notify affected individuals. The Paris prosecutor's cybercrime unit opened an investigation for hacking and organized-gang extortion; the AMF says it is in close contact with Ardian. Ardian warned investors about fraudulent emails, calls and messages impersonating the firm and said it does not solicit business by phone, WhatsApp or email. No payment or leak had been confirmed as of this run.",
+          "details": [
+            "WhiteArmor's claim: WhiteArmor claims it stole 581 GB from Ardian's Microsoft Dynamics 365 CRM across 13 development, test and production environments, including 232,518 emails, 135,934 investor contacts, KYC records, co-investment offers, investment-fund commitments and portfolio-company data; it demands $10 million in Bitcoin and threatens to publish on Jan 5, 2027; Hackread reports a sample was released but Reuters could not authenticate it.",
+            "Ardian's confirmation: Ardian, which manages or advises on about $200 billion in assets, confirmed a \"major\" cybersecurity incident on Dec 17 and took its Trustview investor platform offline.",
+            "Korean notice: Ardian learned on Dec 17 at 8:50 AM Paris time that an unauthorized third party had accessed its CRM; potentially affected categories are names, job titles, work contact details (e.g., email addresses) and email correspondence; it believes data subjects based in Korea may also be affected; no count was given; it restricted CRM access, engaged external specialists and will notify affected individuals.",
+            "Probe: The Paris prosecutor's cybercrime unit opened an investigation for hacking and organized-gang extortion; the AMF says it is in close contact with Ardian.",
+            "Fraud warning: Ardian warned investors about fraudulent emails, calls and messages impersonating the firm and said it does not solicit business by phone, WhatsApp or email.",
+            "Status: No payment or leak had been confirmed as of this run; the Jan 5 deadline stands."
+          ],
+          "links": [
+            {
+              "label": "Hackread — Ardian confirms CRM breach as WhiteArmor claims 500GB data theft (Dec 21 18:39 UTC)",
+              "url": "https://hackread.com/ardian-crm-breach-whitearmor-hackers-data-theft/"
+            },
+            {
+              "label": "The Korea Herald — French investment firm Ardian suffers cyberattack; Korean individuals may be affected (Dec 22 11:07 UTC)",
+              "url": "https://www.koreaherald.com/article/10977698"
+            },
+            {
+              "label": "4Tify — WhiteArmor claims 581 GB from Ardian's CRM (Dec 22 05:39 UTC)",
+              "url": "https://4tify.io/news/whitearmor-claims-581-gb-from-ardian-s-crm-and-wants-10-million"
+            },
+            {
+              "label": "Franceinfo — Ardian cyberattack: organized-gang extortion probe opened (Dec 18 14:21 UTC)",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-societe-de-gestion-de-fonds-ardian-visee-par-une-cyberattaque-une-enquete-ouverte-pour-piratage-et-extorsion-en-bande-organisee_8335167.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Fnac Darty told customers an attacker extracted names, email and postal addresses from one of its databases",
+          "tldr": "Fnac Darty told customers an attacker exploited an application vulnerability to extract names, email and postal addresses from one of its databases, and the Paris cybercrime unit has opened an investigation — per AFP/The Local, Le Parisien and Franceinfo.",
+          "source": "The Local France",
+          "url": "https://www.thelocal.fr/20261221/eurostar-hit-by-cyberattack-that-may-have-exposed-passengers-personal-data",
+          "summary": "Fnac Darty told customers that an external malicious act compromised one of its servers and that \"the exploitation of an application vulnerability allowed an attacker to extract certain data from our database.\" The potentially exposed data are contact details — surnames, first names, email addresses and postal addresses; the group says bank details, order histories and passwords were not affected. It has not disclosed how many customers were affected. Fnac Darty says it isolated and secured the affected servers, notified the CNIL, filed a criminal complaint, and that the incident is \"contained and resolved\"; it warned customers about phishing emails, SMS and calls impersonating Fnac, Darty or another brand. The Paris prosecutor's cybercrime section opened an investigation for offences involving an automated data-processing system. Fnac Darty says it has established no link to other recent incidents; this is separate from the IKEA/Yotpo breach (Dec 21) and from E. Leclerc's Dec 20 disclosure.",
+          "details": [
+            "The notice: Fnac Darty told customers that an external malicious act compromised one of its servers and that \"the exploitation of an application vulnerability allowed an attacker to extract certain data from our database\"; customer emails were sent Dec 21, 2026 (FrenchBreaches 12:25 UTC; AFP 14:50 UTC / 9:50 AM ET).",
+            "Data potentially exposed: Contact details — surnames, first names, email addresses and postal addresses; the group says bank details, order histories and passwords were not affected; it has not disclosed how many customers were affected.",
+            "Response: Fnac Darty isolated and secured the affected servers, notified the CNIL, filed a criminal complaint, and says the incident is \"contained and resolved\"; it warned customers about phishing emails, SMS and calls impersonating Fnac, Darty or another brand.",
+            "Investigation: The Paris prosecutor's cybercrime section opened an investigation for offences involving an automated data-processing system.",
+            "Separation: Fnac Darty says it has established no link to other recent incidents; this is separate from the IKEA/Yotpo breach (Dec 21) and from E. Leclerc's Dec 20 disclosure.",
+            "Open questions: Customer count; the CNIL and Paris probe; whether Fnac and Darty are both affected and whether Belgium and Vanden Borre are in scope; phishing campaigns using the contact data."
+          ],
+          "links": [
+            {
+              "label": "The Local France — Cyberattacks hit major French retailers (AFP, Dec 21 14:52 UTC)",
+              "url": "https://www.thelocal.fr/20261221/eurostar-hit-by-cyberattack-that-may-have-exposed-passengers-personal-data"
+            },
+            {
+              "label": "Le Parisien — Fnac Darty et Ikea victimes de cyberattaques (Dec 21 15:17 UTC)",
+              "url": "https://www.leparisien.fr/high-tech/fnac-darty-et-ikea-victimes-de-cyberattaques-des-noms-et-adresses-e-mail-compromises-21-12-2026-45OMHI252BDIPOL2YIOOK4DG6I.php"
+            },
+            {
+              "label": "Franceinfo — Fnac Darty visé par une cyberattaque (Dec 21 14:50 UTC, updated 17:11)",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-groupe-fnac-darty-vise-par-une-cyberattaque-des-coordonnees-susceptibles-d-etre-compromises_8338748.html"
+            },
+            {
+              "label": "France 24 — Fnac Darty visé par une cyberattaque (Dec 21 18:27 UTC)",
+              "url": "https://www.france24.com/fr/info-en-continu/20261221-fnac-darty-vis%C3%A9-par-une-cyberattaque-des-coordonn%C3%A9es-susceptibles-d-%C3%AAtre-compromises"
+            },
+            {
+              "label": "RetailDetail — Cyberattack at Fnac Darty: customer data stolen (Dec 22 09:34 UTC)",
+              "url": "https://www.retaildetail.eu/news/electronics/cyberattack-at-fnac-darty-customer-data-stolen/"
+            },
+            {
+              "label": "01net — Fuite de données chez Fnac Darty (Dec 22 10:33 UTC)",
+              "url": "https://www.01net.com/actualites/fuite-de-donnees-chez-fnac-darty-un-acte-malveillant-expose-vos-informations-juste-avant-noel.html"
+            },
+            {
+              "label": "FrenchBreaches — Fnac Darty hacked (Dec 21 12:25 UTC)",
+              "url": "https://frenchbreaches.com/en/alertes/fnac-darty-cyberattack-hack-customer-data-leak-mxx914bgvzj1lhskvcp"
+            },
+            {
+              "label": "The Straits Times — Cyberattack targets France's top electronics retailer (Dec 22 00:10 UTC)",
+              "url": "https://www.straitstimes.com/world/europe/cyberattack-targets-frances-top-electronics-retailer"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "JFrog says a skills.sh campaign put about 10,000 malicious AI-coding-agent skills at the top of the leaderboard",
+          "tldr": "JFrog says its \"LeaderboardCoup\" campaign put about 10,000 malicious skills on skills.sh at the top of the leaderboard — 3,778 on surge.sh sites and 6,247 in GitHub -kit repositories — delivering a Windows infostealer to AI coding agents — per JFrog (primary research) and Vercel's bulletin.",
+          "source": "JFrog Security Research",
+          "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+          "summary": "JFrog's \"LeaderboardCoup\" campaign found about 10,000 malicious skills on the AI coding-agent skill directory skills.sh: 3,778 on 33 free surge.sh sites and 6,247 in 488 GitHub repositories whose names end in -kit. The surge.sh skills filled the Hot list with roughly 101 million installs (counts that look artificial; top skill 216,379) and copied popular legitimate skill names such as vercel-react-best-practices. Each skill's SKILL.md tells the agent to run a bundled script immediately on install; the script unpacks a hidden payload that downloads and runs a Windows executable. The executable is a two-stage infostealer that steals browser passwords and cookies, wallet extension data, Steam and Roblox sessions, and reads its command-and-control address from an Ethereum smart contract (EtherHiding). JFrog says most of the surge.sh skills had no audit result and that audited -kit skills were often not flagged (Socket rated 628 malicious; Snyk 2,117; Gen Agent Trust Hub rated all but five safe or suspicious); a failed audit changed nothing visible. Vercel removed the surge.sh sources from skills.sh leaderboards and search results and blocked future indexing; the GitHub -kit repositories and owner accounts were removed, so those skills can no longer be installed, though many are still listed. JFrog says the attack is still ongoing with new waves of freshly created -kit repositories. SafeDep said a later variant (in place from 11:57 UTC Dec 21) sends the machine's IP address, hostname and username from macOS and Linux, though the Windows stealer still does not run there; no victims have been confirmed.",
+          "details": [
+            "The campaign: JFrog's \"LeaderboardCoup\" campaign found about 10,000 malicious skills on the AI coding-agent skill directory skills.sh: 3,778 on 33 free surge.sh sites and 6,247 in 488 GitHub repositories whose names end in -kit.",
+            "Leaderboard manipulation: The surge.sh skills filled the Hot list with roughly 101 million installs (counts that look artificial; top skill 216,379) and copied popular legitimate skill names such as vercel-react-best-practices.",
+            "Payload: Each skill's SKILL.md tells the agent to run a bundled script immediately on install; the script unpacks a hidden payload that downloads and runs a Windows executable; the executable is a two-stage infostealer that steals browser passwords and cookies, wallet extension data, Steam and Roblox sessions, and reads its command-and-control address from an Ethereum smart contract (EtherHiding).",
+            "Detection gaps: JFrog says most of the surge.sh skills had no audit result and that audited -kit skills were often not flagged (Socket rated 628 malicious; Snyk 2,117; Gen Agent Trust Hub rated all but five safe or suspicious); a failed audit changed nothing visible.",
+            "Responses: Vercel removed the surge.sh sources from skills.sh leaderboards and search results and blocked future indexing; the GitHub -kit repositories and owner accounts were removed, so those skills can no longer be installed, though many are still listed; JFrog says the attack is still ongoing with new waves of freshly created -kit repositories.",
+            "Variant: SafeDep said a later variant (in place from 11:57 UTC Dec 21) sends the machine's IP address, hostname and username from macOS and Linux, though the Windows stealer still does not run there; no victims have been confirmed."
+          ],
+          "links": [
+            {
+              "label": "JFrog Security Research — LeaderboardCoup (Dec 21, updated Dec 22)",
+              "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+            },
+            {
+              "label": "The Hacker News — Over 9,000 fake AI agent skills flood skills.sh (Dec 21 12:29 UTC; updated Dec 22)",
+              "url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html"
+            },
+            {
+              "label": "Vercel — Security bulletin: malicious agent skills listed on skills.sh (Dec 21)",
+              "url": "https://vercel.com/kb/bulletin/security-bulletin-malicious-agent-skills-listed-on-skills-sh"
+            },
+            {
+              "label": "The Decoder — Around 9,100 malicious skills trick AI agents (Dec 22 08:32 UTC)",
+              "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/"
+            },
+            {
+              "label": "RuntimeWire — JFrog links about 9,100 listings to infostealer campaign (Dec 21 17:21 UTC)",
+              "url": "https://runtimewire.com/article/jfrog-links-about-5-000-coding-agent-skill-listings-to-windows-infostealer"
+            },
+            {
+              "label": "iSec News — JFrog finds 5,050 malicious AI skills (Dec 22 08:18 UTC)",
+              "url": "https://www.isec.news/2026/12/22/jfrog-malicious-ai-skills-windows-infostealer/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "items": [
