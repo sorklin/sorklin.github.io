@@ -1,7 +1,458 @@
 {
   "version": 3,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "days": [
+    {
+      "date": "2026-12-23",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Ivanti's cloud ITSM outage entered a second week; Microsoft detailed how Storm-3429 used stolen integration credentials",
+          "tldr": "Ivanti's cloud ITSM and ITAM environments remain suspended — 13 under \"Major Outage\" on Dec 23 — while Microsoft detailed how Storm-3429 used stolen integration credentials to add application secrets, search mailboxes and sign in to Microsoft tenants — per Ivanti's advisory, Microsoft's research and The Hacker News.",
+          "source": "Ivanti",
+          "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US",
+          "summary": "Ivanti's ITSM and ITAM cloud environments remain suspended, with 13 environments under \"Major Outage\" on Dec 23 and no restoration estimate; the FedRAMP environment remains online and unaffected. Ivanti's Dec 22 clarification told all commercial ITSM customers to treat credentials shared with Ivanti ITSM as compromised and rotate them, and said hundreds of customers had reported attempted exploitation of them. It said it had not seen compromise of ticket data inside ITSM for all but one customer, and was aware of only one customer whose data may have been impacted; a database storing customer-shared credentials was accessed, and harvested credentials were used against a limited number of customer environments. Ivanti calls the activity an automated attack from AI tooling \"including at least ARTEX,\" abusing legitimate functionality, and does not believe a zero-day was used. Microsoft tracks the activity as Storm-3429 and assesses it used an agentic offensive framework. Its earliest successful service-principal sign-in was Dec 18 08:13 UTC to an Ivanti Entra ID Connector; a broader wave ran Dec 19 22:16–Dec 20 01:40 UTC from a pool of 23 Hong Kong IP addresses, each used against 13–24 tenants. The actor mapped users, roles, applications and managed devices through Microsoft Graph, searched mailboxes for terms including \"password,\" \"secret,\" \"VPN,\" \"sql\" and \"api key,\" and added client secrets and certificates to other applications in multiple tenants; where applications had Azure access it retrieved storage-account keys and AKS admin credentials and tried to list Key Vault contents. Ivanti added South Korean IPs to its suspicious-address list Dec 22; customers should block Tencent IPs and treat inbound ITSM/service-principal traffic as malicious.",
+          "details": [
+            "The suspension: Ivanti's ITSM and ITAM cloud environments remain suspended — its status page listed 13 environments under \"Major Outage\" on Dec 23 — with no restoration estimate; the FedRAMP environment remains online and unaffected; Ivanti suspended all ITSM cloud service Dec 21 at 03:22 UTC.",
+            "Timeline: First activity Dec 17 in the WAZ environment; additional environments from Dec 20; the Ivanti advisory was updated Dec 22 (credential clarification) and Dec 23 03:39 UTC (IOC list).",
+            "Credential warning: Ivanti's Dec 22 clarification told all commercial ITSM customers to treat credentials shared with Ivanti ITSM as compromised and rotate them, and said hundreds of customers had reported attempted exploitation of them; it said it had not seen compromise of ticket data inside ITSM for all but one customer, and was aware of only one customer whose data may have been impacted; a database storing customer-shared credentials was accessed, and harvested credentials were used against a limited number of customer environments.",
+            "AI tooling: Ivanti calls it an automated attack from AI tooling \"including at least ARTEX,\" abusing legitimate functionality, and does not believe a zero-day was used; it added South Korean IPs to its suspicious-address list Dec 22; customers should block Tencent IPs and treat inbound ITSM/service-principal traffic as malicious.",
+            "Microsoft attribution: Microsoft tracks the activity as Storm-3429 and assesses it used an agentic offensive framework; its report is dated Dec 22 (published on the blog Dec 23 03:35 UTC); its earliest successful service-principal sign-in was Dec 18 08:13 UTC to an Ivanti Entra ID Connector.",
+            "Microsoft Graph activity: A broader wave ran Dec 19 22:16–Dec 20 01:40 UTC from a pool of 23 Hong Kong IP addresses, each used against 13–24 tenants; the actor mapped users, roles, applications and managed devices through Microsoft Graph, searched mailboxes for \"password,\" \"secret,\" \"VPN,\" \"sql\" and \"api key,\" and retrieved selected messages.",
+            "Persistence and Azure: Between Dec 18 and 21 it added client secrets and certificates to other applications in multiple tenants and later signed in with them; where applications had Azure access it retrieved storage-account keys and AKS admin credentials and tried to list Key Vault contents; most sign-ins succeeded, suggesting it already held valid secrets.",
+            "Developing: Restoration timing; whether any customer data beyond the one tenant was taken; whether the added app secrets were used after credentials were rotated; breadth of Entra/Azure access; how Ivanti's credential database was accessed."
+          ],
+          "links": [
+            {
+              "label": "Ivanti — Ivanti IT Service Management Security Incident (created Dec 21, updated Dec 23)",
+              "url": "https://hub.ivanti.com/s/article/Ivanti-IT-Service-Management-Security-Incident?language=en_US"
+            },
+            {
+              "label": "Microsoft — Storm-3429 uses AOFs and targets Ivanti integration credentials (Dec 22, published Dec 23 03:35 UTC)",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/"
+            },
+            {
+              "label": "The Hacker News — Hackers behind Ivanti breach signed in to Microsoft tenants using app secrets they created (Dec 23 08:06 UTC)",
+              "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html"
+            },
+            {
+              "label": "Help Net Security — AI-driven attack forces Ivanti to shut down its cloud ITSM platform (Dec 23 09:18 UTC)",
+              "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/"
+            },
+            {
+              "label": "CSO Online — Ivanti takes ITSM cloud service offline, urges customers to rotate credentials (Dec 23 05:30 UTC)",
+              "url": "https://www.csoonline.com/article/4264675/ivanti-takes-itsm-cloud-service-offline-urges-customers-to-rotate-credentials.html"
+            },
+            {
+              "label": "CyberScoop — Ivanti takes ITSM cloud offline after automated attack (Dec 22 15:46 UTC)",
+              "url": "https://cyberscoop.com/ivanti-itsm-cloud-offline-artex-ai-attack-storm-3429/"
+            },
+            {
+              "label": "BleepingComputer — Ivanti suspends ITSM cloud environments after AI-powered cyberattack (Dec 22 11:11 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "CISA added ServiceNow's exploited AI Platform sandbox escape to KEV, and Apple's iOS zero-day, with a Dec 25 deadline",
+          "tldr": "CISA added CVE-2026-138442, an unsafe-reflection sandbox escape in the ServiceNow AI Platform that ServiceNow says was exploited before remediation, to its KEV catalog with a Dec 25 federal deadline — and added Apple's iOS/iPadOS CVE-2026-145459 alongside it — per CISA, ServiceNow and NVD.",
+          "source": "ServiceNow",
+          "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765",
+          "summary": "CVE-2026-138442 is an unsafe-reflection (CWE-470) sandbox escape in the ServiceNow AI Platform: an unauthenticated remote attacker can bypass script-sandbox restrictions and execute arbitrary code on an affected instance. It is scored CVSS 4.0 9.3 (NVD's CVSS 3.1 is 10.0). ServiceNow's CVE record says it \"detected limited exploitation of this vulnerability prior to remediation\" and notified affected customers directly; hosted instances were updated automatically, while self-hosted and partner-managed instances must apply the fixed builds in KB3241765 (Zurich Patch 12/12a/13 W46 and later, Australia 5a/5b/6/7/8 W46 and later, Brazil 2/3 W46 and later; the CVE record also lists Yokohama). The same update fixes CVE-2026-129922 (XSS) and CVE-2026-133518 (improper access control), neither flagged as exploited. ServiceNow published no IOCs, proof of concept or workaround; some coverage noted conflicting early wording about malicious exploitation. CISA's KEV entry requires forensic triage under BOD 26-04; ServiceNow says the platform powers more than 100,000 enterprise AI apps at 85% of Fortune 500 companies (per BleepingComputer). CISA also added Apple iOS/iPadOS CVE-2026-145459 (MobileBackup SQL injection; Apple says it \"may have been exploited\" in an extremely sophisticated attack against specific individuals; fixed in iOS/iPadOS 27.3.1) with the same Dec 25 deadline.",
+          "details": [
+            "The flaw: CVE-2026-138442 is an unsafe-reflection (CWE-470) sandbox escape in the ServiceNow AI Platform; an unauthenticated remote attacker can bypass script-sandbox restrictions and execute arbitrary code on an affected instance; scored CVSS 4.0 9.3 (NVD's CVSS 3.1 is 10.0); ServiceNow issued it Dec 17.",
+            "Exploitation: ServiceNow's CVE record says it \"detected limited exploitation of this vulnerability prior to remediation\" and notified affected customers directly; hosted instances were updated automatically.",
+            "Fixed builds: Self-hosted and partner-managed instances must apply the fixed builds in KB3241765 — Zurich Patch 12/12a/13 W46 and later, Australia 5a/5b/6/7/8 W46 and later, Brazil 2/3 W46 and later; the CVE record also lists Yokohama.",
+            "Related fixes: The same update fixes CVE-2026-129922 (XSS) and CVE-2026-133518 (improper access control), neither flagged as exploited.",
+            "Guidance and context: ServiceNow published no IOCs, proof of concept or workaround; some coverage noted conflicting early wording about malicious exploitation; CISA's KEV entry (catalog version 2026.12.22, released Dec 22 17:44 UTC) requires forensic triage under BOD 26-04 and sets a Dec 25 federal due date; ServiceNow says the platform powers more than 100,000 enterprise AI apps at 85% of Fortune 500 companies (per BleepingComputer).",
+            "Apple addition: CISA also added Apple iOS/iPadOS CVE-2026-145459 (MobileBackup SQL injection; Apple says it \"may have been exploited\" in an extremely sophisticated attack against specific individuals; fixed in iOS/iPadOS 27.3.1) with the same Dec 25 deadline.",
+            "Developing: Who exploited CVE-2026-138442 and whether data was taken; whether ServiceNow will publish indicators; patch verification for self-hosted/partner instances; any KEV fallout for Apple's MobileBackup flaw."
+          ],
+          "links": [
+            {
+              "label": "ServiceNow — December 2026 CVE Advisory Notification (KB3241765, updated Dec 22)",
+              "url": "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+            },
+            {
+              "label": "CISA — CISA Adds Two Known Exploited Vulnerabilities to Catalog (Dec 22 12:00 UTC)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "CISA — Known Exploited Vulnerabilities Catalog (version 2026.12.22)",
+              "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "NVD — CVE-2026-138442 (updated Dec 23)",
+              "url": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442"
+            },
+            {
+              "label": "MS-ISAC — Multiple Vulnerabilities in ServiceNow AI Platform (Dec 22)",
+              "url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-servicenow-ai-platform-could-allow-for-arbitrary-code-execution_2026-164"
+            },
+            {
+              "label": "SecurityWeek — CISA Calls for Urgent Patching of ServiceNow Flaw Exploited as Zero-Day (Dec 23 09:22 UTC)",
+              "url": "https://www.securityweek.com/cisa-calls-for-urgent-patching-of-servicenow-flaw-exploited-as-zero-day/"
+            },
+            {
+              "label": "BleepingComputer — ServiceNow warns of AI Platform zero-day exploited in attacks (Dec 23 09:34 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            }
+          ],
+          "title": "W3C: attacker spent 32 hours inside its network after exploiting its public HTML validator, copying password hashes",
+          "tldr": "W3C said an attacker spent 32 hours inside its network on Dec 19–20 after exploiting its public Nu HTML Checker (GHSA-h42g-x9f9-rgvr, CVSS 9.8, no CVE) and copied hashed account passwords, member records and staff and board mailboxes — per W3C's disclosure, The Hacker News and CyberExperts.",
+          "source": "W3C",
+          "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/",
+          "summary": "W3C said an attacker gained unauthorised access to part of its internal infrastructure on Dec 19–20 through a vulnerability in its public Nu HTML Checker (GitHub advisory GHSA-h42g-x9f9-rgvr, CVSS 9.8, no CVE; fixed in version 26.12.22; builds with Saxon 9.1 allowed Java extension calls and command execution). Over 32 hours the attacker moved through internal systems using SSH keys and system passwords found along the way, reaching many servers, its configuration-management system and source-code repositories. W3C detected the intrusion Dec 20 via an access token it had not created, cut off access and has seen no attacker activity since Dec 20 16:40 UTC. It treats everything the attacker could read as exposed: the directory of hashed W3C account passwords; internal databases including member and participant records; staff and board mailboxes; internal documents and support tickets (some Member-only and Board documents); source code and configuration; and credentials for secure server communications. The attacker searched stolen mail for payment, banking and cryptocurrency terms, suggesting a financial motive. W3C has no evidence of misuse or of email sent from its systems, and says its specifications and published documents were not changed. It reset all account passwords, revoked keys/tokens/sessions, rebuilt affected servers and took the HTML validator and five other validators offline.",
+          "details": [
+            "The intrusion: W3C said an attacker gained unauthorised access to part of its internal infrastructure on Dec 19–20 through a vulnerability in its public Nu HTML Checker (GitHub advisory GHSA-h42g-x9f9-rgvr, CVSS 9.8, no CVE; fixed in version 26.12.22; builds with Saxon 9.1 allowed Java extension calls and command execution); W3C disclosed the incident Dec 21 22:58 UTC.",
+            "Movement: Over 32 hours the attacker moved through internal systems using SSH keys and system passwords found along the way, reaching many servers, its configuration-management system and source-code repositories.",
+            "Detection and response: W3C detected the intrusion Dec 20 via an access token it had not created, cut off access and has seen no attacker activity since Dec 20 16:40 UTC; it reset all account passwords, revoked keys/tokens/sessions, rebuilt affected servers and took the HTML validator and five other validators offline.",
+            "What it treats as exposed: The directory of hashed W3C account passwords; internal databases including member and participant records; staff and board mailboxes; internal documents and support tickets (some Member-only and Board documents); source code and configuration; and credentials for secure server communications.",
+            "Motive and limits: The attacker searched stolen mail for payment, banking and cryptocurrency terms, suggesting a financial motive; W3C has no evidence of misuse or of email sent from its systems, and says its specifications and published documents were not changed.",
+            "Developing: Fuller report; attribution; scope of member/board data; status of the validator and other services; whether any hashes are cracked."
+          ],
+          "links": [
+            {
+              "label": "W3C — Security incident of 19–20 December 2026 (Dec 21 22:58 UTC)",
+              "url": "https://www.w3.org/blog/2026/security-incident-of-19-20-december-2026/"
+            },
+            {
+              "label": "The Hacker News — Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes (Dec 22 17:42 UTC)",
+              "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html"
+            },
+            {
+              "label": "CyberExperts — USPS, Sompo and W3C Breaches: What Is Confirmed (Dec 23 11:00 UTC)",
+              "url": "https://cyberexperts.com/2026-12-23-big-names-one-bad-week-usps-sompo-w3c/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "The US Postal Service confirmed a contained cyber incident after The Cabal claimed it stole USPS databases",
+          "tldr": "The US Postal Service confirmed a contained cyber incident after data-theft extortion group The Cabal listed it on Dec 19 and claimed it stole databases including customer records and about 5,700 plaintext passwords; USPS has not confirmed the theft claim — per USPS statements to BleepingComputer, The Record and CyberScoop, and Reuters.",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
+          "summary": "USPS confirmed a cybersecurity incident after the data-theft extortion group The Cabal listed it on its leak site Dec 19. USPS told BleepingComputer, The Record and CyberScoop that it identified suspicious activity, initiated its incident-response procedures and contained and remediated the activity; it said it had \"no indication of a widespread attack against the Postal Service enterprise\" and that systems remained available and operational through the holiday season. USPS did not answer questions about when it learned of the incident or whether any data was stolen. The Cabal claims it stole databases containing customer records, addresses, employee directories, postage transactions, check-payment records and thousands of user credentials, including about 5,700 plaintext passwords; BleepingComputer says the group is demanding payment to release a 7.7 MB archive of samples, while Reuters reported no samples were posted at the time of its story. USPS did not confirm the data-theft claim, and the group's claims are unverified.",
+          "details": [
+            "USPS statement: USPS confirmed a cybersecurity incident after The Cabal listed it on its leak site Dec 19; USPS told BleepingComputer, The Record and CyberScoop it identified suspicious activity, initiated incident-response procedures and contained and remediated the activity; it said it had \"no indication of a widespread attack against the Postal Service enterprise\" and that systems remained available and operational through the holiday season.",
+            "Unanswered questions: USPS did not answer questions about when it learned of the incident or whether any data was stolen.",
+            "The Cabal's claim: The Cabal claims it stole databases containing customer records, addresses, employee directories, postage transactions, check-payment records and thousands of user credentials, including about 5,700 plaintext passwords.",
+            "Extortion: BleepingComputer says the group is demanding payment to release a 7.7 MB archive of samples; Reuters reported no samples were posted at the time of its story; USPS did not confirm the data-theft claim, and the claims are unverified.",
+            "Developing: Whether any data was exfiltrated; whether the incident is linked to NemesIIS/CVE-2026-142748; independent review of the claimed sample; USPS breach notification."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — USPS confirms cyberattack after 'The Cabal' claims data theft (Dec 22 15:36 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/"
+            },
+            {
+              "label": "CyberScoop — USPS confirms cyberattack after extortion group claims theft of customer, employee data (Dec 22 17:49 UTC)",
+              "url": "https://cyberscoop.com/usps-confirms-cyberattack-the-cabal-extortion-group-data-theft/"
+            },
+            {
+              "label": "The Record — USPS says it contained cyberattack after finding suspicious activity on servers (Dec 22 15:39 UTC)",
+              "url": "https://therecord.media/usps-contained-cyberattack-after-suspicious-activity"
+            },
+            {
+              "label": "Reuters via Investing.com — US Postal Service tackles cyber incident in wake of hacking group claims (Dec 21 18:40 UTC)",
+              "url": "https://www.investing.com/news/general-news/us-postal-service-tackles-cyber-incident-in-wake-of-hacking-group-claims-5099177"
+            },
+            {
+              "label": "CNA — US Postal Service tackles cyber incident in wake of hacking group claims (Dec 21 23:42 UTC)",
+              "url": "https://www.channelnewsasia.com/business/us-postal-service-cyber-incident-hacking-group-claims-6730846"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "81",
+              "name": "Other Services (except Public Administration)"
+            }
+          ],
+          "title": "The UK Labour Party confirmed member data was accessed in a December 8–9 breach and took its campaign tools offline",
+          "tldr": "The UK Labour Party confirmed a Dec 8–9 breach in which \"some data held on other digital party systems was accessed, including a limited amount of personal data previously shared with the party\"; its main membership and donation systems and their financial information were not improperly accessed, and it took digital campaigning and membership tools offline — per The Record and The Spectator.",
+          "source": "The Record",
+          "url": "https://therecord.media/uk-labor-party-data-breach",
+          "summary": "The UK Labour Party confirmed a data breach, telling members by email that \"some data held on other digital party systems was accessed, including a limited amount of personal data previously shared with the party.\" It said its main membership and donation systems, and the financial information they hold, were not improperly accessed. The party took digital campaigning and membership tools offline, reported the incident to the NCSC, the Information Commissioner and police, and is working with digital forensics specialists; it will write to affected people in January with full details. It did not say how many people were affected or who was responsible. The Spectator reported the attack occurred on Dec 8–9, that elected officials' addresses may have been accessed, and that multiple MPs and councillors were affected. Party leader and Prime Minister Andy Burnham told colleagues the government needs to move faster to protect the country from cyberattacks.",
+          "details": [
+            "The confirmation: The UK Labour Party confirmed a data breach, telling members by email that \"some data held on other digital party systems was accessed, including a limited amount of personal data previously shared with the party.\"",
+            "What was not affected: Its main membership and donation systems, and the financial information they hold, were not improperly accessed.",
+            "Response: The party took digital campaigning and membership tools offline, reported the incident to the NCSC, the Information Commissioner and police, and is working with digital forensics specialists; it will write to affected people in January with full details.",
+            "Scale and attribution: It did not say how many people were affected or who was responsible.",
+            "Timing and scope: The Spectator reported the attack occurred on Dec 8–9, that elected officials' addresses may have been accessed, and that multiple MPs and councillors were affected.",
+            "Political context: Party leader and Prime Minister Andy Burnham told colleagues the government needs to move faster to protect the country from cyberattacks.",
+            "Developing: Number affected; data types; attribution; ICO/NCSC inquiries; January notification."
+          ],
+          "links": [
+            {
+              "label": "The Record — UK Labour Party confirms member data 'accessed' in cyber incident (Dec 22 17:44 UTC)",
+              "url": "https://therecord.media/uk-labor-party-data-breach"
+            },
+            {
+              "label": "The Spectator — Labour officials fear for addresses in data hack (Dec 22 14:39 UTC)",
+              "url": "https://spectator.com/article/labour-officials-fear-for-addresses-in-data-hack/"
+            },
+            {
+              "label": "Breachticker — Labour Party incident entry (Dec 22)",
+              "url": "https://breachticker.com/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Fidelity International told customers an attacker took names, emails, dates of birth and postcodes",
+          "tldr": "Fidelity International told customers that an attacker obtained the name, email address, date of birth and postcode of some UK Personal Investing customers through a platform it uses to email customers; it removed the unauthorised access immediately and says client money and investments remain safe — per Fidelity's notice and The Guardian.",
+          "source": "Fidelity International",
+          "url": "https://www.fidelity.co.uk/customer-communication/",
+          "summary": "Fidelity International identified a security issue in which an unauthorised third party obtained the name, email address, date of birth and postcode of some UK Personal Investing customers (holders of ISAs, SIPPs and general investment accounts). Fidelity says the data was obtained through a platform it uses to email customers, separate from the platforms that manage investments; it removed the unauthorised access immediately and says all client money and investments remain safe and secure. It says its workplace investing and adviser platform businesses were not affected. Fidelity is contacting affected customers directly and says they do not need to change passwords, but should be wary of unexpected emails, calls or messages claiming to be from Fidelity, particularly ones seeking passwords, security codes or urgent money action. It did not say how many customers were affected, when the intrusion began, how access was gained or who operated the email platform. Its 1.7 million UK customers are the total customer base, not the affected count.",
+          "details": [
+            "The incident: Fidelity International identified a security issue in which an unauthorised third party obtained the name, email address, date of birth and postcode of some UK Personal Investing customers (holders of ISAs, SIPPs and general investment accounts); customer emails went out Dec 22 evening; Fidelity's notice is dated Dec 23.",
+            "Attack path: Fidelity says the data was obtained through a platform it uses to email customers, separate from the platforms that manage investments; it removed the unauthorised access immediately and says all client money and investments remain safe and secure.",
+            "Scope: It says its workplace investing and adviser platform businesses were not affected.",
+            "Customer advice: Fidelity is contacting affected customers directly and says they do not need to change passwords, but should be wary of unexpected emails, calls or messages claiming to be from Fidelity, particularly ones seeking passwords, security codes or urgent money action.",
+            "Unknowns: It did not say how many customers were affected, when the intrusion began, how access was gained or who operated the email platform; its 1.7 million UK customers are the total customer base, not the affected count; Financial Planning Today reported the number is believed to be in the tens of thousands (single-source).",
+            "Developing: Affected count; identity of the email platform; how it was breached; ICO notification; phishing follow-on."
+          ],
+          "links": [
+            {
+              "label": "Fidelity International — Customer communications: information about a security issue (Dec 23)",
+              "url": "https://www.fidelity.co.uk/customer-communication/"
+            },
+            {
+              "label": "The Guardian — Pension provider Fidelity says customer data stolen in cyber-attack (Dec 23 12:48 UTC)",
+              "url": "https://www.theguardian.com/technology/2026/dec/23/pension-provider-fidelity-customer-data-stolen-cyber-attack"
+            },
+            {
+              "label": "The Independent — Investments group Fidelity latest firm hit by data breach (Dec 23 10:50 UTC)",
+              "url": "https://www.independent.co.uk/tech/fidelity-cds-new-look-investing-isas-b3107543.html"
+            },
+            {
+              "label": "Computing — Fidelity data breach exposes UK customer details (Dec 23 11:48 UTC)",
+              "url": "https://www.computing.co.uk/news/2026/security/fidelity-data-breach-exposes-uk-customer-details"
+            },
+            {
+              "label": "FTAdviser — Fidelity becomes latest target as it suffers security issue (Dec 23 08:42 UTC)",
+              "url": "https://www.ftadviser.com/content/6776730c-3bc6-4b04-96c7-e726e32c9088"
+            },
+            {
+              "label": "CyberSIXT — Fidelity International data breach traced to email platform (Dec 23 10:50 UTC)",
+              "url": "https://cybersixt.com/originals/fidelity-international-data-breach"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Salling Group said a hack exposed up to 175,000 employees' data, and a supplier leak hit up to 7,000 customers",
+          "tldr": "Salling Group said a hack exposed personal data on up to 175,000 current and former employees in Denmark, Germany and Poland — including Danish CPR numbers — and a separate leak at supplier Sprinting Software exposed email addresses and phone numbers for up to 7,000 Danish customers — per Salling Group, DR and Berlingske.",
+          "source": "Salling Group",
+          "url": "https://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184",
+          "summary": "Salling Group (Netto, føtex, Bilka) said it suffered a hacker attack in which unauthorised parties had access to personal data on current and former employees; press chief Jacob Nielsen told Ritzau that up to 175,000 people in Denmark, Germany and Poland were affected. For staff in Denmark the data includes CPR numbers; home addresses and phone numbers were also accessible. Salling said the identified access has been closed, all identified affected staff and customers are being informed, and the incidents were reported to the Danish Data Protection Authority and police; its stores operate normally. In a separate incident, a data leak at external partner Sprinting Software exposed customer email addresses and phone numbers for up to 7,000 Danish customers who ordered \"Mad Ud Af Huset\" from føtex and Bilka; all orders proceed as planned. Salling did not say which system was entered, how long the actor was inside, whether data was copied, or connect the two incidents; no group has claimed the attack.",
+          "details": [
+            "The attack: Salling Group (Netto, føtex, Bilka) said it suffered a hacker attack in which unauthorised parties had access to personal data on current and former employees; the incidents were discovered last week; Salling's press release is dated Dec 23 09:15 CET (08:15 UTC).",
+            "Scale: Press chief Jacob Nielsen told Ritzau that up to 175,000 people in Denmark, Germany and Poland were affected; for staff in Denmark the data includes CPR numbers, and home addresses and phone numbers were also accessible.",
+            "Response: Salling said the identified access has been closed, all identified affected staff and customers are being informed, and the incidents were reported to the Danish Data Protection Authority and police; its stores operate normally.",
+            "Supplier leak: In a separate incident, a data leak at external partner Sprinting Software exposed customer email addresses and phone numbers for up to 7,000 Danish customers who ordered \"Mad Ud Af Huset\" from føtex and Bilka; all orders proceed as planned.",
+            "Unknowns: Salling did not say which system was entered, how long the actor was inside, whether data was copied, or connect the two incidents; no group has claimed the attack.",
+            "Developing: Attack vector; per-country counts; whether employee data was copied; whether the two incidents are linked; any ransom/claim."
+          ],
+          "links": [
+            {
+              "label": "Salling Group — Salling Group udsat for hackerangreb (Dec 23 09:15 CET)",
+              "url": "https://sallinggroup.com/nyheder/salling-group-udsat-for-hackerangreb/15368184"
+            },
+            {
+              "label": "DR — Op mod 175.000 tidligere og nuværende ansatte i Salling Group har fået lækket oplysninger (Dec 23 10:06 UTC)",
+              "url": "https://www.dr.dk/nyheder/seneste/kunder-med-bestillinger-hos-foetex-og-bilka-har-faaet-laekket-oplysninger"
+            },
+            {
+              "label": "Berlingske — Op mod 175.000 medarbejdere i Salling Group er omfattet af hackerangreb (Dec 23 10:50 UTC)",
+              "url": "https://www.berlingske.dk/business/op-mod-175000-medarbejdere-i-salling-group-er-omfattet-af-hackerangreb"
+            },
+            {
+              "label": "Politiken — Nyt hackerangreb rammer Føtex og Bilka (Dec 23 10:39 UTC)",
+              "url": "https://politiken.dk/danmark/art11111277/Nyt-hackerangreb-rammer-F%C3%B8tex-og-Bilka-B%C3%A5de-kunder-og-medarbejderes-oplysninger-l%C3%A6kket"
+            },
+            {
+              "label": "CyberSIXT — Salling Group data breach exposes up to 175,000 employees (Dec 23 12:49 UTC)",
+              "url": "https://cybersixt.com/originals/salling-group-data-breach"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "42",
+              "name": "Wholesale Trade"
+            }
+          ],
+          "title": "Dicker Data said attackers used stolen credentials and Temporary Access Passes to reach 57 Microsoft customer tenancies",
+          "tldr": "Dicker Data said attackers used stolen credentials and Temporary Access Passes to reach 57 Microsoft customer tenancies belonging to 48 partners and their end customers through its Cloud Solution Provider admin environments, less than 0.1% of the more than 77,000 tenancies it manages — per Dicker Data's updates and BleepingComputer.",
+          "source": "Dicker Data",
+          "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update",
+          "summary": "Dicker Data said an unauthorised third party used stolen credentials to access its Microsoft Cloud Solution Provider (CSP) management environments on Dec 19–20 and bypassed MFA using Temporary Access Passes. Using its delegated administrative access, the party created user accounts, assigned administrator privileges and reset user passwords in affected partner tenancies. The Dec 21 website update said 62 Microsoft tenancies managed by 53 partners were targeted and \"several\" were accessed; the Dec 22 ASX update said the party accessed 57 tenancies belonging to 48 partners and their end customers, less than 0.1% of the more than 77,000 tenancies Dicker Data manages across Australia and New Zealand. Dicker Data says it has found no evidence data was stolen or lost, and that its internal systems, billing platform and website were not accessed. It revoked active sessions, removed accounts and application integrations created or used by the attacker, rotated keys/passwords/tokens, temporarily disabled Temporary Access Pass creation, restricted administrative access, notified affected partners, engaged Microsoft and reported to the Australian Cyber Security Centre. It warns the attacker may have established independent access (extra admin accounts or app registrations) in affected tenancies. BleepingComputer published indicators including account names beginning zz, zed or gdapops, the Azure CLI application ID 04b07795-8ddb-461a-bbee-02f9e1bf7b46 and IP ranges 38.179.74.0/24, 149.126.93.0/24 and 154.64.155.0/24.",
+          "details": [
+            "The incident: Dicker Data said an unauthorised third party used stolen credentials to access its Microsoft Cloud Solution Provider (CSP) management environments on Dec 19–20 and bypassed MFA using Temporary Access Passes.",
+            "What the actor did: Using delegated administrative access, the party created user accounts, assigned administrator privileges and reset user passwords in affected partner tenancies.",
+            "Scope: The Dec 21 website update said 62 Microsoft tenancies managed by 53 partners were targeted and \"several\" were accessed; the Dec 22 ASX update said the party accessed 57 tenancies belonging to 48 partners and their end customers — less than 0.1% of the more than 77,000 tenancies Dicker Data manages across Australia and New Zealand.",
+            "Containment: Dicker Data says it has found no evidence data was stolen or lost, and that its internal systems, billing platform and website were not accessed; it revoked active sessions, removed accounts and application integrations created or used by the attacker, rotated keys/passwords/tokens, temporarily disabled Temporary Access Pass creation, restricted administrative access, notified affected partners, engaged Microsoft and reported to the Australian Cyber Security Centre.",
+            "Persistence warning: It warns the attacker may have established independent access (extra admin accounts or app registrations) in affected tenancies.",
+            "Indicators: BleepingComputer published account names beginning zz, zed or gdapops, the Azure CLI application ID 04b07795-8ddb-461a-bbee-02f9e1bf7b46 and IP ranges 38.179.74.0/24, 149.126.93.0/24 and 154.64.155.0/24.",
+            "Developing: How the credentials were stolen; full scope of partner tenancy access; whether any added app registrations persist; Microsoft/ASD follow-up."
+          ],
+          "links": [
+            {
+              "label": "Dicker Data — Cyber Security Incident Update (Dec 21 09:42 local)",
+              "url": "https://www.dickerdata.com.au/blog/cyber-security-incident-update"
+            },
+            {
+              "label": "Dicker Data — ASX Cyber Security Incident Update (Dec 22)",
+              "url": "https://announcements.asx.com.au/asxpdf/20261222/pdf/0784ynx0g318wc.pdf"
+            },
+            {
+              "label": "BleepingComputer — Hackers breach Microsoft Cloud Partner environments at Dicker Data (Dec 22 21:25 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/"
+            },
+            {
+              "label": "CyberSIXT — Dicker Data: attackers used the distributor's Microsoft partner access against 62 customer tenants (Dec 23)",
+              "url": "https://cybersixt.com/originals"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Australia Post's NSW Supreme Court injunction was extended indefinitely as it widened its description of the data taken",
+          "tldr": "Australia Post's NSW Supreme Court injunction was continued until further order on Dec 23, with the next directions hearing on Feb 3, 2027, as the company widened its description of the data taken from about 5 million customers and 335,000 team members — per Australia Post and Trust Nothing.",
+          "source": "Australia Post",
+          "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident",
+          "summary": "On Dec 23 the Supreme Court of NSW continued the interim injunction it granted Australia Post on Dec 17, restraining transmission, publication, disclosure, sale or use of the incident data and requiring its take-down and destruction; the injunctions remain in place until further order. The case (Australian Postal Corporation v Persons Unknown, 2026/00521817) is next before the Registrar in Equity for directions on Feb 3, 2027; Trust Nothing reports the Dec 23 hearing was cancelled and the orders were made by Justice Pike at 11am AEDT, and that the court extended the ban on publishing certain court documents. Australia Post published new statements for customers and team members dated Dec 23 saying they are \"not a notification of a new incident\" but widening the data description: customer data may include names, contact details (postal addresses, email addresses and phone numbers) and delivery instructions; team-member data may include AP ID/employee numbers, date of birth, gender, nationality and residency status, work and personal contact details, home address, emergency contacts, annual salary, super fund name, a First Nations/Disability flag, visa type and expiry date, and position/employment dates/hours/leave. It still says it has not identified bank or card details, tax file numbers or identity documents. The incident occurred Dec 4; roughly 5 million customers and 335,000 team members are in scope; Australia Post says the injunctions do not guarantee the data cannot be accessed or shared.",
+          "details": [
+            "The order: On Dec 23 the Supreme Court of NSW continued the interim injunction it granted Australia Post on Dec 17, restraining transmission, publication, disclosure, sale or use of the incident data and requiring its take-down and destruction; the injunctions remain in place until further order (orders issued 11am AEDT / 00:00 UTC).",
+            "Next steps: The case (Australian Postal Corporation v Persons Unknown, 2026/00521817) is next before the Registrar in Equity for directions on Feb 3, 2027; Trust Nothing reports the Dec 23 hearing was cancelled and the orders were made by Justice Pike at 11am AEDT, and that the court extended the ban on publishing certain court documents.",
+            "Expanded data description: Australia Post published new statements dated Dec 23 saying they are \"not a notification of a new incident\" but widening the data description: customer data may include names, contact details (postal addresses, email addresses and phone numbers) and delivery instructions.",
+            "Team-member data: May include AP ID/employee numbers, date of birth, gender, nationality and residency status, work and personal contact details, home address, emergency contacts, annual salary, super fund name, a First Nations/Disability flag, visa type and expiry date, and position/employment dates/hours/leave.",
+            "Still excluded and scale: Australia Post says it has not identified bank or card details, tax file numbers or identity documents; the incident occurred Dec 4; roughly 5 million customers and 335,000 team members are in scope; it says the injunctions do not guarantee the data cannot be accessed or shared.",
+            "Developing: Feb 3 directions; AFP/ACSC/OAIC actions; whether the seller/data was taken down; expanded data categories."
+          ],
+          "links": [
+            {
+              "label": "Australia Post — Cyber security incident (updated Dec 23)",
+              "url": "https://auspost.com.au/disruptions-and-updates/domestic-service-updates/cyber-security-incident"
+            },
+            {
+              "label": "Australia Post — NSW Supreme Court Orders (Dec 23)",
+              "url": "https://auspost.com.au/content/dam/auspost/documents/service-updates/nsw-supreme-court-orders.pdf"
+            },
+            {
+              "label": "Trust Nothing — What we know about the Australia Post data breach (updated Dec 23)",
+              "url": "https://trustnothing.au/blog/australia-post-december-2026"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            }
+          ],
+          "title": "WhiteArmor's pages for Foxconn, Hospital Albert Einstein and ClickBus moved to leaked — 22 days after Foxconn's claim",
+          "tldr": "WhiteArmor's pages for Foxconn, Hospital Israelita Albert Einstein and ClickBus moved from \"pending\" to \"leaked\" in Darkeye's Dec 22 snapshot — Foxconn's page lists a 9.5 GB file and a 12 MB sample captured Dec 21 09:34 UTC, 22 days after the Nov 29 claim and past the Dec 19 deadline — while Foxconn has not verified the figures or issued a new statement — per Darkeye (claim context), Foxconn's Dec 2 statement and BleepingComputer.",
+          "source": "Foxconn",
+          "url": "https://www.londonstockexchange.com/en/news/article/HHPD/statement-on-cyberattack-on-certain-group-systems/0fd2-46-22-0b-29-4516a5",
+          "summary": "WhiteArmor's pages for Foxconn, Hospital Israelita Albert Einstein (São Paulo) and ClickBus moved from \"pending\" to \"leaked\" in the Breach House collector's Dec 22 snapshot. For Foxconn, the page lists a 9.5 GB file next to a 12 MB sample (captured Dec 21 09:34 UTC) — 22 days after the Nov 29 claim and past the Dec 19 deadline. WhiteArmor claimed 30,120 files and 205,512 job-applicant records with Chinese national ID numbers, employee identities, supplier rows, factory station-pass records, bidding sessions and vehicle records. Foxconn confirmed on Dec 2 that some servers were compromised and secured/patched, that operations continued normally and that no encryption was found, but it has not verified the group's figures. The Dec 22 snapshot also records Einstein (154 GB) and ClickBus (72 GB) as leaked; both were reported as a joint WhiteArmor post on Dec 21, and Darkeye says the hospital has confirmed data theft but not the figures. \"Leaked\" describes what the collector sees on the operator's site and does not prove the contents; no payment has been confirmed and Foxconn has not issued a new statement. WhiteArmor's site was offline at ransomware.live's Dec 23 07:55 UTC check; RansomLook shows its last post Dec 22 20:19 UTC (JBA Group).",
+          "details": [
+            "The late drop: WhiteArmor's pages for Foxconn, Hospital Israelita Albert Einstein (São Paulo) and ClickBus moved from \"pending\" to \"leaked\" in the Breach House collector's Dec 22 snapshot (Darkeye, Dec 22 14:49 UTC); Foxconn's page lists a 9.5 GB file next to a 12 MB sample (captured Dec 21 09:34 UTC) — 22 days after the Nov 29 claim and past the Dec 19 deadline.",
+            "WhiteArmor's claim: WhiteArmor claimed 30,120 files and 205,512 job-applicant records with Chinese national ID numbers, employee identities, supplier rows, factory station-pass records, bidding sessions and vehicle records.",
+            "Foxconn's confirmation: Foxconn confirmed on Dec 2 that some servers were compromised and secured/patched, that operations continued normally and that no encryption was found; it has not verified the group's figures and has not issued a new statement or confirmed any payment.",
+            "Other pages: The Dec 22 snapshot records Einstein (154 GB) and ClickBus (72 GB) as leaked; both were reported as a joint WhiteArmor post on Dec 21 (02:31 UTC), and Darkeye says the hospital has confirmed data theft but not the figures.",
+            "Status and caveat: \"Leaked\" describes what the collector sees on the operator's site and does not prove the contents; no payment has been confirmed; WhiteArmor's site was offline at ransomware.live's Dec 23 07:55 UTC check; RansomLook shows its last post Dec 22 20:19 UTC (JBA Group).",
+            "Developing: Whether the 9.5 GB is authentic; any Foxconn statement; whether WhiteArmor was paid; the Dec 22 JBA Group claim; status of WhiteArmor's site."
+          ],
+          "links": [
+            {
+              "label": "Darkeye — WhiteArmor leaks: Foxconn, Einstein hospital, ClickBus (Dec 22 14:49 UTC)",
+              "url": "https://darkeye.io/blog/foxconn-einstein-clickbus-whitearmor-leaked"
+            },
+            {
+              "label": "RansomLook — WhiteArmor group page (last post Dec 22 20:19 UTC)",
+              "url": "https://www.ransomlook.io/group/whitearmor"
+            },
+            {
+              "label": "ransomware.live — WhiteArmor group page (as of Dec 23)",
+              "url": "https://www.ransomware.live/group/Whitearmor"
+            },
+            {
+              "label": "Foxconn — Statement on Cyberattack on Certain Group Systems (Dec 2)",
+              "url": "https://www.londonstockexchange.com/en/news/article/HHPD/statement-on-cyberattack-on-certain-group-systems/0fd2-46-22-0b-29-4516a5"
+            },
+            {
+              "label": "BleepingComputer — Foxconn confirms security breach after hackers demand $15 million (Dec 2 19:28 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/foxconn-confirms-security-breach-after-hackers-demand-15-million/"
+            },
+            {
+              "label": "SecurityWeek — Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt (Dec 3 16:51 UTC)",
+              "url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "items": [

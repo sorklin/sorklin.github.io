@@ -21436,6 +21436,13 @@
       "story_links": [
         {
           "feed": "news",
+          "date": "2026-12-23",
+          "url": "https://www.londonstockexchange.com/en/news/article/HHPD/statement-on-cyberattack-on-certain-group-systems/0fd2-46-22-0b-29-4516a5",
+          "title": "WhiteArmor's pages for Foxconn, Hospital Albert Einstein and ClickBus moved to leaked — 22 days after Foxconn's claim",
+          "matched": "Whitearmor"
+        },
+        {
+          "feed": "news",
           "date": "2026-12-21",
           "url": "https://www.ransomware.live/id/Q2xpY2tidXMgJiBIb3NwaXRhbCBBbGJlcnQgRWluc3RlaW5AV2hpdGVhcm1vcg",
           "title": "WhiteArmor posted claimed ClickBus and Hospital Israelita Albert Einstein archives of about 226 GB; no Foxconn drop",
