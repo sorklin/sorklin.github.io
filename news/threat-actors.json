@@ -21436,6 +21436,13 @@
       "story_links": [
         {
           "feed": "news",
+          "date": "2026-12-24",
+          "url": "https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations",
+          "title": "CloudSEK said WhiteArmor launched a \"massive AI attack\" after its research exposed the group; WhiteArmor claims 18 GB",
+          "matched": "Whitearmor"
+        },
+        {
+          "feed": "news",
           "date": "2026-12-23",
           "url": "https://www.londonstockexchange.com/en/news/article/HHPD/statement-on-cyberattack-on-certain-group-systems/0fd2-46-22-0b-29-4516a5",
           "title": "WhiteArmor's pages for Foxconn, Hospital Albert Einstein and ClickBus moved to leaked — 22 days after Foxconn's claim",
@@ -24835,6 +24842,13 @@
         }
       ],
       "story_links": [
+        {
+          "feed": "news",
+          "date": "2026-12-24",
+          "url": "https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/",
+          "title": "n0n named 22 more organizations — Alphabet, DoorDash, Lyft, McKesson, HUMAN Security — after deadlines expired",
+          "matched": "N0n"
+        },
         {
           "feed": "deep-dive",
           "date": "2026-11-27",
@@ -32029,6 +32043,13 @@
         }
       ],
       "story_links": [
+        {
+          "feed": "news",
+          "date": "2026-12-24",
+          "url": "https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/",
+          "title": "n0n named 22 more organizations — Alphabet, DoorDash, Lyft, McKesson, HUMAN Security — after deadlines expired",
+          "matched": "ShinyHunters"
+        },
         {
           "feed": "news",
           "date": "2026-12-18",
