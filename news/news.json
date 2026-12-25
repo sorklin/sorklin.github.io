@@ -1,7 +1,404 @@
 {
   "version": 3,
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "days": [
+    {
+      "date": "2026-12-25",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "72",
+              "name": "Accommodation and Food Services"
+            }
+          ],
+          "title": "KFC Japan: breach at third-party cloud analytics service may have exposed data on up to 17.45 million app members",
+          "tldr": "KFC Japan said a third-party cloud analytics service it uses was breached on Dec 18 and that data for up to about 17.45 million app members — including KFC Card numbers and PINs — may have been exposed, per KFC Japan's release, Asahi and Security Affairs.",
+          "source": "KFC Japan",
+          "url": "https://japan.kfc.co.jp/news_release/8208",
+          "summary": "KFC Japan said a third-party cloud-based data analytics service it uses suffered unauthorized access on Dec 18, and that the intruder performed an unauthorized extraction of customer data, discovered Dec 19. Potentially exposed data for up to about 17.45 million app members includes membership numbers, names (katakana, some kanji), telephone numbers, dates of birth, some email addresses, KFC Card (prepaid card) numbers and PINs, and linked Ponta/V member IDs for some customers. KFC said it does not hold credit-card numbers or app login passwords; employee data may also be affected and is under investigation. It suspended some KFC Card functions because of misuse risk, reported to Japan's Personal Information Protection Commission, blocked the access path, and said app orders, online reservations and Christmas reservation pickup are unaffected. The 17.45 million figure is the population under investigation, not a confirmed number of victims.",
+          "details": [
+            "Incident: KFC Japan said a third-party cloud-based data analytics service it uses suffered unauthorized access on Dec 18; the intruder performed an unauthorized extraction of customer data, discovered Dec 19, and KFC disclosed the incident on Dec 23.",
+            "Potentially exposed data: up to about 17.45 million app members — membership numbers, names (katakana, some kanji), telephone numbers, dates of birth, some email addresses, KFC Card (prepaid card) numbers and PINs, and linked Ponta/V member IDs for some customers.",
+            "Not held: KFC said it does not hold credit-card numbers or app login passwords; employee data may also be affected and is under investigation.",
+            "Response: KFC suspended some KFC Card functions because of misuse risk, reported to Japan's Personal Information Protection Commission, blocked the access path, and said app orders, online reservations and Christmas reservation pickup are unaffected.",
+            "Caveat: the 17.45 million figure is the population under investigation, not a confirmed number of victims.",
+            "Developing: which analytics vendor was breached; confirmed victim count; whether employee data and KFC Card PINs were used; credit-monitoring offer."
+          ],
+          "links": [
+            {
+              "label": "KFC Japan — News release (Dec 23)",
+              "url": "https://japan.kfc.co.jp/news_release/8208"
+            },
+            {
+              "label": "Asahi — (Dec 24 08:16 UTC)",
+              "url": "https://www.asahi.com/articles/ASVDS2PLBVDSOXIE03BM.html"
+            },
+            {
+              "label": "Security Affairs — (Dec 24 17:54 UTC)",
+              "url": "https://securityaffairs.com/206366/uncategorized/kfc-japan-data-breach-may-expose-personal-information-of-17-45-million-users.html"
+            },
+            {
+              "label": "ITmedia — (Dec 23 22:43 UTC)",
+              "url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "22",
+              "name": "Utilities"
+            }
+          ],
+          "title": "Tohoku Electric Power Network: up to 6 million customer records may be exposed after contractor intrusion",
+          "tldr": "Tohoku Electric Power Network said up to 6 million customer records may have been exposed after an intrusion at the Tohoku Electrical Safety Inspection Association, its household electrical-leakage inspection contractor — per the association's notice, NHK and YBC/NNN.",
+          "source": "Tohoku Electrical Safety Inspection Association",
+          "url": "https://www.t-hoan.or.jp/topics/detail.php?id=280",
+          "summary": "The Tohoku Electrical Safety Inspection Association, a contractor that performs household electrical-leakage inspections, detected suspicious communications on some servers around 4:00 AM JST on Dec 20 and isolated them; it found evidence that folders on the server were accessed. Tohoku Electric Power Network, which supplies the association with customer data for those inspections, said up to 6 million records for households in six Tohoku prefectures and Niigata may have been exposed — customer management numbers, names and addresses. About 50,000 records from building/factory safety-management clients may also have been exposed (business names, addresses, phone numbers, representatives' names and, for some, bank account numbers). No actual leak was confirmed at disclosure; the association reported to authorities and Japan's Personal Information Protection Commission and said some customer services were suspended pending safety checks. The 6 million figure is an upper bound on potentially exposed records, not a confirmed victim count, and no payment credentials or electricity-supply disruption were reported.",
+          "details": [
+            "Detection: the Tohoku Electrical Safety Inspection Association detected suspicious communications on some servers around 4:00 AM JST on Dec 20 and isolated them; it found evidence that folders on the server were accessed and disclosed the incident on Dec 23.",
+            "Household customers: Tohoku Electric Power Network said up to 6 million records for households in six Tohoku prefectures and Niigata may have been exposed — customer management numbers, names and addresses.",
+            "Business clients: about 50,000 records from building/factory safety-management clients may also have been exposed — business names, addresses, phone numbers, representatives' names and, for some, bank account numbers.",
+            "Status: no actual leak was confirmed at disclosure; the association reported to authorities and Japan's Personal Information Protection Commission; some customer services were suspended pending safety checks.",
+            "Caveats: the 6 million figure is an upper bound on potentially exposed records, not a confirmed victim count; no payment credentials or electricity-supply disruption were reported.",
+            "Developing: confirmed scope and number of people; whether any data left the association's systems; entry vector; restoration of suspended services."
+          ],
+          "links": [
+            {
+              "label": "Tohoku Electrical Safety Inspection Association — Notice (Dec 23)",
+              "url": "https://www.t-hoan.or.jp/topics/detail.php?id=280"
+            },
+            {
+              "label": "NHK — (Dec 23 11:36 UTC)",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96505"
+            },
+            {
+              "label": "YBC/NNN — (Dec 24 03:25 UTC)",
+              "url": "https://news.ntv.co.jp/n/ybc/category/society/yb5d634a4ad6bd40d89e278eff617c2e0c"
+            },
+            {
+              "label": "Kahoku — (Dec 23 11:30 UTC)",
+              "url": "https://kahoku.news/articles/JY77QGHQB4KHN.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "31-33",
+              "name": "Manufacturing"
+            },
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Fujicco: 2,434,597 customer records leaked after online-shop server intrusion; card data referenced in 150 cases",
+          "tldr": "Fujicco said 2,434,597 customer records were leaked after an intrusion into its online-shop server, and that card data was referenced in 150 cases — the intruder could see it, but Fujicco found no record it was taken — per Fujicco's TDnet disclosure and Nikkei.",
+          "source": "Fujicco",
+          "url": "https://ticker-code.com/disclosure/tdnet/140120261225503636",
+          "summary": "Fujicco, a Tokyo-listed food maker, said its mail-order site's server suffered unauthorized access and its customer database — shared with core business systems, so telephone-order customers are also affected — was operated through a malicious file on Dec 20. It judged 2,434,597 records leaked as of 3:30 PM JST Dec 23: names, addresses, dates of birth, sex, age, phone and fax numbers, email addresses, shipping memos and order dates. The total counts records, not people (duplicates and gift recipients possible), and the number of individuals is still being determined. Separately, 150 cases of credit-card information were confirmed \"referenced\" — the intruder could see the data, but Fujicco found no record it was taken; card numbers were stored encrypted with all but the first four and last two digits masked, and it is checking whether cardholder names and expiry dates were readable. Login IDs and passwords (stored converted, not plaintext) were also in the accessed set; Fujicco warned short/guessable passwords may be derivable. It closed the shop, reported to Japan's privacy regulator on Dec 24, planned a police report, and said no related misuse had been reported as of Dec 24.",
+          "details": [
+            "Timeline: intrusion Dec 20; malicious file found Dec 21; shop closed Dec 22; disclosed Dec 25 (TDnet 07:00 UTC / 2:00 AM ET; Nikkei 08:40 UTC).",
+            "Records: Fujicco judged 2,434,597 records leaked as of 3:30 PM JST Dec 23 — names, addresses, dates of birth, sex, age, phone and fax numbers, email addresses, shipping memos and order dates.",
+            "Count basis: the total counts records, not people (duplicates and gift recipients possible); the number of individuals is still being determined; the customer database is shared with core business systems, so telephone-order customers are also affected.",
+            "Card data: 150 cases of credit-card information were confirmed \"referenced\" — the intruder could see the data, but Fujicco found no record it was taken; card numbers were stored encrypted with all but the first four and last two digits masked, and it is checking whether cardholder names and expiry dates were readable.",
+            "Credentials: login IDs and passwords (stored converted, not plaintext) were in the accessed set; Fujicco warned short/guessable passwords may be derivable.",
+            "Response: closed the shop, reported to Japan's privacy regulator on Dec 24, planned a police report, and said no related misuse had been reported as of Dec 24.",
+            "Developing: cause and entry path; exact number of individuals; whether the 150 card records were viewed or used; resumption of the shop."
+          ],
+          "links": [
+            {
+              "label": "Fujicco — TDnet disclosure (Dec 25 07:00 UTC)",
+              "url": "https://ticker-code.com/disclosure/tdnet/140120261225503636"
+            },
+            {
+              "label": "Nikkei — (Dec 25 08:40 UTC)",
+              "url": "https://www.nikkei.com/article/DGXZQOUF257JQ0V21C26A2000000/"
+            },
+            {
+              "label": "CyberSIXT — (Dec 25 07:27 UTC)",
+              "url": "https://cybersixt.com/originals/fujicco-data-breach"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "NHG Health: cloud CRM access exposed data on about 1.1 million people; minister says AI tools may have been used",
+          "tldr": "NHG Health said unauthorized access to its cloud-hosted CRM may have exposed data on about 1.1 million people in Singapore, including NRIC numbers; Health Minister Ong Ye Kung said the attack may have been opportunistic use of AI tools — per NHG Health and CNA.",
+          "source": "NHG Health",
+          "url": "https://www.nhghealth.com.sg/news/Cybersecurity-Incident-Involving-Customer-Relationship-Management-System",
+          "summary": "NHG Health and Synapxe said they detected unauthorized access to the health group's cloud-hosted customer-relationship-management system on Dec 22 during a cybersecurity threat check, and historical logs showed suspicious access on three occasions in August and September 2026. The activity appeared to involve an application weakness in a vendor service used to support customer-experience surveys and a misused session key. Personal data of about 1.1 million people may have been accessed: names, contact details, NRIC numbers, age and administrative codes for chronic diseases; patient medical records, credit-card and banking details are in separate systems and were not accessed. The account was disabled and surveys taken offline. Health Minister Ong Ye Kung said the CRM's internet-facing feedback-survey app was the entry point and named NTT, Avanade, Microsoft, Sitecore and Vercel among vendors involved; he said there was no evidence yet of data being tampered with, corrupted, downloaded or extracted and no ransom demand, and that the attack \"may have been\" opportunistic use of AI tools. NHG reported to the Cyber Security Agency and PDPC and filed a police report; it said initial checks found no similar CRM breach at SingHealth or NUHS.",
+          "details": [
+            "Detection and timeline: NHG Health and Synapxe detected unauthorized access to the health group's cloud-hosted CRM system on Dec 22 during a cybersecurity threat check; historical logs showed suspicious access on three occasions in August and September 2026; the incident was disclosed Dec 24 (CNA 07:59 UTC, updated Dec 25 06:46 UTC).",
+            "Mechanism: the activity appeared to involve an application weakness in a vendor service used to support customer-experience surveys and a misused session key; the CRM's internet-facing feedback-survey app was the entry point, per Health Minister Ong Ye Kung.",
+            "Potentially exposed data: about 1.1 million people — names, contact details, NRIC numbers, age and administrative codes for chronic diseases; patient medical records, credit-card and banking details are in separate systems and were not accessed.",
+            "Vendors named: NTT, Avanade, Microsoft, Sitecore and Vercel, per the minister.",
+            "Minister's assessment: no evidence yet of data being tampered with, corrupted, downloaded or extracted and no ransom demand; the attack \"may have been\" opportunistic use of AI tools.",
+            "Response: the account was disabled and surveys taken offline; NHG reported to the Cyber Security Agency and PDPC and filed a police report; initial checks found no similar CRM breach at SingHealth or NUHS.",
+            "Developing: confirmed extraction or misuse; exact entry vector; vendor responsibility; notification and credit-monitoring plans."
+          ],
+          "links": [
+            {
+              "label": "NHG Health — Statement (Dec 24)",
+              "url": "https://www.nhghealth.com.sg/news/Cybersecurity-Incident-Involving-Customer-Relationship-Management-System"
+            },
+            {
+              "label": "CNA — (Dec 24 07:59 UTC, updated Dec 25 06:46 UTC)",
+              "url": "https://www.channelnewsasia.com/singapore/nhg-cybersecurity-incident-personal-data-synpaxe-6735791"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Coop and Megaflis told customers that a breach at Yotpo exposed data on about 1 million Coop customers in Norway",
+          "tldr": "Coop and Megaflis told customers that a breach at subcontractor Yotpo exposed data on about 1 million Coop customers in Norway; Coop said passwords, payment-card data and bank information were not affected — per TV2, NRK and Yotpo's notice.",
+          "source": "Yotpo",
+          "url": "https://www.yotpo.com/blog/notice-of-security-incident/",
+          "summary": "Coop confirmed to TV2 that about 1 million customers were affected by a data breach at subcontractor Yotpo, which it uses to collect product reviews on obs.no and obsbygg.no. Potentially exposed data: names, email addresses, order numbers, order dates and purchased-product details; Coop said passwords, payment-card data and bank information were not affected. Megaflis, which uses the same subcontractor, also notified customers: it said Yotpo told it on Dec 10 of a possible breach and that names and email addresses, and possibly order details, were stolen. Yotpo's notice (last updated Dec 14) says a third party obtained unauthorized access to Yotpo data, some customers' store data was included, those customers were notified directly on Dec 12, the access is contained, and access was disabled; it recommends rotating API keys. Norway's data-protection authority said the incident appeared to be part of a larger supply-chain attack, and NRK reported the National Security Authority raised the national cybersecurity threat level and the National Communications Authority increased preparedness over the holidays.",
+          "details": [
+            "Coop: confirmed to TV2 that about 1 million customers were affected by a data breach at subcontractor Yotpo, which it uses to collect product reviews on obs.no and obsbygg.no; Coop notified customers on Dec 23 evening; potentially exposed data includes names, email addresses, order numbers, order dates and purchased-product details.",
+            "Not affected: Coop said passwords, payment-card data and bank information were not affected.",
+            "Megaflis: also uses Yotpo; it said Yotpo told it on Dec 10 of a possible breach and that names and email addresses, and possibly order details, were stolen; it notified customers.",
+            "Yotpo's notice: last updated Dec 14; a third party obtained unauthorized access to Yotpo data, some customers' store data was included, those customers were notified directly on Dec 12, the access is contained and was disabled; it recommends rotating API keys.",
+            "Norway: the data-protection authority said the incident appeared to be part of a larger supply-chain attack; NRK reported the National Security Authority raised the national cybersecurity threat level and the National Communications Authority increased preparedness over the holidays.",
+            "Developing: confirmed customer count; whether other Yotpo merchants disclose; phishing or misuse; Norway's threat-level follow-through."
+          ],
+          "links": [
+            {
+              "label": "TV2 — (Dec 23 22:08 UTC)",
+              "url": "https://www.tv2.no/nyheter/datainnbrudd-hos-coop/19563076/"
+            },
+            {
+              "label": "NRK — (Dec 24 00:32 UTC)",
+              "url": "https://www.nrk.no/artikkel/coop-og-megaflis-ramma-av-datainnbrudd-1536879"
+            },
+            {
+              "label": "Aftenposten — (Dec 24 07:20 UTC)",
+              "url": "https://www.aftenposten.no/norge/i/GPQbW4/1-million-coop-kunder-rammet-av-dataangrep"
+            },
+            {
+              "label": "Yotpo — Notice of security incident (updated Dec 14)",
+              "url": "https://www.yotpo.com/blog/notice-of-security-incident/"
+            },
+            {
+              "label": "AA — (Dec 24 12:01 UTC)",
+              "url": "https://www.aa.com.tr/en/europe/data-breach-hits-1-million-coop-customers-in-norway-amid-rising-cyber-threats/4169626"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Korea Customs Service: AI-linked breach of traveler declaration site may have exposed data on about 860,000 people",
+          "tldr": "The Korea Customs Service said it detected abnormal access on its traveler baggage customs declaration website on Dec 22 that it judged to be hacking using artificial intelligence, and estimated data on about 860,000 people may have been exposed — per Yonhap, Korea Herald and SBS.",
+          "source": "Yonhap",
+          "url": "https://en.yna.co.kr/view/AEN20261225002551320",
+          "summary": "The Korea Customs Service said it detected abnormal access on its online traveler baggage customs declaration website on Dec 22 that it judged to be hacking using artificial intelligence, and immediately blocked it. It estimated the information of about 860,000 people may have been exposed — data accumulated over about five years, since the site was established in 2021: names, dates of birth, the first three digits of passport numbers (the final six of nine were masked), some customs declaration records, number of accompanying family members and whether the person was flight crew. The agency said the exact scale and circumstances remain under investigation and that it has not identified suspects or technical evidence of how AI was used. It held an emergency meeting, formed a response team, sent notifications via KakaoTalk on Dec 25, and requested a joint system inspection with the National Intelligence Service and the Korea Internet and Security Agency. No misuse has been reported.",
+          "details": [
+            "Detection and disclosure: the Korea Customs Service detected abnormal access on its online traveler baggage customs declaration website on Dec 22 and immediately blocked it; it disclosed the incident Dec 25 (Yonhap 06:22 UTC, Korea Herald 06:05 UTC, SBS 06:18 UTC).",
+            "AI assessment: the agency judged the activity to be hacking using artificial intelligence; it said the exact scale and circumstances remain under investigation and that it has not identified suspects or technical evidence of how AI was used.",
+            "Potentially exposed data: about 860,000 people — data accumulated over about five years since the site was established in 2021 — names, dates of birth, the first three digits of passport numbers (the final six of nine were masked), some customs declaration records, number of accompanying family members and whether the person was flight crew.",
+            "Response: it held an emergency meeting, formed a response team, sent notifications via KakaoTalk on Dec 25, and requested a joint system inspection with the National Intelligence Service and the Korea Internet and Security Agency.",
+            "Misuse: no misuse had been reported.",
+            "Developing: confirmed number and data types; whether AI was actually used and by whom; joint inspection findings."
+          ],
+          "links": [
+            {
+              "label": "Yonhap — (Dec 25 06:22 UTC)",
+              "url": "https://en.yna.co.kr/view/AEN20261225002551320"
+            },
+            {
+              "label": "Korea Herald — (Dec 25 06:05 UTC)",
+              "url": "https://www.koreaherald.com/article/10980360"
+            },
+            {
+              "label": "SBS — (Dec 25 06:18 UTC)",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008909799"
+            },
+            {
+              "label": "Seoul Economic Daily — (Dec 25 05:46 UTC)",
+              "url": "https://en.sedaily.com/business/2026/12/25/korea-customs-says-ai-hack-of-traveler-declaration-site-may"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Japan's Digital Agency: Mynaportal breach may have exposed data on 300,000 people, including 9,000 My Number IDs",
+          "tldr": "Japan's Digital Agency said unauthorized access to Mynaportal-related systems may have exposed data on about 300,000 people, including 9,000 My Number IDs, and will keep online application and corporate-incorporation services suspended into January — per the Digital Agency, Asahi and Japan Times.",
+          "source": "Digital Agency",
+          "url": "https://www.digital.go.jp/en/press/20261225_01",
+          "summary": "The Digital Agency said multiple errors were detected on Dec 19 in an application system available from Mynaportal, and investigation revealed unauthorized access; online application services and one-stop services for corporate incorporation that use Mynaportal were suspended the same day. It confirmed a possibility that personal data was leaked from application data for local-government online applications and the corporate-incorporation one-stop service — including data left when applications were interrupted before completion. Potentially exposed: names, addresses, email addresses, phone numbers, dates of birth and sex for about 300,000 people; My Number for about 9,000; bank account numbers entered on application forms for about 11,000 (not deposit amounts). The agency said data as old as about five years may be involved, that no secondary misuse has been confirmed, and that My Number cards and the health-insurance-card function are unaffected. It aims to restore services as early as possible in January, will notify affected people sequentially, and directed users to local-government counters or mail in the meantime. Kyodo noted about 84.7% of Japan's population (~105 million) held My Number cards at end-November.",
+          "details": [
+            "Detection and suspension: the Digital Agency detected multiple errors on Dec 19 in an application system available from Mynaportal; investigation revealed unauthorized access, and online application services and one-stop services for corporate incorporation that use Mynaportal were suspended the same day; the agency disclosed the incident on Dec 25.",
+            "Potentially exposed data: names, addresses, email addresses, phone numbers, dates of birth and sex for about 300,000 people; My Number for about 9,000; bank account numbers entered on application forms for about 11,000 (not deposit amounts).",
+            "Scope details: the agency confirmed a possibility of leakage from application data for local-government online applications and the corporate-incorporation one-stop service, including data left when applications were interrupted before completion; data as old as about five years may be involved.",
+            "Not affected and misuse: My Number cards and the health-insurance-card function are unaffected; no secondary misuse has been confirmed.",
+            "Restoration: the agency aims to restore services as early as possible in January, will notify affected people sequentially, and directed users to local-government counters or mail in the meantime.",
+            "Context: Kyodo noted about 84.7% of Japan's population (~105 million) held My Number cards at end-November.",
+            "Developing: cause and attacker; exact scope; restoration date; whether My Number data can be abused."
+          ],
+          "links": [
+            {
+              "label": "Digital Agency — (Dec 25)",
+              "url": "https://www.digital.go.jp/en/press/20261225_01"
+            },
+            {
+              "label": "Asahi — (Dec 25 04:51 UTC)",
+              "url": "https://www.asahi.com/articles/ASVDT1GWVVDTUSPT00NM.html"
+            },
+            {
+              "label": "Japan Times — (Dec 25 08:48 UTC)",
+              "url": "https://www.japantimes.co.jp/news/2026/12/25/japan/society/mynumber-cyberattack-personal-info/"
+            },
+            {
+              "label": "Kyodo — (Dec 25 11:14 UTC)",
+              "url": "https://english.kyodonews.net/articles/-/95602"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "PaperCut: AI-generated exploit chains used against internet-facing PaperCut NG/MF servers; fixes due Dec 28",
+          "tldr": "PaperCut warned of targeted exploitation of internet-facing PaperCut NG/MF servers through \"complex AI generated multi-step attacks,\" with fixes not due until Dec 28 and no CVE identifiers yet published — per PaperCut's advance notice and BleepingComputer.",
+          "source": "PaperCut",
+          "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/",
+          "summary": "PaperCut published an advance notice that it is aware of targeted exploitation of internet-facing PaperCut NG/MF servers through \"complex AI generated multi-step attacks\" that chain multiple vulnerabilities. Fixes will ship as 26.0.8 and 25.0.15 on Dec 28 at 23:00 UTC (Dec 29 10:00 AEDT); versions 26.0.7 and 25.0.14 are affected, and fixes cannot be backported to version 24 or earlier. PaperCut Hive, Pocket, Mobility Print and Print Deploy are unaffected. No CVE identifiers or technical details were published; PaperCut said it will disclose them with the release and does not know who the attackers are or how many servers were hit. It said Anthropic's security research lab detected problematic activity, used Claude to identify potential exploits and reproduce them in a lab, and reported them under its coordinated-vulnerability-disclosure policy; other external experts also helped. PaperCut called it the second significant AI-assisted attack on its products in recent months and said the timing likely exploits low holiday staffing; the August campaign used CVE-2026-81578 and CVE-2026-82078 and compromised at least 440 instances at 395 organizations in 48 countries, per GreyNoise. The new flaws had no CISA KEV entry as of Dec 24.",
+          "details": [
+            "Notice: published Dec 24 at 4:00 PM AEDT / 05:00 UTC (12:00 AM ET); PaperCut said it is aware of targeted exploitation of internet-facing PaperCut NG/MF servers through \"complex AI generated multi-step attacks\" that chain multiple vulnerabilities.",
+            "Fixes and timeline: fixes will ship as 26.0.8 and 25.0.15 on Dec 28 at 23:00 UTC (Dec 29 10:00 AEDT); versions 26.0.7 and 25.0.14 are affected, and fixes cannot be backported to version 24 or earlier; PaperCut Hive, Pocket, Mobility Print and Print Deploy are unaffected.",
+            "Disclosure status: no CVE identifiers or technical details were published; PaperCut said it will disclose them with the release and does not know who the attackers are or how many servers were hit; the new flaws had no CISA KEV entry as of Dec 24.",
+            "Anthropic's role: Anthropic's security research lab detected problematic activity, used Claude to identify potential exploits and reproduce them in a lab, and reported them under its coordinated-vulnerability-disclosure policy; other external experts also helped.",
+            "Prior campaign: the August campaign used CVE-2026-81578 and CVE-2026-82078 and compromised at least 440 instances at 395 organizations in 48 countries, per GreyNoise; PaperCut called the new activity the second significant AI-assisted attack on its products in recent months and said the timing likely exploits low holiday staffing.",
+            "Developing: CVE identifiers and technical details on Dec 28; whether PaperCut has the exploit chains in hand; victim count; relation to the August campaign; whether a patch is followed by rapid reverse-engineering."
+          ],
+          "links": [
+            {
+              "label": "PaperCut — Advance notice (Dec 24)",
+              "url": "https://www.papercut.com/kb/Main/advance-notice-papercut-ng-mf-security-update-scheduled-for-tuesday-29-december-2026/"
+            },
+            {
+              "label": "BleepingComputer — (Dec 24 13:02 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/"
+            },
+            {
+              "label": "The Hacker News — (Dec 24 16:02 UTC)",
+              "url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html"
+            },
+            {
+              "label": "Tenable — FAQ (Dec 25 04:49 UTC)",
+              "url": "https://www.tenable.com/blog/frequently-asked-questions-about-papercut-ngmf-zero-day-vulnerabilities"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "AdalFlow was compromised on PyPI with nine malicious releases that run a credential stealer on import",
+          "tldr": "StepSecurity found nine backdoored releases of adalflow, versions 1.1.5 through 1.1.13, on PyPI published in under two hours and rigged to run a credential stealer on import; 1.1.4 is the last clean release — per StepSecurity, the AdalFlow GitHub issue and HOL.",
+          "source": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack",
+          "summary": "StepSecurity detected malicious releases of adalflow on PyPI within minutes: nine backdoored versions, 1.1.5 through 1.1.13, published in under two hours, with 1.1.4 as the last clean release. Importing any affected version starts a loader that downloads a second-stage Python payload and executes it in the importing process; the payload collects environment variables, cloud/Git/SSH/package-registry credentials, browser data and crypto wallets, can run commands from the attacker, and installs persistence (Python startup files, cron, and on Linux with root, systemd and PAM hooks) that survives uninstalling the package. The attacker also published attacker-owned adalflow-runtime and adalflow-common packages holding the payloads. None of the nine versions exist in the AdalFlow GitHub repository; they were uploaded directly to PyPI, and how publishing access was obtained is unknown. There is no CVE; PyPI removed adalflow, adalflow-runtime and adalflow-common; affected environments should be treated as compromised and adalflow==1.1.4 pinned.",
+          "details": [
+            "Timeline: malicious versions uploaded Dec 24, 21:48–23:36 UTC (4:48–6:36 PM ET); StepSecurity reported Dec 24; PyPI removed the packages around 00:00 UTC Dec 25 (7:00 PM ET Dec 24).",
+            "Malicious releases: nine backdoored versions, 1.1.5 through 1.1.13, published in under two hours, with 1.1.4 the last clean release.",
+            "Behavior on import: importing any affected version starts a loader that downloads a second-stage Python payload and executes it in the importing process; the payload collects environment variables, cloud/Git/SSH/package-registry credentials, browser data and crypto wallets, can run commands from the attacker, and installs persistence (Python startup files, cron, and on Linux with root, systemd and PAM hooks) that survives uninstalling the package.",
+            "Attacker packages: the attacker also published attacker-owned adalflow-runtime and adalflow-common packages holding the payloads.",
+            "Provenance: none of the nine versions exist in the AdalFlow GitHub repository; they were uploaded directly to PyPI, and how publishing access was obtained is unknown; there is no CVE.",
+            "Response and guidance: PyPI removed adalflow, adalflow-runtime and adalflow-common; affected environments should be treated as compromised and adalflow==1.1.4 pinned.",
+            "Developing: how publish access was obtained; whether any downstream environment was compromised; PyPI/OSV advisories; possible other packages from the same actor."
+          ],
+          "links": [
+            {
+              "label": "StepSecurity — AdalFlow PyPI supply-chain attack (Dec 24, updated Dec 25)",
+              "url": "https://www.stepsecurity.io/blog/adalflow-pypi-supply-chain-attack"
+            },
+            {
+              "label": "GitHub — AdalFlow issue #532 (Dec 24 21:58 UTC)",
+              "url": "https://github.com/SylphAI-Inc/AdalFlow/issues/532"
+            },
+            {
+              "label": "HOL — AdalFlow PyPI compromise (Dec 24 22:38 UTC)",
+              "url": "https://hol.org/blog/adalflow-pypi-compromise"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Adoptium confirmed two bot accounts compromised, exposing CI secrets and letting attackers re-sign a Temurin listing",
+          "tldr": "Adoptium confirmed that two bot accounts, eclipse-temurin-bot and adoptium-bot, pushed 61 commits exposing CI secrets, and that an attacker used the marketplace signing key to re-sign a modified Temurin 17.0.21.1+2 listing for 4 minutes 10 seconds — per StepSecurity, Adoptium and The Hacker News.",
+          "source": "StepSecurity",
+          "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin",
+          "summary": "Two Adoptium bot accounts, eclipse-temurin-bot and adoptium-bot, pushed 61 commits (including reverts) to 11 Adoptium repositories in three hours, from 12:49–16:03 UTC on Dec 24. Workflows printed CI secrets in decimal-encoded form that GitHub's masking missed; targeted secrets included the upload login for Adoptium's apt/yum/apk package repository, the RSA key that signs Adoptium marketplace listings, Docker Hub, three bot tokens, Jenkins, Slack, Codecov, MacStadium Orka/VPN, NVD and Dependency-Track. One workflow on api.adoptium.net's production branch obtained an Azure Contributor identity and printed live Azure tokens; storage accounts and registries were listed, while Key Vault reads and Kubernetes commands were denied. The marketplace signing key was then used to re-sign a modified Temurin 17.0.21.1+2 Linux x64 listing pointing at an outside host for 4 minutes 10 seconds; the listing kept the official SHA-256, so a client checking the checksum would reject a different file. The GPG key that signs Temurin releases is separate, and its compromise was not established. Adoptium said it rotated all affected secrets and took its download API offline as a precaution; there was no restoration timeline at Dec 25. Commit messages referenced an \"authorized pentest\", which Adoptium has not publicly confirmed.",
+          "details": [
+            "Compromise and timeline: two Adoptium bot accounts, eclipse-temurin-bot and adoptium-bot, pushed 61 commits (including reverts) to 11 Adoptium repositories in three hours on Dec 24, 12:49–16:03 UTC (7:49–11:03 AM ET); StepSecurity reported the activity Dec 24, Adoptium confirmed it at 19:10 UTC, and The Hacker News covered it Dec 25 06:09 UTC.",
+            "Secret exposure: workflows printed CI secrets in decimal-encoded form that GitHub's masking missed; targeted secrets included the upload login for Adoptium's apt/yum/apk package repository, the RSA key that signs Adoptium marketplace listings, Docker Hub, three bot tokens, Jenkins, Slack, Codecov, MacStadium Orka/VPN, NVD and Dependency-Track.",
+            "Azure workflow: one workflow on api.adoptium.net's production branch obtained an Azure Contributor identity and printed live Azure tokens; storage accounts and registries were listed, while Key Vault reads and Kubernetes commands were denied.",
+            "Temurin listing: the marketplace signing key was used to re-sign a modified Temurin 17.0.21.1+2 Linux x64 listing pointing at an outside host for 4 minutes 10 seconds; the listing kept the official SHA-256, so a client checking the checksum would reject a different file.",
+            "Signing keys: the GPG key that signs Temurin releases is separate, and its compromise was not established.",
+            "Response: Adoptium said it rotated all affected secrets and took its download API offline as a precaution; there was no restoration timeline at Dec 25.",
+            "Pentest claim: commit messages referenced an \"authorized pentest\", which Adoptium has not publicly confirmed.",
+            "Developing: whether the API served the altered listing; whether the GPG signing key or other secrets were used; restoration of the download API; Adoptium's full review."
+          ],
+          "links": [
+            {
+              "label": "StepSecurity — Adoptium CI compromise (Dec 24)",
+              "url": "https://www.stepsecurity.io/blog/adoptium-ci-compromise-bot-accounts-release-secrets-azure-temurin"
+            },
+            {
+              "label": "The Hacker News — (Dec 25 06:09 UTC)",
+              "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
+            },
+            {
+              "label": "GitHub — Adoptium infrastructure issue #4634 (Dec 24 14:40 UTC)",
+              "url": "https://github.com/adoptium/infrastructure/issues/4634"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-24",
       "items": [
