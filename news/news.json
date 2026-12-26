@@ -1,7 +1,442 @@
 {
   "version": 3,
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "days": [
+    {
+      "date": "2026-12-26",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Nexi: attackers accessed payment data tied to about 42,000 transactions, including card details and some CVVs",
+          "tldr": "Nexi said attackers accessed payment transaction data tied to about 42,000 transactions, including card details and, in a limited number of cases, CVV security codes, after detecting unauthorized access on Dec 10 — per Nexi's statement, Il Sole 24 ORE and Reuters.",
+          "source": "Nexi",
+          "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali",
+          "summary": "Italian payments group Nexi said it detected unauthorized access to one of its systems on Dec 10 and immediately contained it. Its analyses established \"with a high degree of certainty\" that certain payment transaction data had been compromised, including card details; in a limited number of cases the card security code (CVV) was also compromised, and in an even smaller number of cases contact details. In a Dec 25 statement responding to press reports, Nexi put the scope at card data relating to approximately 42,000 transactions — 0.0001% of the roughly 42 billion transactions it processes annually — and said it had informed the payment networks and all affected customers. Nexi said strong payment authentication (smartphone-app notifications and biometrics) means knowledge of the data alone is not sufficient to complete transactions subject to those protocols; it did not say how many cards or customers were involved, which system was breached, how the attackers got in, or who was responsible. It increased anti-fraud checks and notified Italy's data protection authority. Consumer association Adusbef called for full reimbursement of any unauthorized transactions and asked how many cards and customers were affected; DDay noted that PCI DSS forbids retaining CVVs after authorization and that Nexi did not say whether the codes were stored or intercepted.",
+          "details": [
+            "Incident: Nexi detected unauthorized access to one of its systems on Dec 10 and immediately contained it; it first disclosed the incident on Dec 21 and clarified the scope on Dec 25.",
+            "Compromised data: Nexi's analyses established \"with a high degree of certainty\" that certain payment transaction data was compromised, including card details; in a limited number of cases the card security code (CVV) was also compromised, and in an even smaller number of cases contact details.",
+            "Volume: in its Dec 25 statement responding to press reports, Nexi put the scope at card data relating to approximately 42,000 transactions — 0.0001% of the roughly 42 billion transactions it processes annually — and said it had informed the payment networks and all affected customers.",
+            "Authentication: Nexi said strong payment authentication (smartphone-app notifications and biometrics) means knowledge of the data alone is not sufficient to complete transactions subject to those protocols.",
+            "Unknowns: Nexi did not say how many cards or customers were involved, which system was breached, how the attackers got in, or who was responsible.",
+            "Response: Nexi increased anti-fraud checks and notified Italy's data protection authority.",
+            "Consumer reaction: consumer association Adusbef called for full reimbursement of any unauthorized transactions and asked how many cards and customers were affected; DDay noted that PCI DSS forbids retaining CVVs after authorization and that Nexi did not say whether the codes were stored or intercepted.",
+            "Developing: number of cards and customers; intrusion vector; whether CVVs were stored or intercepted; card-reissuance and reimbursement decisions."
+          ],
+          "links": [
+            {
+              "label": "Nexi — Notice (Dec 21, Italian)",
+              "url": "https://www.nexi.it/it/news/2026/dicembre/informativa-protezione-dati-personali"
+            },
+            {
+              "label": "Il Sole 24 ORE — (Dec 25 12:53 UTC)",
+              "url": "https://en.ilsole24ore.com/art/nexi-has-detected-unauthorised-access-to-one-of-our-systems-AJO0GvwC"
+            },
+            {
+              "label": "Reuters via Investing.com — (Dec 25 16:34 UTC)",
+              "url": "https://www.investing.com/news/stock-market-news/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says-5104107"
+            },
+            {
+              "label": "ANSA — (Dec 25 17:19 UTC)",
+              "url": "https://www.ansa.it/lombardia/notizie/2026/12/25/nexi-lincidente-informatico-ha-coinvolto-solo-42-mila-transazioni_ed88d19d-99bf-4341-8c9d-b7004c774f00.html"
+            },
+            {
+              "label": "Security Affairs — (Dec 25 17:35 UTC)",
+              "url": "https://securityaffairs.com/206405/data-breach/nexi-confirms-data-breach-involving-payment-card-details-and-some-cvvs.html"
+            },
+            {
+              "label": "DDay — (Dec 26 08:36 UTC)",
+              "url": "https://www.dday.it/redazione/60023/attacco-a-nexi-rubati-i-dati-delle-carte-di-circa-42-mila-transazioni-e-anche-alcuni-cvv"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "22",
+              "name": "Utilities"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Tokyo Gas Facility Service: ransomware attack on MIT System Research Institute cloud may expose about 655,000 records",
+          "tldr": "Tokyo Gas Facility Service said a ransomware attack on a cloud service from MIT System Research Institute may have exposed about 655,000 personal-information records, while Tokyo Gas Network separately said about 4,000 records may have leaked — per the two companies' notices, Yomiuri and NHK.",
+          "source": "Tokyo Gas Facility Service",
+          "url": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf",
+          "summary": "Tokyo Gas Facility Service (TGFS), a Tokyo Gas subsidiary, said part of the servers of a cloud service it uses for telephone call-handling and related work — provided by MIT System Research Institute — was accessed without authorization in a ransomware attack by a third party. TGFS said a system failure occurred at about 23:00 JST on Dec 12, and MIT reported on Dec 13 that the system might have been hit by ransomware; a later MIT investigation found that personal information TGFS handles on the service may have leaked. Potential exposure: about 650,000 customer records provided by companies that outsource work to TGFS (names, addresses, telephone numbers, customer numbers; Yomiuri reports these are LP gas suppliers' customers) and about 5,000 employee records of those companies (company name, name, phone, email) — about 655,000 records in total, not counting email send/receive histories, which are still being checked. TGFS said the two counted groups do not include bank-account or credit-card information, that no misuse or secondary harm had been confirmed, and that it reported to Japan's Personal Information Protection Commission. Tokyo Gas Network separately said about 4,000 records of employees of infrastructure operators using its automatic meter-reading/central-monitoring service may have leaked (company, name, phone, email), and that about 53,000 inquiry/email-history entries may contain personal information still being assessed; it said household city-gas contract data is not stored in the service and gas supply and safety operations were unaffected. MIT said server connection information and similar data on web servers used for individual customers may have leaked and that it is contacting customers individually. The 655,000 and 4,000 figures may overlap and must not be added; the figures are records, not people, and the leak is \"may have\" rather than confirmed.",
+          "details": [
+            "Timeline: TGFS said a system failure occurred at about 23:00 JST on Dec 12; MIT reported on Dec 13 that the system might have been hit by ransomware; TGFS disclosed the incident on Dec 25 (Yomiuri 07:19 UTC, NHK 11:02 UTC, Nikkei 13:33 UTC; Tokyo Gas Network notice Dec 25).",
+            "Incident: part of the servers of a cloud service TGFS uses for telephone call-handling and related work — provided by MIT System Research Institute — was accessed without authorization in a ransomware attack by a third party; a later MIT investigation found that personal information TGFS handles on the service may have leaked.",
+            "Potentially exposed: about 650,000 customer records provided by companies that outsource work to TGFS (names, addresses, telephone numbers, customer numbers; Yomiuri reports these are LP gas suppliers' customers) and about 5,000 employee records of those companies (company name, name, phone, email) — about 655,000 records in total, not counting email send/receive histories, which are still being checked.",
+            "What is not included and misuse: TGFS said the two counted groups do not include bank-account or credit-card information, no misuse or secondary harm had been confirmed, and it reported to Japan's Personal Information Protection Commission.",
+            "Tokyo Gas Network: separately said about 4,000 records of employees of infrastructure operators using its automatic meter-reading/central-monitoring service may have leaked (company, name, phone, email), and that about 53,000 inquiry/email-history entries may contain personal information still being assessed; it said household city-gas contract data is not stored in the service and gas supply and safety operations were unaffected.",
+            "MIT: said server connection information and similar data on web servers used for individual customers may have leaked and that it is contacting customers individually.",
+            "Caveats: the 655,000 and 4,000 figures may overlap and must not be added; the figures are records, not people; the leak is \"may have\" rather than confirmed.",
+            "Developing: how the attackers got into MIT's cloud; identity and ransom; whether data was actually copied; the scope of the email histories; which client companies are affected; whether other MIT customers disclose."
+          ],
+          "links": [
+            {
+              "label": "Tokyo Gas Facility Service — Notice (Dec 25, Japanese)",
+              "url": "https://www.tgfs.co.jp/assets/images/news/20261225.pdf"
+            },
+            {
+              "label": "Tokyo Gas Network — Notice (Dec 25, Japanese)",
+              "url": "https://www.tokyo-gas.co.jp/network/news/press/20261225-02.html"
+            },
+            {
+              "label": "Yomiuri — (Dec 25 07:19 UTC)",
+              "url": "https://www.yomiuri.co.jp/economy/20261225-GYT1T00202/"
+            },
+            {
+              "label": "NHK — (Dec 25 11:02 UTC)",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261225de97845"
+            },
+            {
+              "label": "Nikkei — (Dec 25 13:33 UTC)",
+              "url": "https://www.nikkei.com/article/DGXZQOUC25BLX0V21C26A2000000/"
+            },
+            {
+              "label": "ForeThreat — (Dec 26 11:17 UTC)",
+              "url": "https://forethreat.com/news/tokyo-gas-facility-service-mit-cloud-ransomware-personal-information-dec-2026/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Serrala: intruders accessed payment confirmations for about 350,000 Achmea, Menzis and Dela customers",
+          "tldr": "Dutch insurers Achmea, Menzis and Dela said IT supplier Serrala told them intruders accessed payment confirmations for about 350,000 customers after unauthorized access in the night of Dec 23 — per Achmea's statement, NOS and Tweakers.",
+          "source": "Achmea",
+          "url": "https://news.achmea.nl/achmea-asks-group-of-customers-to-be-extra-alert-against-phishing/",
+          "summary": "Dutch insurers said IT supplier Serrala, which sends payment requests and payment confirmations for them, told them that unauthorized persons gained access to its system during the night of Dec 23 and could view payment confirmations. Achmea said approximately 198,000 customers may be affected across Zilveren Kruis (~87,000), Centraal Beheer (~48,000), FBTO (~44,000), De Friesland (~9,000) and De Christelijke Zorgverzekeraar (~1,600) — the brand figures sum to about 189,600, and Achmea did not explain the gap to its total; Menzis said possibly 115,000 of its nearly 1.9 million customers; funeral insurer Dela said about 35,000–37,000 customers. NOS put the total at about 350,000 insured people. The data may include email address, amount paid, payment reference, policy/relation number and payment description; Serrala and Menzis said there were no indications bank-account numbers, credit-card data or medical data were viewed, and Menzis said there was no sign payments were altered. Only customers who pay their premium via an emailed payment link and receive a confirmation were affected, not those on direct debit. Achmea emailed almost all affected customers on the evening of Dec 24; the insurers warned customers to be alert for phishing using real amounts, references and policy numbers. Serrala said the flaw was closed shortly after the incident; Dela reported the breach to the Dutch data protection authority. No attacker was named.",
+          "details": [
+            "Timeline: unauthorized access in the night of Dec 23; Achmea, Menzis and Dela disclosed on Dec 25 (Achmea statement 12:00 UTC, Omroep Brabant 11:41 UTC, Tweakers 12:11 UTC, NOS 14:47 UTC; Dela notice).",
+            "Mechanism: IT supplier Serrala, which sends payment requests and payment confirmations for them, told the insurers that unauthorized persons gained access to its system during the night of Dec 23 and could view payment confirmations.",
+            "Achmea: approximately 198,000 customers may be affected across Zilveren Kruis (~87,000), Centraal Beheer (~48,000), FBTO (~44,000), De Friesland (~9,000) and De Christelijke Zorgverzekeraar (~1,600); the brand figures sum to about 189,600, and Achmea did not explain the gap to its total.",
+            "Menzis: possibly 115,000 of its nearly 1.9 million customers.",
+            "Dela: about 35,000–37,000 customers; NOS put the total at about 350,000 insured people.",
+            "Potentially exposed data: email address, amount paid, payment reference, policy/relation number and payment description; Serrala and Menzis said there were no indications bank-account numbers, credit-card data or medical data were viewed, and Menzis said there was no sign payments were altered.",
+            "Who is affected: only customers who pay their premium via an emailed payment link and receive a confirmation, not those on direct debit.",
+            "Response: Achmea emailed almost all affected customers on the evening of Dec 24; the insurers warned customers to be alert for phishing using real amounts, references and policy numbers; Serrala said the flaw was closed shortly after the incident; Dela reported the breach to the Dutch data protection authority.",
+            "Attribution: no attacker was named.",
+            "Developing: Serrala's own forensic statement; exact total and overlap; how access was obtained and how long it lasted; whether confirmations were copied; other Serrala customers."
+          ],
+          "links": [
+            {
+              "label": "Achmea — Statement (Dec 25 12:00 UTC)",
+              "url": "https://news.achmea.nl/achmea-asks-group-of-customers-to-be-extra-alert-against-phishing/"
+            },
+            {
+              "label": "NOS — (Dec 25 14:47 UTC)",
+              "url": "https://nos.nl/artikel/2645329-opnieuw-gegevens-buitgemaakt-nu-bij-verzekeraars-als-achmea-en-menzis"
+            },
+            {
+              "label": "Tweakers — (Dec 25 12:11 UTC)",
+              "url": "https://tweakers.net/nieuws/255942/datalek-bij-leverancier-raakt-198000-achmea-en-115000-menzis-klanten.html"
+            },
+            {
+              "label": "Dela — Notice (Dec 25)",
+              "url": "https://www.dela.nl/over-dela/nieuws-en-media/25122026-datalek-bij-leverancier-dela"
+            },
+            {
+              "label": "Omroep Brabant — (Dec 25 11:41 UTC)",
+              "url": "https://www.omroepbrabant.nl/nieuws/6040944/datalek-bij-uitvaartverzekeraar-dela-gegevens-35000-klanten-gestolen"
+            },
+            {
+              "label": "CyberSIXT — (Dec 25 12:27 UTC)",
+              "url": "https://cybersixt.com/originals/serrala-data-breach"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "France suspended amendes.gouv.fr payment after Angel_Batista claimed a 2.7 million notice leak",
+          "tldr": "France's Interior Ministry suspended amendes.gouv.fr online payment on Dec 24 as a precaution after a hacker calling themselves Angel_Batista posted files on a cybercrime forum claiming a 2.7 million notice leak; Paris prosecutors said ANSSI confirmed the compromise and opened an investigation — per RFI, Le Parisien and FrenchBreaches.",
+          "source": "FrenchBreaches",
+          "url": "https://frenchbreaches.com/blog/piratage-antai-amendes-gouv-fuite-donnees-bancaires",
+          "summary": "France's Interior Ministry suspended the online payment service of amendes.gouv.fr on Dec 24 \"as a precaution\" after a user calling themselves Angel_Batista posted files on a cybercrime forum claiming to be data from the ANTAI portal; the site was still showing a maintenance message on the morning of Dec 26. FrenchBreaches, which analysed the 6.31 GB archive, reported 7,000,240 raw lines, 2,731,067 distinct fine references, 1,126,119 records containing partially masked bank-card numbers (with expiry dates and card types; no complete card number found) and 1,036,215 records with payment history, covering offences dated Mar 15, 2005 to Dec 19, 2026. The files include fine references, offence and notice dates, amounts, payment statuses and histories, and masked card data, but no names, postal addresses, telephone numbers or full card numbers in the examined fields; the hacker's claim of access to billions of lines was not corroborated. The ministry said the data sits with ANTAI's télépaiement contractor, not on ANTAI's own site; the available evidence does not establish unauthorized access to ANTAI's information system, and it said \"no personal data is concerned\" — a claim the masked card records make contested. A complaint was to be filed. Paris prosecutors said ANSSI had confirmed the compromise and opened a preliminary investigation on Dec 24 for unauthorized access to an automated data-processing system, assigned to the cybercrime unit. FrenchBreaches' procurement review points to Magellan Strategic Solutions & Services France (formerly Worldline France SAS) as a possible télépaiement provider, with Nepting and Worldline e-Commerce Solutions France listed as subcontractors; there is no official confirmation and no established link to the incident. Payment deadlines were not extended; alternatives include cheque, the telephone service at 0806 20 30 40, tobacconists (minor/forfaitaire fines up to €300, no already-majorated fines) and authorised FDJ terminals.",
+          "details": [
+            "Trigger: France's Interior Ministry suspended the online payment service of amendes.gouv.fr on Dec 24 \"as a precaution\" after a user calling themselves Angel_Batista posted files on a cybercrime forum claiming to be data from the ANTAI portal; the site was still showing a maintenance message on the morning of Dec 26.",
+            "Archive analysis: FrenchBreaches, which analysed the 6.31 GB archive, reported 7,000,240 raw lines, 2,731,067 distinct fine references, 1,126,119 records containing partially masked bank-card numbers (with expiry dates and card types; no complete card number found) and 1,036,215 records with payment history, covering offences dated Mar 15, 2005 to Dec 19, 2026.",
+            "Data present: fine references, offence and notice dates, amounts, payment statuses and histories, and masked card data — but no names, postal addresses, telephone numbers or full card numbers in the examined fields; the hacker's claim of access to billions of lines was not corroborated.",
+            "Ministry and ANTAI position: the ministry said the data sits with ANTAI's télépaiement contractor, not on ANTAI's own site; the available evidence does not establish unauthorized access to ANTAI's information system, and it said \"no personal data is concerned\" — a claim the masked card records make contested; a complaint was to be filed.",
+            "Prosecutors: Paris prosecutors said ANSSI had confirmed the compromise and opened a preliminary investigation on Dec 24 for unauthorized access to an automated data-processing system, assigned to the cybercrime unit.",
+            "Contractor: FrenchBreaches' procurement review points to Magellan Strategic Solutions & Services France (formerly Worldline France SAS) as a possible télépaiement provider, with Nepting and Worldline e-Commerce Solutions France listed as subcontractors; there is no official confirmation and no established link to the incident.",
+            "Payment deadlines: not extended; alternatives include cheque, the telephone service at 0806 20 30 40, tobacconists (minor/forfaitaire fines up to €300, no already-majorated fines) and authorised FDJ terminals.",
+            "Developing: identity of the contractor; whether ANTAI's own system was breached; authenticity and currency of the dump; portal reopening date; any relief on payment deadlines."
+          ],
+          "links": [
+            {
+              "label": "RFI — (Dec 25 16:53 UTC)",
+              "url": "https://www.rfi.fr/en/france/20261225-france-suspends-fines-payment-site-after-hackers-leak-millions-of-records"
+            },
+            {
+              "label": "FrenchBreaches — Analysis (Dec 24, French)",
+              "url": "https://frenchbreaches.com/blog/piratage-antai-amendes-gouv-fuite-donnees-bancaires"
+            },
+            {
+              "label": "FrenchBreaches — Update (Dec 25, French)",
+              "url": "https://frenchbreaches.com/blog/piratage-antai-confirmation-anssi-enquete-judiciaire"
+            },
+            {
+              "label": "franceinfo — (Dec 25 15:00 UTC)",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/cyberattaque-le-site-des-amendes-a-l-arret_8344364.html"
+            },
+            {
+              "label": "Le Parisien — (Dec 25 17:09 UTC)",
+              "url": "https://www.leparisien.fr/economie/amendesgouvfr-le-site-de-telepaiement-suspendu-apres-une-suspicion-de-cyberattaque-comment-regler-ses-contraventions-25-12-2026-HWYJUM2E7JC7FNK6O5LEHF7NPU.php"
+            },
+            {
+              "label": "Numerama — (Dec 26 07:58 UTC)",
+              "url": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "France's Interior Ministry shut down Hesperis staff-email system after ANSSI flagged malicious connections",
+          "tldr": "France's Interior Ministry said ANSSI flagged \"suspicious malicious connections\" to Hesperis, its staff-email and mobile-phone management system, and shut it down; fewer than 20 of about 15,000 accounts were affected, and the DGSI is investigating possible foreign-state involvement — per the ministry, Le Monde and RFI.",
+          "source": "Le Monde",
+          "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html",
+          "summary": "The French Interior Ministry announced on Dec 24 that ANSSI had alerted it to \"suspicious malicious connections\" to Hesperis, the system that manages the ministry's professional mobile phones and gives administrative staff access to their mailboxes. The ministry said fewer than 20 accounts out of about 15,000 had been affected so far; most of the devices are assigned to administrative staff, and police and gendarmerie operational equipment is not affected. It said Hesperis does not give access to any ministry files, shut the system down as a precaution, renewed the security certificates of the affected accounts, and informed the CNIL and other ministries. The Paris prosecutor's cybercrime section assigned the DGSI to investigate organized attacks on an automated data-processing system \"committed with the aim of serving the interests of a foreign power\" and breach of the secrecy of electronic correspondence; no country was named. Le Monde reported that prosecutors and ANSSI suspect a hacker group acted on behalf of a foreign state; the origin and exact scale are under analysis, and it is not established whether messages were read or copied. The ministry also noted a previous, separate Dec 2025 intrusion into its mail servers.",
+          "details": [
+            "Disclosure: the Interior Ministry announced on Dec 24 that ANSSI had alerted it to \"suspicious malicious connections\" to Hesperis, the system that manages the ministry's professional mobile phones and gives administrative staff access to their mailboxes (France24 11:57 UTC, Le Monde 18:58 UTC, RFI 22:37 UTC; Dec 25 coverage Clubic 09:05 UTC, CNEWS 10:24 UTC, The Next Web 18:28 UTC).",
+            "Scope: fewer than 20 accounts out of about 15,000 had been affected so far; most of the devices are assigned to administrative staff; police and gendarmerie operational equipment is not affected.",
+            "System and response: Hesperis does not give access to any ministry files; the ministry shut the system down as a precaution, renewed the security certificates of the affected accounts, and informed the CNIL and other ministries.",
+            "Investigation: the Paris prosecutor's cybercrime section assigned the DGSI to investigate organized attacks on an automated data-processing system \"committed with the aim of serving the interests of a foreign power\" and breach of the secrecy of electronic correspondence; no country was named.",
+            "Le Monde's account: prosecutors and ANSSI suspect a hacker group acted on behalf of a foreign state; the origin and exact scale are under analysis, and it is not established whether messages were read or copied.",
+            "Prior incident: the ministry noted a previous, separate Dec 2025 intrusion into its mail servers.",
+            "Developing: attribution and suspected foreign power; whether any mailbox content was accessed or exfiltrated; initial access vector; restoration of Hesperis."
+          ],
+          "links": [
+            {
+              "label": "Le Monde — (Dec 24 18:58 UTC, French)",
+              "url": "https://www.lemonde.fr/pixels/article/2026/12/24/le-ministere-de-l-interieur-vise-par-deux-piratages-dont-un-effectue-dans-le-but-de-servir-les-interets-d-une-puissance-etrangere_6825123_4408996.html"
+            },
+            {
+              "label": "RFI — (Dec 24 22:37 UTC, French)",
+              "url": "https://www.rfi.fr/fr/france/20261224-france-un-syst%C3%A8me-de-messagerie-du-minist%C3%A8re-de-l-int%C3%A9rieur-vis%C3%A9-par-une-cyberattaque"
+            },
+            {
+              "label": "France24 — (Dec 24 11:57 UTC, French)",
+              "url": "https://www.france24.com/fr/info-en-continu/20261224-un-syst%C3%A8me-d-information-du-minist%C3%A8re-de-l-int%C3%A9rieur-cibl%C3%A9-par-des-activit%C3%A9s-malveillantes"
+            },
+            {
+              "label": "CNEWS — (Dec 25 10:24 UTC, French)",
+              "url": "https://www.cnews.fr/france/2026-12-25/cyberattaques-un-systeme-dinformation-du-ministere-de-linterieur-cible-par-des"
+            },
+            {
+              "label": "Clubic — (Dec 25 09:05 UTC, French)",
+              "url": "https://www.clubic.com/actualite-645754-ministere-interieur-hesperis-cyberattaque-emails-telephones-agents-dgsi.html"
+            },
+            {
+              "label": "The Next Web — (Dec 25 18:28 UTC)",
+              "url": "https://thenextweb.com/news/french-interior-ministry-hack-hesperis-dgsi-foreign-power"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Frappe Cloud: about 50 sites targeted by password guessing; intrusion linked to AI agents using an ARTEX-like tool",
+          "tldr": "Frappe Cloud said about 50 customer sites were targeted by password guessing on Dec 24 with one confirmed compromise, as it restored dashboard access and again said the intrusion \"appears to have been driven by AI agents using a tool similar to ARTEX\" — per Frappe Cloud's incident page and Oware Labs.",
+          "source": "Frappe Cloud",
+          "url": "https://docs.frappe.io/cloud/security-incident-2026-12-23",
+          "summary": "Frappe Cloud's incident page added two Dec 26 updates. It said most dashboard functionality had been restored, SSH access, direct database connections and certain deletion operations remain restricted for up to a week, and database access through ProxySQL had been restored after it removed all existing database users (some legitimate IPs may have been blocked in the process). It also disclosed that about 50 customer sites were targeted on Dec 24 by attempts to guess weak or reused passwords, with one confirmed successful compromise; these attempts are independent of the software vulnerabilities Frappe fixed, and it told all customers to change user login passwords immediately even if they had already rotated credentials. In its Dec 25 update, Frappe said the intrusion was highly automated and \"appears to have been driven by AI agents using a tool similar to ARTEX,\" that the identity of the attacker remains unknown, and that the primary objective appears to have been obtaining API keys for AI providers, particularly OpenAI and Anthropic. It said it had no indication that customer business data was the primary target, that fewer than 10 sites showed additional activity (unauthorized logins, creation of API keys, Server Scripts), and that further attempts against Frappe internal sites on Dec 24 produced no successful logins. A detailed incident report is still underway; all customers are told to treat their sites as affected, rotate third-party credentials and change site encryption keys and user passwords.",
+          "details": [
+            "Incident-page updates: Frappe Cloud added two Dec 26 updates: most dashboard functionality had been restored (dashboard access restored 04:00 IST / 22:30 UTC Dec 25), while SSH access, direct database connections and certain deletion operations remain restricted for up to a week; database access through ProxySQL had been restored after it removed all existing database users (some legitimate IPs may have been blocked in the process).",
+            "Password guessing: Frappe disclosed that about 50 customer sites were targeted on Dec 24 by attempts to guess weak or reused passwords, with one confirmed successful compromise; these attempts are independent of the software vulnerabilities Frappe fixed, and it told all customers to change user login passwords immediately even if they had already rotated credentials.",
+            "AI-agent assessment: in its Dec 25 update, Frappe said the intrusion was highly automated and \"appears to have been driven by AI agents using a tool similar to ARTEX,\" that the identity of the attacker remains unknown, and that the primary objective appears to have been obtaining API keys for AI providers, particularly OpenAI and Anthropic.",
+            "Impact: Frappe said it had no indication that customer business data was the primary target, that fewer than 10 sites showed additional activity (unauthorized logins, creation of API keys, Server Scripts), and that further attempts against Frappe internal sites on Dec 24 produced no successful logins.",
+            "Guidance: a detailed incident report is still underway; all customers are told to treat their sites as affected, rotate third-party credentials and change site encryption keys and user passwords.",
+            "Developing: final detailed incident report; total affected sites; whether stolen AI-provider keys were used or billed; source of the password-guessing compromise; restoration of SSH/direct database access."
+          ],
+          "links": [
+            {
+              "label": "Frappe Cloud — Security incident page (updated Dec 26)",
+              "url": "https://docs.frappe.io/cloud/security-incident-2026-12-23"
+            },
+            {
+              "label": "Frappe forum — (Dec 24–26)",
+              "url": "https://discuss.frappe.io/t/frappe-cloud-compromised/166534"
+            },
+            {
+              "label": "Oware Labs — (Dec 24)",
+              "url": "https://oware.ai/labs/frappe-cloud-provider-credential-revocation/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "2nd RETAILING: 2nd STREET shop breach exposed card numbers and security codes for 54,059 orders",
+          "tldr": "2nd RETAILING said a breach of the 2nd STREET online shop exposed full credit-card numbers and security codes for 54,059 orders, after card data was kept in system logs for six months — per the company's notice and Nikkei.",
+          "source": "2nd RETAILING",
+          "url": "https://japanir.jp/wp-content/uploads/2026/12/2681-20261225-01.pdf",
+          "summary": "2nd RETAILING (formerly GEO Holdings), which operates the 2nd STREET resale chain, said it confirmed unauthorized access to the 2nd STREET official website around 08:00 on Dec 21 and suspended related apps and web services from 09:10. It concluded that credit-card and personal information entered at the 2nd STREET e-commerce checkout between June 22 00:00 and Dec 21 09:10 JST had been sent outside by a third party's unauthorized data-extraction operation. As of 10:00 JST Dec 25 it counted 54,059 affected records; the data includes full credit-card numbers, cardholder names, expiry dates and security codes, plus email addresses, delivery names, postal codes, addresses and telephone numbers. The company said the count is records, not unique people, and that no card leak had been confirmed at its physical stores or at services other than 2nd STREET. It acknowledged that check-out data, including card information, had been recorded in system logs for six months, despite its stated non-retention policy and masking of GEO ID member data, and called the handling improper. Related group apps and websites (2nd STREET, GEO, GEO Mobile, 2nd STORAGE and others) remain suspended with no resumption date; it asked affected cardholders to replace their cards at the company's expense, planned goodwill payments, notified police and engaged outside specialists.",
+          "details": [
+            "Timeline: 2nd RETAILING confirmed unauthorized access to the 2nd STREET official website around 08:00 JST on Dec 21 and suspended related apps and web services from 09:10 JST; it disclosed the incident on Dec 25 (Japan IR 02:33 UTC, Nikkei 03:25 UTC, Tokyo Brief 11:09 UTC, ITmedia 12:13 UTC).",
+            "Scope: credit-card and personal information entered at the 2nd STREET e-commerce checkout between June 22 00:00 and Dec 21 09:10 JST had been sent outside by a third party's unauthorized data-extraction operation; as of 10:00 JST Dec 25 it counted 54,059 affected records.",
+            "Data: full credit-card numbers, cardholder names, expiry dates and security codes, plus email addresses, delivery names, postal codes, addresses and telephone numbers.",
+            "Count basis and limits: the count is records, not unique people; no card leak had been confirmed at its physical stores or at services other than 2nd STREET.",
+            "Logging failure: 2nd RETAILING acknowledged that check-out data, including card information, had been recorded in system logs for six months, despite its stated non-retention policy and masking of GEO ID member data, and called the handling improper.",
+            "Response: related group apps and websites (2nd STREET, GEO, GEO Mobile, 2nd STORAGE and others) remain suspended with no resumption date; it asked affected cardholders to replace their cards at the company's expense, planned goodwill payments, notified police and engaged outside specialists.",
+            "Developing: how the intruder got in and how long the access lasted; whether any card data was misused; when suspended services resume."
+          ],
+          "links": [
+            {
+              "label": "2nd RETAILING — Notice (Dec 25, Japanese PDF)",
+              "url": "https://japanir.jp/wp-content/uploads/2026/12/2681-20261225-01.pdf"
+            },
+            {
+              "label": "Nikkei — (Dec 25 03:25 UTC)",
+              "url": "https://www.nikkei.com/article/DGXZQOUC252FM0V21C26A2000000/"
+            },
+            {
+              "label": "ITmedia — (Dec 25 12:13 UTC)",
+              "url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news105.html"
+            },
+            {
+              "label": "Tokyo Brief — (Dec 25 11:09 UTC)",
+              "url": "https://tokyobrief.com/articles/2nd-street-web-shop-card-data-leak"
+            },
+            {
+              "label": "IPCRIME — (Dec 25 07:54 UTC)",
+              "url": "https://www.ipcrime.com/2026/12/25/2nd-street-online-checkout-card-data-six-month-logs/"
+            },
+            {
+              "label": "Reputation Insider — (Dec 25 19:30 UTC)",
+              "url": "https://www.reputation-insider.com/2nd-street-confirms-leakage-of-54-059-online-customer-records-and-will-cover-card-replacement-fees/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Japan Post Bank: Yucho International Remittance breach leaked data on 379 senders and 360 recipients",
+          "tldr": "Japan Post Bank said unauthorized access to its Yucho International Remittance website leaked data on 379 senders and 360 recipients, with about 45,000 registered users potentially affected; the service remains suspended — per the bank's notice, Sankei and FNN.",
+          "source": "Japan Post Bank",
+          "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html",
+          "summary": "Japan Post Bank said a third party gained unauthorized access to the system behind \"Yucho International Remittance,\" its online service for applying to send money abroad. The access occurred on Dec 20–21 and was discovered on Dec 24; the bank then cut the system's external communications and suspended the website, which remained unavailable with no restart date. It said leakage had been confirmed for 379 senders and 360 recipients, while about 45,000 customers were registered on the website and recipients were still being investigated. Potentially exposed data for senders includes romanized names, addresses, account numbers and telephone numbers; for recipients, romanized names, addresses, receiving banks, remittance details and account numbers. The bank said no leak of account balances, PINs or service passwords had been confirmed, and that no fraudulent international remittances from customer accounts or effects on other services had been confirmed; the service requires authentication through the Yucho authentication app or passbook app. Confirmed-affected customers will be contacted individually by post; the bank reported to the authorities, consulted police and warned about phishing that impersonates it.",
+          "details": [
+            "Timeline: unauthorized access on Dec 20–21; discovered Dec 24; disclosed Dec 25 (Japan Post Bank notice; Sankei 14:19 UTC, Yomiuri 15:17 UTC, FNN 22:50 UTC).",
+            "Service: a third party gained unauthorized access to the system behind \"Yucho International Remittance,\" its online service for applying to send money abroad; the bank cut the system's external communications and suspended the website, which remained unavailable with no restart date.",
+            "Scope: leakage had been confirmed for 379 senders and 360 recipients, while about 45,000 customers were registered on the website and recipients were still being investigated.",
+            "Potentially exposed data: for senders — romanized names, addresses, account numbers and telephone numbers; for recipients — romanized names, addresses, receiving banks, remittance details and account numbers.",
+            "Not confirmed: no leak of account balances, PINs or service passwords had been confirmed; no fraudulent international remittances from customer accounts or effects on other services had been confirmed; the service requires authentication through the Yucho authentication app or passbook app.",
+            "Response: confirmed-affected customers will be contacted individually by post; the bank reported to the authorities, consulted police and warned about phishing that impersonates it.",
+            "Developing: cause and full scope; whether the recipient-side count grows; restart date; whether any data was misused."
+          ],
+          "links": [
+            {
+              "label": "Japan Post Bank — Notice (Dec 25, Japanese)",
+              "url": "https://www.jp-bank.japanpost.jp/news/2026/news_id002656.html"
+            },
+            {
+              "label": "Sankei — (Dec 25 14:19 UTC)",
+              "url": "https://www.sankei.com/article/20261225-EMY274TVZFMGPE27AUNGEISAY4/"
+            },
+            {
+              "label": "Yomiuri — (Dec 25 15:17 UTC)",
+              "url": "https://www.yomiuri.co.jp/economy/20261226-GYT1T00007/"
+            },
+            {
+              "label": "FNN — (Dec 25 22:50 UTC)",
+              "url": "https://www.fnn.jp/articles/-/1179306"
+            },
+            {
+              "label": "TSN Media — (Dec 26 09:26 UTC)",
+              "url": "https://tsnmedia.org/japan-post-bank-remittance-breach/"
+            },
+            {
+              "label": "CyberDelegate — (Dec 26 07:10 UTC)",
+              "url": "https://www.cyberdelegate.com/japan-post-bank-confirms-data-leak-international-remittance-service-remains-unavailable/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "Tokyo Gas and Tokyo Gas Network: Miletos Stream access may have leaked about 45,000 customer records",
+          "tldr": "Tokyo Gas and Tokyo Gas Network said a third party accessed the systems of Miletos, provider of the \"Stream\" payment-reconciliation service, and that customer information from gas-construction and service transactions may have leaked — about 45,000 records — per the companies' release, Nikkei and NHK.",
+          "source": "Tokyo Gas / Tokyo Gas Network",
+          "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html",
+          "summary": "Tokyo Gas and Tokyo Gas Network disclosed on Dec 23 that a third party accessed the systems of Miletos, provider of the payment-reconciliation service \"Stream,\" and that customer information from gas-construction and service transactions (March 2024–September 2026) may have leaked — names, addresses, telephone numbers and transaction details (dates, amounts), about 45,000 records, excluding ordinary gas/electricity bills and bank-account data. The companies' disclosure concerns the Miletos \"Stream\" service; it is separate from the Tokyo Gas Facility Service cloud-service incident involving MIT System Research Institute.",
+          "details": [
+            "Disclosure: Tokyo Gas and Tokyo Gas Network disclosed on Dec 23 that a third party accessed the systems of Miletos, provider of the payment-reconciliation service \"Stream\".",
+            "Potentially exposed: customer information from gas-construction and service transactions (March 2024–September 2026) may have leaked — names, addresses, telephone numbers and transaction details (dates, amounts).",
+            "Scope: about 45,000 records, excluding ordinary gas/electricity bills and bank-account data.",
+            "Relationship to the TGFS incident: the companies' disclosure concerns the Miletos \"Stream\" service; it is separate from the Tokyo Gas Facility Service cloud-service incident involving MIT System Research Institute.",
+            "Developing: full scope and entry vector; whether data was copied; whether other Miletos customers disclose; notification and remediation."
+          ],
+          "links": [
+            {
+              "label": "Tokyo Gas / Tokyo Gas Network — Release (Dec 23, Japanese)",
+              "url": "https://www.tokyo-gas.co.jp/news/press/20261223-01.html"
+            },
+            {
+              "label": "Nikkei — (Dec 23 11:40 UTC)",
+              "url": "https://www.nikkei.com/article/DGXZQOUC23B850T21C26A2000000/"
+            },
+            {
+              "label": "NHK — (Dec 23 10:28 UTC)",
+              "url": "https://news.web.nhk/newsweb/na/nd-20261223de96457"
+            },
+            {
+              "label": "Yomiuri — (Dec 23 07:20 UTC)",
+              "url": "https://www.yomiuri.co.jp/economy/20261223-GYT1T00287/"
+            },
+            {
+              "label": "IT Post — (Dec 23 21:20 UTC)",
+              "url": "https://itpostjp.com/security/tokyo-gas-miletos-stream-unauthorized-access-45000-records/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "items": [
