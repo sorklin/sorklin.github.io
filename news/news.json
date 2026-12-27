@@ -1,7 +1,516 @@
 {
   "version": 3,
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "days": [
+    {
+      "date": "2026-12-27",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "Blackboard took its LMS offline worldwide on Dec 26 over a security incident, and the platform remained down into Dec 27",
+          "tldr": "Blackboard Inc. took Blackboard LMS offline globally at 04:47 EST on Dec 26 over a security incident and said the affected customers are \"an isolated subset of our LMS customers,\" with restoration expected to take \"a minimum of an additional 24 hours\" from its 16:24 EST update — per Blackboard's status page and The Next Web.",
+          "source": "Blackboard",
+          "url": "https://status.blackboard.com/",
+          "summary": "Blackboard Inc. said it was investigating a security incident affecting Blackboard LMS and, \"as a precaution,\" took the learning platform offline globally at 04:47 EST on Dec 26. The incident page lists a major outage across Global, Blackboard SaaS (Africa, Americas, Europe, Middle East, Asia Pacific and US GovCloud), mobile services and related components. In a 16:24 EST update Blackboard said it was still investigating and \"in the process of identifying impacted customers, which we believe to be an isolated subset of our LMS customers,\" and expected restoration to take \"a minimum of an additional 24 hours\" from that post; it said the LMS remains unavailable out of caution and that it will contact customers directly if their information was affected. Blackboard has not described the security issue, confirmed a data breach, named an attacker or given a firm return time, and a later 16:48 EST note corrected the status page to add regional components that had been affected since the start, \"not a new or expanded outage.\" Named institutions include KU Leuven (Toledo), the University of Antwerp (which warned its exam schedule could slip), Hasselt University, the University of Liège, LUCA School of Arts, Odisee, UCLL and VIVES; the Chinese University of Hong Kong said its service went down at 08:48 UTC, the University of Reading expected service back around 21:00 GMT Dec 27, and KU Leuven made an alternative temporary platform available at 13:00 CET Dec 27 with exams and deadlines unchanged. Blackboard says 980+ institutions use the LMS in 70+ countries and has not said how many lost access.",
+          "details": [
+            "Incident and response: Blackboard Inc. said it was investigating a security incident affecting Blackboard LMS and, \"as a precaution,\" took the platform offline globally at 04:47 EST Dec 26 (09:47 UTC); the incident page lists a major outage across Global, Blackboard SaaS (Africa, Americas, Europe, Middle East, Asia Pacific and US GovCloud), mobile services and related components.",
+            "Status updates: in a 16:24 EST update Blackboard said it was still investigating and \"in the process of identifying impacted customers, which we believe to be an isolated subset of our LMS customers,\" with restoration expected to take \"a minimum of an additional 24 hours\" from that post; it said the LMS remains unavailable out of caution and that it will contact customers directly if their information was affected; a later 16:48 EST note corrected the status page to add regional components that had been affected since the start, \"not a new or expanded outage.\"",
+            "Not stated: Blackboard has not described the security issue, confirmed a data breach, named an attacker or given a firm return time; it has not said how many customers lost access.",
+            "Named institutions: KU Leuven (Toledo), the University of Antwerp (which warned its exam schedule could slip), Hasselt University, the University of Liège, LUCA School of Arts, Odisee, UCLL and VIVES; the Chinese University of Hong Kong said its service went down at 08:48 UTC; the University of Reading expected service back around 21:00 GMT Dec 27; KU Leuven made an alternative temporary platform available at 13:00 CET Dec 27, with exams and deadlines unchanged.",
+            "Scale: Blackboard says 980+ institutions use the LMS in 70+ countries; the company has not said how many lost access.",
+            "Developing: what the security issue was; whether customer data was accessed; which institutions are in the affected subset; restoration time; any attacker or ransom demand."
+          ],
+          "links": [
+            {
+              "label": "Blackboard status page — LMS Service Interruption (Dec 26–27)",
+              "url": "https://status.blackboard.com/"
+            },
+            {
+              "label": "The Next Web — (Dec 26 18:12 UTC)",
+              "url": "https://thenextweb.com/news/blackboard-outage-security-incident-universities-exams"
+            },
+            {
+              "label": "ForeThreat — (Dec 26 14:17 UTC; updated 23:30 UTC)",
+              "url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
+            },
+            {
+              "label": "DataBreaches.net — (Dec 26 13:17 UTC)",
+              "url": "https://databreaches.net/2026/12/26/blackboard-takes-its-learning-platform-offline-worldwide-over-security-incident-cutting-off-universities/"
+            },
+            {
+              "label": "Brussels Times — (Dec 27)",
+              "url": "https://www.brusselstimes.com/2464938/university-study-platform-still-down-after-security-breach"
+            },
+            {
+              "label": "KU Leuven ICTS status — (Dec 27 13:23)",
+              "url": "https://status.kuleuven.io/posts/01marspn0kj5hpyp4rvk5pf5zs?lang=en"
+            },
+            {
+              "label": "TMC Insight — (Dec 26 22:45 UTC)",
+              "url": "https://insight.tmcnet.com/insight/blackboard-lms-outage-expected-to-last-24-more-hours-f727e0"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "Springer Nature's cybersecurity incident kept Nature, SpringerLink, BMC and SNAPP offline from Dec 24 into Dec 27",
+          "tldr": "Springer Nature said it was investigating a cybersecurity incident and had \"proactively suspended some systems for security reasons,\" with nature.com, SpringerLink, BMC and the SNAPP submission platform offline from Dec 24 into Dec 27; it said there is \"currently no evidence that customer data has been impacted\" — per the company's statement, The Next Web and Anadolu Agency.",
+          "source": "Springer Nature",
+          "url": "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ",
+          "summary": "Springer Nature, publisher of Nature, said it was investigating a cybersecurity incident and had \"proactively suspended some systems for security reasons\" while working with external specialists; it said there was \"currently no evidence that customer data has been impacted\" and that systems would be reinstated when the investigation was complete. It has not described what happened, whether anyone got into its systems, whether manuscript or peer-review data was touched, named an attacker or given a return date. Sites returning \"Service Unavailable\" included nature.com, SpringerLink, BMC, Palgrave Macmillan, the corporate site and submission.springernature.com (the SNAPP submission and peer-review platform used by more than 1,000 journals); some services, including the Research Square preprint server, Scientific American and the support site, remained reachable. Because DOIs redirect to the publisher, even open-access papers were unreachable, and university libraries in Japan, including the Institute of Science Tokyo and Kyoto University, posted access notices. Springer Nature published 539,000 research articles in 2025 (over 53% open access) and recorded 5.6 billion article and chapter downloads. The company's wording is \"cybersecurity incident,\" not \"cyber attack\"; no group has claimed responsibility and no ransom demand has been reported.",
+          "details": [
+            "Timeline: first failure logged Dec 24, 11:05 UTC; company statement Dec 25, 15:42 UTC; sites still returning errors Dec 26–27 (Anadolu Agency report Dec 27, 13:53 UTC).",
+            "Company statement: Springer Nature, publisher of Nature, said it was investigating a cybersecurity incident and had \"proactively suspended some systems for security reasons\" while working with external specialists; it said there was \"currently no evidence that customer data has been impacted\" and that systems would be reinstated when the investigation was complete.",
+            "Outage: sites returning \"Service Unavailable\" included nature.com, SpringerLink, BMC, Palgrave Macmillan, the corporate site and submission.springernature.com (the SNAPP submission and peer-review platform used by more than 1,000 journals); some services, including the Research Square preprint server, Scientific American and the support site, remained reachable.",
+            "Knock-on effects: because DOIs redirect to the publisher, even open-access papers were unreachable, and university libraries in Japan (including the Institute of Science Tokyo and Kyoto University) posted access notices.",
+            "Scale: Springer Nature published 539,000 research articles in 2025 (over 53% open access) and recorded 5.6 billion article and chapter downloads.",
+            "Not stated: the company has not described what happened, whether anyone got into its systems, whether manuscript or peer-review data was touched, named an attacker or given a return date; its wording is \"cybersecurity incident,\" not \"cyber attack\"; no group has claimed responsibility and no ransom demand has been reported.",
+            "Developing: nature and cause of the incident; whether manuscripts, reviews or reviewer identities were exposed; restoration timeline; outage impact on journals and exams."
+          ],
+          "links": [
+            {
+              "label": "Springer Nature statement — (Dec 25 15:42 UTC)",
+              "url": "https://www.linkedin.com/posts/springernature_springer-nature-is-currently-investigating-activity-7542253444959604736-7dGQ"
+            },
+            {
+              "label": "The Next Web — (Dec 26 17:29 UTC)",
+              "url": "https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline"
+            },
+            {
+              "label": "CASRAI — (Dec 26 06:54 UTC)",
+              "url": "https://casrai.org/news/springer-nature-cybersecurity-incident-nature-websites-offline-2026"
+            },
+            {
+              "label": "Anadolu Agency — (Dec 27 13:53 UTC)",
+              "url": "https://www.aa.com.tr/en/science-technology/cybersecurity-incident-at-springer-nature-disrupts-access-to-scientific-publications-worldwide/4172417"
+            },
+            {
+              "label": "CyberSIXT — (Dec 26 13:28 UTC)",
+              "url": "https://cybersixt.com/originals/springer-nature-cybersecurity-incident"
+            },
+            {
+              "label": "Publishers Lunch — (Dec 26 15:59 UTC)",
+              "url": "https://lunch.publishersmarketplace.com/2026/12/springer-nature-suspends-service-due-to-cyber-attack/"
+            },
+            {
+              "label": "Forbes Japan — (Dec 27 12:30 UTC, Japanese)",
+              "url": "https://forbesjapan.com/articles/detail/110189"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Rogers Communications: third party accessed internal system; customer data may be exposed in three provinces",
+          "tldr": "Rogers Communications told customers that a third party gained unauthorized access to an internal system used by employees serving internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador, and said the information potentially involved \"was limited\" and did not include credit-card numbers, dates of birth or passwords — per Rogers's customer emails and CBC.",
+          "source": "The Canadian Press via CBC",
+          "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997",
+          "summary": "Rogers Communications told customers that a third party gained unauthorized access to an internal system used by employees serving internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador. The company said the information potentially involved \"was limited and may include your name, address, email address, phone number, and Rogers account number,\" and that the platform did not contain financial information such as credit-card numbers, dates of birth or passwords. Spokesperson Sarah Schmidt said Rogers identified the incident on Dec 20 through \"proactive monitoring,\" immediately secured the platform, started an investigation and engaged law enforcement; a Rogers email said the investigation \"is ongoing to assess impacts and next steps.\" Rogers has not said how the intruder got in, how long they had access, how many customers are affected, or whether it notified the privacy commissioner. The Next Web noted this is Rogers's second customer-data breach this year (the March incident at Rogers and Fido exposed names, contact details and account numbers) and that rival Bell's November breach is under investigation by Canada's privacy commissioner, whose office said the attacker reportedly used AI tools; Rogers has not said whether AI played any part in its own incident.",
+          "details": [
+            "Disclosure: Rogers Communications told customers that a third party gained unauthorized access to an internal system used by employees serving internet and TV customers in Ontario, New Brunswick and Newfoundland and Labrador; customer emails and company statements were reported Dec 26 (The Globe and Mail 14:35 UTC, CBC 14:42 UTC, Global News 14:44 UTC, Reuters via StreetInsider 18:09 UTC, CTV News 23:47 UTC / Dec 27 11:47 UTC update).",
+            "Data: the company said the information potentially involved \"was limited and may include your name, address, email address, phone number, and Rogers account number,\" and that the platform did not contain financial information such as credit-card numbers, dates of birth or passwords.",
+            "Timeline: spokesperson Sarah Schmidt said Rogers identified the incident on Dec 20 through \"proactive monitoring,\" immediately secured the platform, started an investigation and engaged law enforcement; a Rogers email said the investigation \"is ongoing to assess impacts and next steps.\"",
+            "Not disclosed: how the intruder got in, how long they had access, how many customers are affected, or whether Rogers notified the privacy commissioner.",
+            "Context: The Next Web noted this is Rogers's second customer-data breach this year (the March incident at Rogers and Fido exposed names, contact details and account numbers) and that rival Bell's November breach is under investigation by Canada's privacy commissioner, whose office said the attacker reportedly used AI tools; Rogers has not said whether AI played any part in its own incident.",
+            "Developing: number of customers; access vector and dwell time; whether AI tools were involved; privacy-commissioner notification; any link to the March breach."
+          ],
+          "links": [
+            {
+              "label": "The Canadian Press via CBC — (Dec 26 14:42 UTC)",
+              "url": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997"
+            },
+            {
+              "label": "Global News — (Dec 26 14:44 UTC)",
+              "url": "https://globalnews.ca/news/12207217/rogers-cyberattack-customer-data/"
+            },
+            {
+              "label": "Reuters via StreetInsider — (Dec 26 18:09 UTC)",
+              "url": "https://www.streetinsider.com/Reuters/Canadas+Rogers+says+cyber+incident+hit+some+internet%2C+TV+customers%3B+data+accessed/27514858.html"
+            },
+            {
+              "label": "The Globe and Mail — (Dec 26 14:35 UTC)",
+              "url": "https://www.theglobeandmail.com/canada/article-rogers-reports-cybersecurity-incident/"
+            },
+            {
+              "label": "CTV News — (Dec 27 11:47 UTC)",
+              "url": "https://www.ctvnews.ca/sci-tech/article/rogers-warns-customers-of-cyberattack-what-could-hackers-do-with-your-account-number/"
+            },
+            {
+              "label": "The Next Web — (Dec 26 17:58 UTC)",
+              "url": "https://thenextweb.com/news/rogers-data-breach-internet-tv-customers-canada"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Greek digital bank Snappi said a Christmas Eve cyberattack may have exposed personal data of 20,737 customers",
+          "tldr": "Snappi, a Greek digital bank, said it was the target of a \"cyber security incident\" on Dec 24 and that the data that may have been affected includes personal information of 20,737 customers, while passwords, PINs, card security codes and full card numbers in readable form were not included — per Snappi's statement and eKathimerini.",
+          "source": "Snappi",
+          "url": "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/",
+          "summary": "Snappi said it was the target of a \"cyber security incident\" on Dec 24 and that the data that may have been affected includes personal information of 20,737 customers. Details vary by customer and may include full name, tax identification number, contact details, address or date of birth, and account, transaction, loan or card details; in a small number of cases an identity-card or passport number is included, and in some cases details of third parties who made transfers with Snappi customers. The bank said passwords, PINs, card security codes and full card numbers in readable form were not included. Snappi said it immediately contained the incident, informed the relevant regulatory authorities and notified affected customers, and that its services are operating normally with no evidence that customers' money was affected. It said it is working with independent cybersecurity specialists and reminded customers that Snappi never asks for passwords, PINs or one-time passwords. It did not say how the attacker got in or who was responsible.",
+          "details": [
+            "Disclosure: Snappi, a Greek digital bank, said it was the target of a \"cyber security incident\" on Dec 24; it published its statement Dec 25, 14:34 UTC and first coverage appeared Dec 26 (eKathimerini 07:39 UTC, ERT 10:32 UTC, Anadolu 14:32 UTC).",
+            "Scope: the data that may have been affected includes personal information of 20,737 customers.",
+            "Data: details vary by customer and may include full name, tax identification number, contact details, address or date of birth, and account, transaction, loan or card details; in a small number of cases an identity-card or passport number is included, and in some cases details of third parties who made transfers with Snappi customers.",
+            "Not included: passwords, PINs, card security codes and full card numbers in readable form were not included.",
+            "Response: Snappi said it immediately contained the incident, informed the relevant regulatory authorities and notified affected customers, and that its services are operating normally with no evidence that customers' money was affected; it is working with independent cybersecurity specialists and reminded customers that Snappi never asks for passwords, PINs or one-time passwords.",
+            "Not stated: how the attacker got in or who was responsible.",
+            "Developing: access vector; attribution; exact data mix per customer; whether third-party transfer data broadens the affected population; regulatory follow-up."
+          ],
+          "links": [
+            {
+              "label": "Snappi statement — (Dec 25 14:34 UTC)",
+              "url": "https://www.snappibank.com/en/blog/snappi-announcement-regarding-data-security-incident/"
+            },
+            {
+              "label": "eKathimerini — (Dec 26 07:39 UTC)",
+              "url": "https://www.ekathimerini.com/economy/1325577/snappi-targeted-in-cyberattack-data-of-20737-customers-may-be-affected/"
+            },
+            {
+              "label": "ERT News — (Dec 26 10:32 UTC)",
+              "url": "https://www.ertnews.gr/perifereiakoi-stathmoi/ioanina/ioannina-kyvernoepithesi-se-psifiaki-trapeza-ekthesi-dedomenon-gia-pano-apo-20-000-pelates/"
+            },
+            {
+              "label": "Anadolu Agency — (Dec 26 14:32 UTC)",
+              "url": "https://www.aa.com.tr/en/europe/cyberattack-on-greek-digital-bank-snappi-may-affect-over-20-700-customers/4171722"
+            },
+            {
+              "label": "in.gr — (Dec 25 18:45 UTC, Greek)",
+              "url": "https://www.in.gr/2026/12/25/economy/kyvernoepithesi-sti-snappi-ta-apotelesmata-tis-ereynas-kai-oi-energeies-gia-ton-periorismo-tou-symvantos/"
+            },
+            {
+              "label": "ANT1 News — (Dec 25, Greek)",
+              "url": "https://www.antenna.gr/Society/article/4/bzq08qr2j0ulzwoe9hrowhlx/stoxos-kybernoepithesis-i-snappi-endexetai-na-epireazontai-stoixeia-20-737-pelaton"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "HelloFresh Group said unauthorized actors used AI-powered methods to access customer information across its brands",
+          "tldr": "HelloFresh Group said that on Dec 21 it discovered that \"unauthorised actors used AI powered methods to gain access to some information about our customers across our brands,\" saying names, contact details and order and billing addresses may be involved but full payment details and passwords were not exposed — per the company's statements and Global News.",
+          "source": "Global News",
+          "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/",
+          "summary": "HelloFresh Group said that on Dec 21 it discovered that \"unauthorised actors used AI powered methods to gain access to some information about our customers across our brands.\" Potentially affected data includes first and last names, order information, email addresses, phone numbers, mailing addresses and billing addresses. The company said full payment details and passwords were not exposed and that there is no indication customer accounts were accessed; customers can keep using their accounts. It said it immediately took steps to secure its systems, launched an investigation with outside cybersecurity experts, notified affected customers directly and took additional measures to strengthen its systems; the investigation is ongoing and business operations and its ability to serve customers remain unaffected. HelloFresh has not said how many customers are affected, which brands or countries are involved, what AI tools were used or how they were used, or whether partial payment details were involved. Some coverage listed the group's brands (including Green Chef, Factor, EveryPlate, Chefs Plate, Youfoodz, Good Chop and The Pets Table), but the company has not published an exhaustive affected-brand list.",
+          "details": [
+            "Discovery and statement: HelloFresh Group said that on Dec 21 it discovered that \"unauthorised actors used AI powered methods to gain access to some information about our customers across our brands\"; the announcement was made Dec 24 (Global News 16:21 UTC, The Globe and Mail Dec 25 22:22 UTC), with coverage Dec 26–27 (iSec News 04:20 UTC, gcmag 04:50 UTC, RNZ Dec 27 04:11 UTC).",
+            "Potentially affected data: first and last names, order information, email addresses, phone numbers, mailing addresses and billing addresses.",
+            "Not exposed: full payment details and passwords were not exposed, and there is no indication customer accounts were accessed; customers can keep using their accounts.",
+            "Response: it immediately took steps to secure its systems, launched an investigation with outside cybersecurity experts, notified affected customers directly and took additional measures to strengthen its systems; the investigation is ongoing and business operations and its ability to serve customers remain unaffected.",
+            "Not stated: how many customers are affected, which brands or countries are involved, what AI tools were used or how they were used, or whether partial payment details were involved.",
+            "Brands: some coverage listed the group's brands (including Green Chef, Factor, EveryPlate, Chefs Plate, Youfoodz, Good Chop and The Pets Table), but the company has not published an exhaustive affected-brand list.",
+            "Developing: number of customers; how AI tools were used and in which attack stage; initial-access vector; which brands and countries; any credential or partial-payment exposure."
+          ],
+          "links": [
+            {
+              "label": "Global News — (Dec 24 16:21 UTC)",
+              "url": "https://globalnews.ca/news/12205710/hellofresh-ai-security-incident-customer-info/"
+            },
+            {
+              "label": "The Globe and Mail — (Dec 25 22:22 UTC)",
+              "url": "https://www.theglobeandmail.com/canada/article-hellofresh-says-hackers-used-ai-to-access-customer-data/"
+            },
+            {
+              "label": "iSec News — (Dec 26 04:20 UTC)",
+              "url": "https://www.isec.news/2026/12/26/hellofresh-ai-assisted-customer-data-access/"
+            },
+            {
+              "label": "gcmag — (Dec 26 04:50 UTC)",
+              "url": "https://gcmag.com.au/hellofresh-joins-growing-list-of-brands-hit-by-hackers/"
+            },
+            {
+              "label": "RNZ — (Dec 27 04:11 UTC)",
+              "url": "https://www.rnz.co.nz/news/business/3372676/investigation-is-ongoing-hellofresh-confirms-cyberattack"
+            },
+            {
+              "label": "1News — (Dec 26 20:43 UTC)",
+              "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "PointClickCare took its Senior Care EHR platform offline Dec 25 over a security incident; many services remain degraded",
+          "tldr": "PointClickCare took its Senior Care EHR platform offline on Dec 25 after detecting suspicious activity, confirmed the next day that this was a security incident, and said the platform was back online late Dec 26 while many services remained degraded — per its status page and The Next Web.",
+          "source": "PointClickCare",
+          "url": "https://status.pointclickcare.com/",
+          "summary": "PointClickCare, whose EHR and care-coordination software is used by nursing homes in the US and Canada, said it \"detected suspicious activity related to our Senior Care EHR platform and proactively took the system offline out of an abundance of caution\" on Dec 25; it urged facilities to activate downtime procedures and plan for an extended interruption. On Dec 26 it said its \"investigation has confirmed that this is a security incident,\" that security checks were complete and that it was bringing the platform back online in phases. A Dec 26, 10:49 PM EST notice said Senior Care EHR was back online and customers could resume normal clinical and operational workflows, with continued monitoring. The status page nevertheless still showed degraded performance for the Senior Care EHR application, QuickMAR and single sign-on, partial disruption across many components, and full disruption for Secure File Exchange (including eMAR backup delivery in the US and Canada) and Secure FTP; a separate SNF ADT degradation had no update after 2:07 PM EST Dec 26, and reporting on Dec 27 noted that new medication backups had not come through. PointClickCare has not said what the suspicious activity was, who was responsible, whether ransomware was involved or whether any resident information was accessed or copied; it gave no count of facilities affected.",
+          "details": [
+            "Timeline: suspicious activity detected and platform taken offline Dec 25, 2:04 PM EST (19:04 UTC); security incident confirmed Dec 26, 2:04 PM EST; Senior Care EHR back online Dec 26, 10:49 PM EST (Dec 27, 03:49 UTC); at 01:11 EST Dec 27 none of the 31 services named in the incident carried an \"Operational\" rating.",
+            "Company statement: PointClickCare, whose EHR and care-coordination software is used by nursing homes in the US and Canada, said it \"detected suspicious activity related to our Senior Care EHR platform and proactively took the system offline out of an abundance of caution\" on Dec 25; it urged facilities to activate downtime procedures and plan for an extended interruption.",
+            "Confirmation and restoration: on Dec 26 it said its \"investigation has confirmed that this is a security incident,\" that security checks were complete and that it was bringing the platform back online in phases; a Dec 26, 10:49 PM EST notice said Senior Care EHR was back online and customers could resume normal clinical and operational workflows, with continued monitoring.",
+            "Remaining degradation: the status page still showed degraded performance for the Senior Care EHR application, QuickMAR and single sign-on, partial disruption across many components, and full disruption for Secure File Exchange (including eMAR backup delivery in the US and Canada) and Secure FTP; a separate SNF ADT degradation had no update after 2:07 PM EST Dec 26, and reporting on Dec 27 noted that new medication backups had not come through.",
+            "Not stated: what the suspicious activity was, who was responsible, whether ransomware was involved or whether any resident information was accessed or copied; no count of facilities affected.",
+            "Developing: nature and cause of the incident; whether resident data was accessed; full restoration of medication-backup and file-transfer services; count of affected facilities; any regulatory notifications."
+          ],
+          "links": [
+            {
+              "label": "PointClickCare service status — (Dec 25–27)",
+              "url": "https://status.pointclickcare.com/"
+            },
+            {
+              "label": "The Next Web — (Dec 26 18:12 UTC)",
+              "url": "https://thenextweb.com/news/pointclickcare-security-incident-nursing-homes-records"
+            },
+            {
+              "label": "ForeThreat — (Dec 25 23:17 UTC; updated Dec 27)",
+              "url": "https://forethreat.com/news/pointclickcare-outage-dec-2026/"
+            },
+            {
+              "label": "hacked.com — (Dec 26 07:45 UTC)",
+              "url": "https://hacked.com/news/pointclickcare-christmas-outage-senior-care-records/"
+            },
+            {
+              "label": "HeyDay News — (Dec 27 06:16 UTC)",
+              "url": "https://heyday.news/articles/pointclickcare-nursing-home-charts-restored-medication-backup-outage-7389314e"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "University of Arizona restricted NetID access to Microsoft 365, UAccess, Brightspace and Box after Dec 24 incident",
+          "tldr": "The University of Arizona said it was addressing a cybersecurity incident that occurred on Dec 24 and, as a precaution, temporarily removed access to university systems requiring a NetID and password, including Microsoft 365, UAccess, EDGE Learning, Brightspace (D2L) and Box — per the university's incident page and Arizona Family.",
+          "source": "University of Arizona",
+          "url": "https://it.arizona.edu/incident",
+          "summary": "The University of Arizona said it was \"addressing a cybersecurity incident that occurred on Thursday, December 24.\" As a precaution it temporarily removed access to university systems requiring a NetID and password, including Microsoft 365 (Outlook email, Teams), UAccess, EDGE Learning, Brightspace (D2L) and Box, among others; it asked the campus to report suspicious email activity or unexpected Duo two-factor prompts to security@arizona.edu. The university did not say what the incident involved, whether personal information was compromised, who was behind it or when access would be restored. Its status page listed a NetID degradation beginning Dec 24, 11:00 and a ServiceNow degradation beginning Dec 25, 16:20, with login access unavailable; local coverage said winter courses were under way (the winter session began Dec 21), faculty were preparing spring courses, and students and staff faced unanswered questions while the university said it would provide updates.",
+          "details": [
+            "Disclosure: the University of Arizona said in a Dec 26, 12:00 MST (19:00 UTC) statement that it was \"addressing a cybersecurity incident that occurred on Thursday, December 24.\"",
+            "Precautionary restriction: it temporarily removed access to university systems requiring a NetID and password, including Microsoft 365 (Outlook email, Teams), UAccess, EDGE Learning, Brightspace (D2L) and Box, among others; it asked the campus to report suspicious email activity or unexpected Duo two-factor prompts to security@arizona.edu.",
+            "Not stated: what the incident involved, whether personal information was compromised, who was behind it or when access would be restored.",
+            "Status page: listed a NetID degradation beginning Dec 24, 11:00 and a ServiceNow degradation beginning Dec 25, 16:20, with login access unavailable; NetID degradation was still listed on Dec 27.",
+            "Campus context: local coverage said winter courses were under way (the winter session began Dec 21), faculty were preparing spring courses, and students and staff faced unanswered questions while the university said it would provide updates.",
+            "Developing: incident cause and scope; whether personal data was accessed; restoration of NetID and dependent systems; notification obligations."
+          ],
+          "links": [
+            {
+              "label": "University of Arizona UITS incident page — (Dec 26 12:00 MST)",
+              "url": "https://it.arizona.edu/incident"
+            },
+            {
+              "label": "Arizona Family — (Dec 26 20:52 UTC)",
+              "url": "https://www.azfamily.com/2026/12/26/university-arizona-restricts-system-access-after-cybersecurity-incident/"
+            },
+            {
+              "label": "12News — (Dec 26 21:28 UTC)",
+              "url": "https://www.12news.com/article/news/local/arizona/university-of-arizona-cybersecurity-incident-tucson/75-46317b3a-bbcd-4075-8f33-33715c300cba"
+            },
+            {
+              "label": "KOLD — (Dec 27 05:37 UTC)",
+              "url": "https://www.kold.com/2026/12/27/christmas-eve-cybersecurity-incident-disrupts-university-arizona-systems-leaves-students-with-unanswered-questions/"
+            },
+            {
+              "label": "Arizona Republic via Tucson.com — (Dec 27 13:00 UTC)",
+              "url": "https://tucson.com/news/local/education/college/article_6bba2ecf-bd2d-452b-8c01-db7ea1068602.html"
+            },
+            {
+              "label": "KGUN 9 — (Dec 26 20:00 UTC)",
+              "url": "https://www.kgun9.com/news/local-news/cybersecurity-incident-at-university-of-arizona-under-investigation"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "Yonsei University confirmed resident registration and bank account numbers leaked in its Dec 24 hack; Obsoft named it",
+          "tldr": "Yonsei University said an outsider accessed its main website and Yonsei Portal between 10:51 and 13:06 KST on Dec 24 and that resident registration numbers, bank account numbers and other personal data leaked, while Obsoft named the university on its leak site on Dec 26 with a 420.86 GB claim and Korea's Education Ministry urged about 380 universities to block overseas IPs — per Yonhap, SBS English and CASRAI.",
+          "source": "Yonsei University",
+          "url": "https://mirae.yonsei.ac.kr/wj/1415/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGd2olMkYxMDQlMkY5NDUwODklMkZhcnRjbFZpZXcuZG8lM0Y%3D",
+          "summary": "Yonsei University said an outsider accessed its main website and Yonsei Portal by abnormal means between 10:51 and 13:06 KST on Dec 24 and that personal data of some members leaked. The confirmed categories are resident registration numbers, bank account numbers (for staff), student/staff IDs, Korean and English names, dates of birth, contact numbers, email addresses, home addresses, basic academic and employment records, and military-service information; the mix varied by individual. The university did not disclose how many people were affected; it sent SMS and email notices, said affected members could check their specific leaked items from 9 a.m. KST Dec 28, blocked the attacker's IP and exfiltration path, reported to the Ministry of Education, the Personal Information Protection Commission and KISA, and asked the Seoul Metropolitan Police Agency's cybercrime unit to investigate. It also said it had received a threatening email demanding payment, according to local reporting. The university suffered a separate Oct 22 breach affecting about 10,000 students and graduates. Obsoft first listed the victim anonymously as \"Company #10\" on Dec 24 (08:53 UTC) and named Yonsei on Dec 26, claiming 420.86 GB with a Dec 30, 09:00 UTC deadline and an \"Exposed\" status; Yonsei has not confirmed the claim, and Yonsei's own account speaks only of an outsider. Separately, Korea's Education Ministry urged about 380 universities to block overseas IP addresses linked to cyberattacks during the year-end holidays, after ransomware and malware attacks on Seoul-area universities, including a Dec 11 Kyung Hee University breach and the Dec 24 Yonsei attack.",
+          "details": [
+            "Incident: Yonsei University said an outsider accessed its main website and Yonsei Portal by abnormal means between 10:51 and 13:06 KST on Dec 24 and that personal data of some members leaked; initial notice Dec 24.",
+            "Confirmed categories: resident registration numbers, bank account numbers (for staff), student/staff IDs, Korean and English names, dates of birth, contact numbers, email addresses, home addresses, basic academic and employment records, and military-service information; the mix varied by individual.",
+            "Response and scope: the university did not disclose how many people were affected; it sent SMS and email notices, said affected members could check their specific leaked items from 9 a.m. KST Dec 28, blocked the attacker's IP and exfiltration path, reported to the Ministry of Education, the Personal Information Protection Commission and KISA, and asked the Seoul Metropolitan Police Agency's cybercrime unit to investigate; it also said it had received a threatening email demanding payment, according to local reporting; it suffered a separate Oct 22 breach affecting about 10,000 students and graduates.",
+            "Obsoft claim: Obsoft first listed the victim anonymously as \"Company #10\" on Dec 24 (08:53 UTC) and named Yonsei on Dec 26, 20:22 UTC, claiming 420.86 GB with a Dec 30, 09:00 UTC deadline and an \"Exposed\" status; Yonsei has not confirmed the claim, and Yonsei's own account speaks only of an outsider.",
+            "Sector advisory: Korea's Education Ministry urged about 380 universities to block overseas IP addresses linked to cyberattacks during the year-end holidays, after ransomware and malware attacks on Seoul-area universities, including a Dec 11 Kyung Hee University breach and the Dec 24 Yonsei attack (advisory issued Dec 25 night, reported Dec 26 07:43 UTC).",
+            "Developing: affected headcount; whether Obsoft's 420.86 GB claim is accurate; investigation findings; further university-sector restrictions; whether the Oct 22 and Dec 24 incidents are linked."
+          ],
+          "links": [
+            {
+              "label": "Yonhap — (Dec 27 02:32 UTC, Korean)",
+              "url": "https://www.yna.co.kr/view/AKR20261227026000004"
+            },
+            {
+              "label": "Yonsei University notice — (Dec 24, Korean)",
+              "url": "https://mirae.yonsei.ac.kr/wj/1415/subview.do?enc=Zm5jdDF8QEB8JTJGYmJzJTJGd2olMkYxMDQlMkY5NDUwODklMkZhcnRjbFZpZXcuZG8lM0Y%3D"
+            },
+            {
+              "label": "SBS English — (Dec 27 04:39 UTC)",
+              "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008911175"
+            },
+            {
+              "label": "CASRAI — (Dec 27 05:23 UTC)",
+              "url": "https://casrai.org/news/yonsei-university-confirms-leak-id-bank-account-numbers-2026"
+            },
+            {
+              "label": "Newspim — (Dec 27 05:11 UTC)",
+              "url": "https://global.newspim.com/news/view/20261227000077"
+            },
+            {
+              "label": "Aju Press — (Dec 26 07:43 UTC)",
+              "url": "https://www.ajupress.com/view/20261226164235016"
+            },
+            {
+              "label": "Ransomware.live — Yonsei University (Obsoft)",
+              "url": "https://ransomware.live/id/WW9uc2VpIFVuaXZlcnNpdHlAT0JTT0ZU"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Frappe Cloud found unauthorized access to a North Virginia server; page points to AI agents using an ARTEX-like tool",
+          "tldr": "Frappe Cloud said it found unauthorized access to one server in its North Virginia region, f4-virginia, and turned it off on Dec 27 at 04:46 IST (Dec 26, 23:16 UTC), and added a dashboard action for team administrators to reset all user passwords; its incident page describes an attack largely driven by AI agents using a tool similar to ARTEX — per Frappe Cloud's incident page and Zero Day Wire.",
+          "source": "Frappe Cloud",
+          "url": "https://docs.frappe.io/cloud/security-incident-2026-12-23",
+          "summary": "Frappe Cloud said it found unauthorized access to one server in its North Virginia region, f4-virginia, and turned it off on Dec 27 at 04:46 IST (Dec 26, 23:16 UTC); sites on that server are offline while Frappe checks the data and tries to recover changes made after the last backup, warning that the maintenance is taking longer than the expected 4–8 hours and that customers should not drop or migrate sites. It also added a dashboard action for team administrators to reset all user passwords at once (Actions → Security Actions → Reset all user passwords), noting this does not change API keys and secrets and that changing the encryption key with the \"also reset API secrets and two-factor login\" option is needed for API secrets. Frappe's incident page says the incident is contained, that the attack was highly automated and largely driven by AI agents using a tool similar to ARTEX, with the primary objective of discovering, extracting and exploiting API keys — particularly OpenAI and Anthropic keys; the identity of the attackers is unknown and a detailed incident report is still underway. It separately reported that about 50 sites were targeted by password guessing on Dec 24, with one confirmed successful compromise, and that fewer than 10 sites showed additional activity such as unauthorized logins, created API keys and added Server Scripts.",
+          "details": [
+            "Latest update: Frappe Cloud said it found unauthorized access to one server in its North Virginia region, f4-virginia, and turned it off on Dec 27 at 04:46 IST (Dec 26, 23:16 UTC); sites on that server are offline while Frappe checks the data and tries to recover changes made after the last backup, warning that the maintenance is taking longer than the expected 4–8 hours and that customers should not drop or migrate sites; the incident page was last updated Dec 27.",
+            "Password reset action: it added a dashboard action for team administrators to reset all user passwords at once (Actions → Security Actions → Reset all user passwords), noting this does not change API keys and secrets and that changing the encryption key with the \"also reset API secrets and two-factor login\" option is needed for API secrets.",
+            "AI-agent assessment: the incident page says the incident is contained and that the attack was highly automated and largely driven by AI agents using a tool similar to ARTEX, with the primary objective of discovering, extracting and exploiting API keys — particularly OpenAI and Anthropic keys; the identity of the attackers is unknown and a detailed incident report is still underway.",
+            "Password guessing: Frappe separately reported that about 50 sites were targeted by password guessing on Dec 24, with one confirmed successful compromise, and that fewer than 10 sites showed additional activity such as unauthorized logins, created API keys and added Server Scripts.",
+            "Developing: scope of the f4-virginia access; full restoration of the Virginia server and SSH/database access; final incident report; whether stolen LLM provider keys were used."
+          ],
+          "links": [
+            {
+              "label": "Frappe Cloud incident page — (updated Dec 27)",
+              "url": "https://docs.frappe.io/cloud/security-incident-2026-12-23"
+            },
+            {
+              "label": "Zero Day Wire — (Dec 27 06:00 UTC)",
+              "url": "https://zerodaywire.com/article/frappe-cloud-password-guessing-change-all-user-logins"
+            },
+            {
+              "label": "breachidents — (Dec 26 15:00 UTC; updated Dec 27)",
+              "url": "https://breachidents.com/incidents/frappe-cloud-dec-2026-artex-ai-agent-credential-breach"
+            },
+            {
+              "label": "CHAPEe LAB — (Dec 27 09:03 UTC, Japanese)",
+              "url": "http://chapee.info/2026/12/27/frappe-cloud%e3%81%a7%e4%b8%8d%e6%ad%a3%e3%82%aa%e3%82%af%e3%82%bb%e3%82%b9%e3%80%81%e7%b4%8450%e3%82%b5%e3%82%a4%e3%83%88%e3%81%ab%e3%83%91%e3%82%b9%e3%83%af%e3%83%bc%e3%83%89%e6%8e%a8%e6%b8%ac/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            },
+            {
+              "code": "72",
+              "name": "Accommodation and Food Services"
+            }
+          ],
+          "title": "Singapore police, cyber agency: recent breaches involved AI-enabled tools and agentic offensive frameworks such as ARTEX",
+          "tldr": "Singapore's Police Force (SPF) and Cyber Security Agency (CSA) said the recent spate of data breaches affecting organisations in Singapore involved AI-enabled tools, including agentic offensive frameworks (AOFs) such as ARTEX, and that the tools are believed to have been deployed by threat actors based overseas — per CNA and The Straits Times.",
+          "source": "CNA",
+          "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081",
+          "summary": "Singapore's Police Force (SPF) and Cyber Security Agency (CSA) said the recent spate of data breaches affecting organisations in Singapore involved AI-enabled tools, including agentic offensive frameworks (AOFs), and that the tools are believed to have been deployed by threat actors based overseas. They said police have established the identities of individuals who may be linked to certain attacks and have sought help from relevant foreign law-enforcement counterparts; investigations found cybercriminals used AOFs, particularly ARTEX, and named CyberStrikeAI and Cairn as other examples. AOFs are software frameworks that integrate AI models and agents with cybersecurity tools and can automate searching for and abusing default or compromised credentials, scanning exposed systems, exploiting vulnerabilities and misconfigurations and weaknesses in APIs, lateral movement and data extraction. The agencies said AOFs are largely designed for legitimate security testing but can be misused to plan and execute attacks at greater speed and scale, and that a wide range of actors — from criminals to state-sponsored APTs — can use them. They did not name the suspects, countries, number of cases or which breaches the ARTEX finding covers, and said investigations are ongoing. The advisory context, as reported, included the NHG Health breach of about 1.1 million people days earlier and reported breaches at MoneyMax, Koufu and Aspial Lifestyle over the past month; the agencies did not attribute those specific incidents to ARTEX. The agencies urged organisations to enforce MFA, add CAPTCHA/rate limiting, remove unnecessary internet exposure, keep offline backups, scan for vulnerabilities and monitor with EDR/NDR/SIEM.",
+          "details": [
+            "Advisory: Singapore's Police Force (SPF) and Cyber Security Agency (CSA) said in a joint statement/advisory on Dec 27 that the recent spate of data breaches affecting organisations in Singapore involved AI-enabled tools, including agentic offensive frameworks (AOFs), and that the tools are believed to have been deployed by threat actors based overseas (The Straits Times 02:54 UTC, CNA 04:48 UTC, Lianhe Zaobao 05:13 UTC, AsiaOne 03:35 UTC).",
+            "Investigation: police have established the identities of individuals who may be linked to certain attacks and have sought help from relevant foreign law-enforcement counterparts; investigations found cybercriminals used AOFs, particularly ARTEX, and named CyberStrikeAI and Cairn as other examples.",
+            "What AOFs do: software frameworks that integrate AI models and agents with cybersecurity tools and can automate searching for and abusing default or compromised credentials, scanning exposed systems, exploiting vulnerabilities and misconfigurations and weaknesses in APIs, lateral movement and data extraction.",
+            "Dual use: the agencies said AOFs are largely designed for legitimate security testing but can be misused to plan and execute attacks at greater speed and scale, and that a wide range of actors — from criminals to state-sponsored APTs — can use them.",
+            "Not disclosed: the suspects, countries, number of cases or which breaches the ARTEX finding covers; investigations are ongoing.",
+            "Context: the advisory context, as reported, included the NHG Health breach of about 1.1 million people days earlier and reported breaches at MoneyMax, Koufu and Aspial Lifestyle over the past month; the agencies did not attribute those specific incidents to ARTEX.",
+            "Guidance: the agencies urged organisations to enforce MFA, add CAPTCHA/rate limiting, remove unnecessary internet exposure, keep offline backups, scan for vulnerabilities and monitor with EDR/NDR/SIEM.",
+            "Developing: identities and locations of suspects; which breaches the advisory covers; whether the NHG Health, MoneyMax, Koufu and Aspial incidents are attributed to ARTEX; arrests or charges; further CSA advisories."
+          ],
+          "links": [
+            {
+              "label": "CNA — (Dec 27 04:48 UTC)",
+              "url": "https://www.channelnewsasia.com/singapore/data-breaches-singapore-involved-ai-enabled-tools-including-aofs-spf-csa-6738081"
+            },
+            {
+              "label": "The Straits Times — (Dec 27 02:54 UTC)",
+              "url": "https://www.straitstimes.com/singapore/recent-data-breaches-involved-use-of-ai-agentic-offensive-frameworks-such-as-artex-police-csa"
+            },
+            {
+              "label": "Lianhe Zaobao — (Dec 27 05:13 UTC)",
+              "url": "https://www.zaobao.com.sg/en/news/singapore/police-identify-suspects-ai-powered-attacks-singapore-organisations-believed-have-originated"
+            },
+            {
+              "label": "AsiaOne — (Dec 27 03:35 UTC)",
+              "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches"
+            },
+            {
+              "label": "CyberSIXT — (Dec 27 03:25 UTC)",
+              "url": "https://cybersixt.com/originals/singapore-data-breaches-artex"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "items": [
