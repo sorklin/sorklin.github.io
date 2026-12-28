@@ -24844,6 +24844,13 @@
       "story_links": [
         {
           "feed": "news",
+          "date": "2026-12-28",
+          "url": "https://hacked.com/news/n0n-alliant-avmed-abbott-northwestern-claims/",
+          "title": "n0n named 15 healthcare and insurance organisations and set a Dec 31 publication deadline",
+          "matched": "N0n"
+        },
+        {
+          "feed": "news",
           "date": "2026-12-24",
           "url": "https://breachnews.com/breaches/n0n-alphabet-doordash-lyft-mckesson-leak-site-claims/",
           "title": "n0n named 22 more organizations — Alphabet, DoorDash, Lyft, McKesson, HUMAN Security — after deadlines expired",

@@ -1,7 +1,507 @@
 {
   "version": 3,
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-28",
+      "items": [
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Vodafone UK said a cyberattack accessed data on fewer than 25,000 customers, including bank details",
+          "tldr": "Vodafone UK said an unauthorised third party accessed \"limited information about some customers\" after it identified unauthorised access to limited parts of its digital environment on Dec 22, and said fewer than 25,000 customers were affected, with customer breach emails listing bank account numbers and sort codes and, for some, partial payment card details — per Vodafone's statement, BleepingComputer and The Guardian.",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack",
+          "summary": "Vodafone UK confirmed that an unauthorised third party accessed \"limited information about some customers\" after it identified unauthorised access to limited parts of its digital environment on Dec 22, and said fewer than 25,000 customers were affected, with the amount varying by customer. Customer breach emails — posted on Reddit and X and reported by BleepingComputer and Privacy Affairs — listed email addresses and personal contact details, bank account numbers and sort codes, Vodafone account information including recent device purchases, and, for some customers, partial payment card details; the notices said PINs, online banking logins and passwords were not accessed. Vodafone said it took the affected systems offline immediately, notified affected customers directly, reported to the UK's Information Commissioner's Office and other authorities and regulators, had detected no further suspicious activity, and said communication services were unaffected. It has not said how the intruder got in or whether customer data was copied; customers reported PIN resets and conflicting support answers about whether the email was genuine.",
+          "details": [
+            "Incident: Vodafone UK confirmed that an unauthorised third party accessed \"limited information about some customers\" after it identified unauthorised access to limited parts of its digital environment on Dec 22; the company statement and customer emails were reported Dec 27 (The Guardian 15:18 UTC, BleepingComputer 16:40 UTC, AP 15:18 UTC, Privacy Affairs 15:45 UTC, TechCrunch 17:18 UTC, The Independent 14:20 UTC).",
+            "Scope: fewer than 25,000 customers were affected, with the amount varying by customer.",
+            "Data: customer breach emails — posted on Reddit and X and reported by BleepingComputer and Privacy Affairs — listed email addresses and personal contact details, bank account numbers and sort codes, Vodafone account information including recent device purchases, and, for some customers, partial payment card details; the notices said PINs, online banking logins and passwords were not accessed.",
+            "Response: Vodafone said it took the affected systems offline immediately, notified affected customers directly, reported to the UK's Information Commissioner's Office and other authorities and regulators, had detected no further suspicious activity, and said communication services were unaffected.",
+            "Not disclosed: how the intruder got in or whether customer data was copied; customers reported PIN resets and conflicting support answers about whether the email was genuine.",
+            "Developing: entry vector; whether data was exfiltrated; exact data categories per customer; ICO investigation."
+          ],
+          "links": [
+            {
+              "label": "The Guardian — Vodafone says limited information about some customers affected by cyber attack (Dec 27 15:18 UTC)",
+              "url": "https://www.theguardian.com/business/2026/dec/27/vodafone-says-limited-information-about-some-customers-affected-by-cyber-attack"
+            },
+            {
+              "label": "BleepingComputer — Vodafone data breach exposes banking details of some UK customers (Dec 27 16:40 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/"
+            },
+            {
+              "label": "AP — Britain's Vodafone says cyberattack affected some customers (Dec 27 15:18 UTC)",
+              "url": "https://apnews.com/article/britain-vodafone-cyberattack-cc2facd4cbe91853f9dfa14572ae3614"
+            },
+            {
+              "label": "Privacy Affairs — Vodafone UK data breach (Dec 27 15:45 UTC)",
+              "url": "https://www.privacyaffairs.com/vodafone-uk-data-breach/"
+            },
+            {
+              "label": "TechCrunch — Vodafone says cyberattack affected 'limited information' about some customers (Dec 27 17:18 UTC)",
+              "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/"
+            },
+            {
+              "label": "The Independent — Vodafone (Dec 27 14:20 UTC)",
+              "url": "https://www.independent.co.uk/tech/vodafone-new-look-lakeland-cds-ico-b3108825.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Maybank Singapore said a Maybank2u SG web banking attack affected about 1,160 customers and S$227,000 in transfers",
+          "tldr": "Maybank Singapore said it detected unusual activity on Dec 24, suspended its Maybank2u SG web banking platform, and in a Dec 27 notice said about 1,160 customers were affected, with 138 experiencing unauthorised fund transfers totalling S$227,000; mobile banking, cards, ATMs and self-service terminals remained available — per the bank's notice and CNA.",
+          "source": "Maybank Singapore",
+          "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page",
+          "summary": "Maybank Singapore said it detected unusual activities and transactions on the accounts of some individual customers on Dec 24 and suspended Maybank2u SG web banking access as a precaution; access had been restricted since Dec 25. In a Dec 27 notice the bank said about 1,160 customers were affected by unauthorised activities, of whom 138 experienced unauthorised fund transfers totalling S$227,000, and that it had contacted affected customers and would reimburse those who incurred unauthorised transfers. Mobile banking, cards, ATMs and self-service terminals remained available; Maybank temporarily cut transfer limits for individual and corporate customers and extended branch hours. It said its investigation continues with the Monetary Authority of Singapore, the Cyber Security Agency of Singapore and the Singapore Police Force; the police and CSA said on Dec 28 they had deployed teams to the bank and were working on incident response and digital forensics, and MAS said it had alerted all financial institutions. The bank has not said how the intrusion happened or what other data, if any, was accessed.",
+          "details": [
+            "Incident: Maybank Singapore said it detected unusual activities and transactions on the accounts of some individual customers on Dec 24 and suspended Maybank2u SG web banking access as a precaution; access had been restricted since Dec 25, and the bank's notice was dated Dec 27.",
+            "Scope: about 1,160 customers were affected by unauthorised activities, of whom 138 experienced unauthorised fund transfers totalling S$227,000.",
+            "Response: the bank said it had contacted affected customers and would reimburse those who incurred unauthorised transfers; mobile banking, cards, ATMs and self-service terminals remained available; Maybank temporarily cut transfer limits for individual and corporate customers and extended branch hours.",
+            "Investigation: the bank said its investigation continues with the Monetary Authority of Singapore, the Cyber Security Agency of Singapore and the Singapore Police Force; the police and CSA said on Dec 28 they had deployed teams to the bank and were working on incident response and digital forensics, and MAS said it had alerted all financial institutions.",
+            "Not disclosed: how the intrusion happened or what other data, if any, was accessed.",
+            "Developing: entry vector; how accounts were compromised; when web banking resumes; whether any other data was accessed."
+          ],
+          "links": [
+            {
+              "label": "Maybank Singapore notice — Update on temporary unavailability of Maybank2u online banking (Dec 27)",
+              "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-temporary-unavailability-maybank2u-online-banking.page"
+            },
+            {
+              "label": "CNA — Maybank cyber breach: S$227,000 in unauthorised fund transfers (Dec 27 15:17 UTC; updated Dec 28)",
+              "url": "https://www.channelnewsasia.com/singapore/maybank-cyber-breach-227000-unauthorised-fund-transfers-6738401"
+            },
+            {
+              "label": "The Straits Times — Maybank Singapore hit by cyberattack; unauthorised fund transfers total S$227,000 (Dec 27 15:13 UTC)",
+              "url": "https://www.straitstimes.com/singapore/maybank-singapore-hit-by-cyberattack-unauthorised-fund-transfers-total-227000"
+            },
+            {
+              "label": "The Business Times — Maybank Singapore hit by cyberattack (Dec 27 14:49 UTC)",
+              "url": "https://www.businesstimes.com.sg/companies-markets/banking-finance/maybank-singapore-hit-cyberattack-unauthorised-fund-transfers-total-s227000"
+            },
+            {
+              "label": "Reuters via Economic Times — Singapore cyber breach led to unauthorised transfers, says Malayan Banking (Dec 28 02:39 UTC)",
+              "url": "https://economictimes.indiatimes.com/news/international/business/singapore-cyber-breach-led-to-unauthorised-transfers-says-malayan-banking/articleshow/137095165.cms"
+            },
+            {
+              "label": "The Straits Times — Maybank Singapore cyberattack: what customers need to know (Dec 28 00:11 UTC)",
+              "url": "https://www.straitstimes.com/singapore/maybank-singapore-cyberattack-what-customers-need-to-know"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Mistral AI confirmed an intruder accessed Vibe sandboxes and may have exposed customer source code and files",
+          "tldr": "Mistral AI told affected customers by email on Dec 24 and confirmed publicly on Dec 27 that an unidentified intruder accessed a limited number of Vibe sandboxes created on Nov 3–4, potentially exposing customer source code, uploaded files and session histories — per Reuters via CNA and The Hacker News.",
+          "source": "Reuters via CNA",
+          "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766",
+          "summary": "Mistral AI told affected customers by email on Dec 24 that an unidentified intruder had accessed a limited number of Vibe sandboxes created on Nov 3–4, and confirmed the incident publicly on Dec 27. The temporary cloud workspaces behind Vibe Code and Vibe Work may have held customer source code from connected GitHub repositories, files uploaded to Vibe, and Vibe session content and history; Mistral said it could not confirm precisely what data was present in each sandbox or what was actually copied. It said the access was contained within hours, stolen \"system credentials\" (per AFP) were revoked and every affected sandbox was decommissioned, affected customers were notified directly, and an independent investigation was conducted with \"the relevant authorities.\" It has not published an advisory, named the authorities, or given a detection date, entry vector or number of affected customers; it said data shared after Nov 4 was unaffected. A separate May 2026 breach tied to the Mini Shai-Hulud supply-chain campaign affected some of its code repositories.",
+          "details": [
+            "Disclosure: Mistral AI told affected customers by email on Dec 24 that an unidentified intruder had accessed a limited number of Vibe sandboxes created on Nov 3–4, and confirmed the incident publicly on Dec 27; coverage continued Dec 27–28.",
+            "Potential data: the temporary cloud workspaces behind Vibe Code and Vibe Work may have held customer source code from connected GitHub repositories, files uploaded to Vibe, and Vibe session content and history; Mistral said it could not confirm precisely what data was present in each sandbox or what was actually copied.",
+            "Response: it said the access was contained within hours, stolen \"system credentials\" (per AFP) were revoked and every affected sandbox was decommissioned; affected customers were notified directly, and an independent investigation was conducted with \"the relevant authorities.\"",
+            "Not disclosed: it has not published an advisory, named the authorities, or given a detection date, entry vector or number of affected customers; it said data shared after Nov 4 was unaffected.",
+            "Context: a separate May 2026 breach tied to the Mini Shai-Hulud supply-chain campaign affected some of its code repositories.",
+            "Developing: how many customers; entry vector; whether source code or GitHub tokens were copied; no public evidence of misuse as of Dec 28."
+          ],
+          "links": [
+            {
+              "label": "Reuters via CNA — France's Mistral says security incident hit sandboxes (Dec 27 23:57 UTC)",
+              "url": "https://www.channelnewsasia.com/business/frances-mistral-says-security-incident-hit-sandboxes-6738766"
+            },
+            {
+              "label": "The Hacker News — Intruder breached Mistral AI's Vibe sandboxes (Dec 28 04:34 UTC)",
+              "url": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html"
+            },
+            {
+              "label": "SecurityWeek — Mistral AI discloses security breach affecting Vibe users (Dec 28 12:15 UTC)",
+              "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/"
+            },
+            {
+              "label": "The Next Web — Mistral Vibe sandbox security incident (Dec 27 20:10 UTC)",
+              "url": "https://thenextweb.com/news/mistral-vibe-sandbox-security-incident"
+            },
+            {
+              "label": "Numerama — Mistral AI warns Vibe users an intruder may have accessed their files (Dec 28 10:22 UTC, French)",
+              "url": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html"
+            },
+            {
+              "label": "BFM Business/AFP — Mistral reveals a November security incident (Dec 28 08:02 UTC, French)",
+              "url": "https://www.bfmtv.com/tech/cybersecurite/l-acces-non-autorise-de-tiers-a-ete-contenu-en-quelques-heures-le-champion-francais-de-l-ia-mistral-revele-avoir-ete-victime-d-un-incident-de-securite-en-novembre_AD-202612280157.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "n0n named 15 healthcare and insurance organisations and set a Dec 31 publication deadline",
+          "tldr": "The ransomware group n0n (rendered \"N0n\" by leak trackers) named 15 hospitals, health insurers and other organisations from its anonymous \"Company #405\"–\"#424\" batch, setting a Dec 31 00:15 UTC publication deadline; none of the organisations had confirmed a breach — per Ransomware.live, RansomLook and hacked.com.",
+          "source": "hacked.com",
+          "url": "https://hacked.com/news/n0n-alliant-avmed-abbott-northwestern-claims/",
+          "summary": "n0n listed 15 organisations — 175 Hospital (Vietnam), Hospital Adventista de Belém (Brazil), Addington Hospital (South Africa), AAA Northeast (US), Hospital Italiano de Buenos Aires (Argentina), Geisinger (US), AG Insurance (Belgium), BIG direkt gesund (Germany), St. Elizabeth Healthcare (US), Med Center Health (US), CentraState Healthcare System (US), Antidote Health Plan of Arizona (US), Abbott Northwestern Hospital (US), AvMed (US) and Alliant Health Plans (US) — naming 15 of the entries previously posted anonymously on Dec 21 in its \"Company #405\"–\"#424\" batch; five entries in that batch remained unnamed. Ransomware.live and RansomLook recorded the posts between about 01:03 and 02:16 UTC, and each is marked \"NOT PAID — EXPOSED\" with a deadline of 00:15 UTC Dec 31 (7:15 p.m. ET Dec 30), per hacked.com and QPulse. Claims vary widely: Alliant says covered member records with full names, dates of birth, Social Security numbers, dependent records, Explanation of Benefits/claims, a broker registry and credentials; AvMed says member records plus portal profiles, eligibility records and a map of 30 member portal endpoints; Geisinger says one live patient portal record, 23 single sign-on session identities and a corpus of 3,220 domain records, 213 MyChart records and 99 employee records; Abbott Northwestern says one verified corporate identity; St. Elizabeth says a five-year physician credentialing record; CentraState says five W-2s with SSNs; 175 Hospital says 9,948 staff accounts. None of the organisations had confirmed a breach at the time of writing; Geisinger did not respond to the source. Ransomware.live and RansomLook caution that the listings are claims; BreachScout counted 16 n0n posts in its last 24-hour window.",
+          "details": [
+            "Listings: n0n (rendered \"N0n\" by leak trackers) listed 15 organisations — 175 Hospital (Vietnam), Hospital Adventista de Belém (Brazil), Addington Hospital (South Africa), AAA Northeast (US), Hospital Italiano de Buenos Aires (Argentina), Geisinger (US), AG Insurance (Belgium), BIG direkt gesund (Germany), St. Elizabeth Healthcare (US), Med Center Health (US), CentraState Healthcare System (US), Antidote Health Plan of Arizona (US), Abbott Northwestern Hospital (US), AvMed (US) and Alliant Health Plans (US) — naming 15 of the entries previously posted anonymously on Dec 21 in its \"Company #405\"–\"#424\" batch; five entries in that batch remained unnamed.",
+            "Timing: listings were posted about 01:03–02:16 UTC Dec 28; Ransomware.live and RansomLook recorded the posts, and each is marked \"NOT PAID — EXPOSED\" with a deadline of 00:15 UTC Dec 31 (7:15 p.m. ET Dec 30), per hacked.com and QPulse.",
+            "Claims: claims vary widely: Alliant says covered member records with full names, dates of birth, Social Security numbers, dependent records, Explanation of Benefits/claims, a broker registry and credentials; AvMed says member records plus portal profiles, eligibility records and a map of 30 member portal endpoints; Geisinger says one live patient portal record, 23 single sign-on session identities and a corpus of 3,220 domain records, 213 MyChart records and 99 employee records; Abbott Northwestern says one verified corporate identity; St. Elizabeth says a five-year physician credentialing record; CentraState says five W-2s with SSNs; 175 Hospital says 9,948 staff accounts.",
+            "Verification: none of the organisations had confirmed a breach at the time of writing; Geisinger did not respond to the source; Ransomware.live and RansomLook caution that the listings are claims; BreachScout counted 16 n0n posts in its last 24-hour window.",
+            "Developing: victim confirmations; data-volume claims; whether any listing is challenged; Dec 31 deadline."
+          ],
+          "links": [
+            {
+              "label": "hacked.com — n0n Alliant, AvMed and Abbott Northwestern claims (Dec 28 08:08 UTC)",
+              "url": "https://hacked.com/news/n0n-alliant-avmed-abbott-northwestern-claims/"
+            },
+            {
+              "label": "QPulse — n0n claims breach of Geisinger Healthcare System (Dec 28 01:41 UTC)",
+              "url": "https://qpulse.quasarcybertech.com/news/11964/ransomware-group-n0n-claims-breach-of-geisinger-healthcare-system"
+            },
+            {
+              "label": "QPulse — n0n claims data breach of Alliant Health Plans (Dec 28 01:37 UTC)",
+              "url": "https://qpulse.quasarcybertech.com/news/11955/n0n-ransomware-group-claims-data-breach-of-alliant-health-plans"
+            },
+            {
+              "label": "The Night Desk — Geisinger (Dec 28 02:14 UTC)",
+              "url": "https://www.securityyy.com/en/incidents/10uttg71am"
+            },
+            {
+              "label": "cybercrime.works — n0n victim list",
+              "url": "https://cybercrime.works/groups/n0n"
+            },
+            {
+              "label": "Ransomware.live — n0n group",
+              "url": "https://www.ransomware.live/group/N0n"
+            },
+            {
+              "label": "RansomLook — n0n (Dec 28)",
+              "url": "https://www.ransomlook.io/group/N0N"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "Blackboard said an SSO configuration issue allowed unauthorised access and began restoring its LMS",
+          "tldr": "Blackboard took Blackboard LMS offline globally at 04:47 EST Dec 26 after discovering \"unauthorised access to a limited number of customer LMS environments via a configuration issue in single sign on,\" began restoration at 19:00 EST Dec 27, and said at 08:35 EST Dec 28 that all LMS instances were restored except for the small number of customers impacted and notified — per Blackboard's status page and SecurityWeek.",
+          "source": "Blackboard",
+          "url": "https://status.blackboard.com/",
+          "summary": "Blackboard took Blackboard LMS offline globally at 04:47 EST Dec 26 after discovering \"unauthorised access to a limited number of customer LMS environments via a configuration issue in single sign on,\" and said by 13:06 EST Dec 27 it was identifying impacted customers, which it believed to be an isolated subset. CEO Matthew Pittinsky's letter, posted Dec 27, said the company had contacted all institutions it believed were directly affected and that outside those institutions \"no unauthorised access to data occurred.\" The company said the data access was not platform-wide, rotated potentially exposed credentials, engaged an outside forensics firm, and tested security updates to be in place before service returns. Blackboard began restoration at 19:00 EST Dec 27, expected 24–36 hours for most customers, and said some customers and partners would need configuration changes — including signing both the SAML response and the assertion — before access is restored; the SAML signed-assertion update previously scheduled for Dec 31 would be part of the release. At 08:35 EST Dec 28 Blackboard said all LMS instances were restored except for the small number of customers impacted and notified. The LMS had been offline about 35 hours as of Dec 27. Blackboard has not named the institutions, said how many were directly affected, described the data involved or whether it was copied, or named the actor.",
+          "details": [
+            "Incident and cause: Blackboard took Blackboard LMS offline globally at 04:47 EST Dec 26 after discovering \"unauthorised access to a limited number of customer LMS environments via a configuration issue in single sign on\"; it said by 13:06 EST Dec 27 it was identifying impacted customers, which it believed to be an isolated subset.",
+            "CEO letter: CEO Matthew Pittinsky's letter, posted Dec 27, said the company had contacted all institutions it believed were directly affected and that outside those institutions \"no unauthorised access to data occurred.\"",
+            "Response: the company said the data access was not platform-wide, rotated potentially exposed credentials, engaged an outside forensics firm, and tested security updates to be in place before service returns.",
+            "Restoration: Blackboard began restoration at 19:00 EST Dec 27, expected 24–36 hours for most customers, and said some customers and partners would need configuration changes — including signing both the SAML response and the assertion — before access is restored; the SAML signed-assertion update previously scheduled for Dec 31 would be part of the release; at 08:35 EST Dec 28 Blackboard said all LMS instances were restored except for the small number of customers impacted and notified; the LMS had been offline about 35 hours as of Dec 27.",
+            "Not disclosed: Blackboard has not named the institutions, said how many were directly affected, described the data involved or whether it was copied, or named the actor.",
+            "Developing: identity and number of directly affected institutions; data copied; full incident report promised after restoration."
+          ],
+          "links": [
+            {
+              "label": "Blackboard status page — LMS service status (Dec 28 08:35 EST)",
+              "url": "https://status.blackboard.com/"
+            },
+            {
+              "label": "ForeThreat — Blackboard LMS security incident (updated Dec 27 21:24 EST)",
+              "url": "https://forethreat.com/news/blackboard-lms-security-incident-offline-dec-2026/"
+            },
+            {
+              "label": "SecurityWeek — Blackboard breach triggers global learning platform outage (Dec 28 09:04 UTC)",
+              "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/"
+            },
+            {
+              "label": "CASRAI — Blackboard single sign-on cause; institutions' data; signed SAML (Dec 28 01:24 UTC)",
+              "url": "https://casrai.org/news/blackboard-single-sign-on-cause-institutions-data-signed-saml-2026"
+            },
+            {
+              "label": "SecurityReview — Blackboard says single sign-on issue allowed unauthorized access to some (Dec 28 10:22 UTC)",
+              "url": "https://securityreview.com/news/blackboard-says-single-sign-on-issue-allowed-unauthorized-access-to-some"
+            },
+            {
+              "label": "iSec News — Blackboard restores services after single sign-on security incident (Dec 28 08:30 UTC)",
+              "url": "https://www.isec.news/2026/12/28/blackboard-restores-services-single-sign-on-security-incident/"
+            },
+            {
+              "label": "University of Reading incident status (Dec 28 11:36 GMT)",
+              "url": "https://itsstatus.reading.ac.uk/incidents/990190"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            },
+            {
+              "code": "61",
+              "name": "Educational Services"
+            }
+          ],
+          "title": "Springer Nature expected phased restoration starting the week of Dec 28 with websites still suspended",
+          "tldr": "Springer Nature said in a Dec 27, 21:20 CET notice that it uncovered evidence of a cybersecurity incident on Dec 24 and proactively shut down multiple systems and platforms, that it anticipates phased restoration starting the week of Dec 28, and that websites and publishing systems remain suspended; it said there is \"no evidence that research records have been impacted\" — per the company's investor notice and BleepingComputer.",
+          "source": "Springer Nature",
+          "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592",
+          "summary": "Springer Nature said in a press release issued Dec 27 at 21:20 CET that it uncovered evidence of a cybersecurity incident on Dec 24 and proactively shut down multiple systems and platforms, and that access is anticipated to be restored in phases starting the week of Dec 28. It said websites and publishing systems remain suspended and that there is \"no evidence that research records have been impacted,\" and that systems will be reinstated when investigations are complete. It did not repeat the Dec 25 statement's line that there was \"currently no evidence that customer data has been impacted,\" did not define \"research records,\" gave no date for full recovery and did not say which platforms return first. Nature, SpringerLink, BMC, Palgrave and the SNAPP submission and peer-review platform (used by more than 1,000 journals) returned 503 errors; BleepingComputer and CASRAI checked on Dec 28 and found the platforms still suspended. No cause, entry method, attacker or ransom demand has been disclosed, and no group had claimed responsibility.",
+          "details": [
+            "Notice: Springer Nature said in a press release issued Dec 27 at 21:20 CET that it uncovered evidence of a cybersecurity incident on Dec 24 and proactively shut down multiple systems and platforms, and that access is anticipated to be restored in phases starting the week of Dec 28.",
+            "Status: websites and publishing systems remain suspended; the company said there is \"no evidence that research records have been impacted,\" and that systems will be reinstated when investigations are complete.",
+            "Wording shift: it did not repeat the Dec 25 statement's line that there was \"currently no evidence that customer data has been impacted,\" did not define \"research records,\" gave no date for full recovery and did not say which platforms return first.",
+            "Outage: Nature, SpringerLink, BMC, Palgrave and the SNAPP submission and peer-review platform (used by more than 1,000 journals) returned 503 errors; BleepingComputer and CASRAI checked on Dec 28 and found the platforms still suspended.",
+            "Not disclosed: no cause, entry method, attacker or ransom demand has been disclosed, and no group had claimed responsibility.",
+            "Developing: which platform returns first; scope of manuscripts/review data and author accounts; cause and attribution."
+          ],
+          "links": [
+            {
+              "label": "Springer Nature investor notice — Notice of cybersecurity incident at Springer Nature (Dec 27 21:20 CET)",
+              "url": "https://ir.springernature.com/news/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592"
+            },
+            {
+              "label": "BleepingComputer — Academic publishing giant Springer Nature hit by cyberattack (Dec 28 12:23 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/"
+            },
+            {
+              "label": "CASRAI — Springer Nature phased restoration; research records (Dec 27 21:21 UTC)",
+              "url": "https://casrai.org/news/springer-nature-phased-restoration-research-records-2026"
+            },
+            {
+              "label": "SECNEWS — Springer Nature phased return after cyber incident (Dec 28 10:16 UTC)",
+              "url": "https://secnews.co.uk/2026/12/springer-nature-phased-return-cyber-incident/"
+            },
+            {
+              "label": "Infobae — Nature and SpringerLink remain offline after cyberattack (Dec 28 12:15 UTC, Spanish)",
+              "url": "https://www.infobae.com/tecno/2026/12/28/nature-y-springerlink-siguen-fuera-de-linea-por-un-ciberataque-a-su-editorial-desde-el-24-de-diciembre/"
+            },
+            {
+              "label": "DFIR Wire — Springer Nature takes platforms offline after Christmas Eve cyberattack (Dec 28 12:33 UTC)",
+              "url": "https://dfirwire.com/articles/springer-nature-takes-platforms-offline-after-christmas-eve-cyberattack"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "56",
+              "name": "Administrative and Support and Waste Management and Remediation Services"
+            }
+          ],
+          "title": "Prestige International finalised its October breach at about 10.6 million people",
+          "tldr": "Prestige International said on Dec 28 that a forensic investigation finalized the number of people affected by the Oct 29–30 intrusion into PremierNet2 at about 10,622,000 individuals — nearly double the up-to-5.5 million figure in its Nov 2 first report — saying the increase came from re-examining the data and changing the counting method rather than new unauthorised access — per the company's third report and Jiji.",
+          "source": "Prestige International",
+          "url": "https://www.bridge-salon.jp/upload/tekiji_pdf/T~~42900~000000~4302~0~20261228~1600~20261228504464G.pdf",
+          "summary": "Prestige International said on Dec 28 that a forensic investigation finalized the number of people affected by the Oct 29–30 intrusion into PremierNet2, a business system of subsidiary Prestige Core Solution, at about 10,622,000 individuals — up from the up-to-5.5 million figure in its Nov 2 first report. It said the increase came from re-examining the data and changing the counting method, not from new unauthorised access after containment on Oct 30: the earlier figure counted rows with contractor names (including duplicates and invalid values), while the final figure counts identifiable people after removing duplicates and test data, and adds family members, corporate contacts, and staff and partner contacts. The company said a third party exploited a program flaw on internet-facing PremierNet2 servers, that it found no intrusion before Oct 29 and no new access after Oct 30, and that it found no new categories of leaked information beyond the first two reports and only three credit-card numbers; no secondary misuse had been confirmed. It said PremierNet2 had been restarted in phases and that it filed a final report with Japan's Personal Information Protection Commission on Dec 28.",
+          "details": [
+            "Revision: Prestige International said on Dec 28 that a forensic investigation finalized the number of people affected by the Oct 29–30 intrusion into PremierNet2, a business system of subsidiary Prestige Core Solution, at about 10,622,000 individuals — up from the up-to-5.5 million figure in its Nov 2 first report.",
+            "Counting change: it said the increase came from re-examining the data and changing the counting method, not from new unauthorised access after containment on Oct 30: the earlier figure counted rows with contractor names (including duplicates and invalid values), while the final figure counts identifiable people after removing duplicates and test data, and adds family members, corporate contacts, and staff and partner contacts.",
+            "Intrusion: the company said a third party exploited a program flaw on internet-facing PremierNet2 servers, that it found no intrusion before Oct 29 and no new access after Oct 30, and that it found no new categories of leaked information beyond the first two reports and only three credit-card numbers; no secondary misuse had been confirmed.",
+            "Status: it said PremierNet2 had been restarted in phases and that it filed a final report with Japan's Personal Information Protection Commission on Dec 28.",
+            "Developing: individual notifications; credit-card issuers' response; earnings impact."
+          ],
+          "links": [
+            {
+              "label": "Prestige International third report — (Dec 28)",
+              "url": "https://www.bridge-salon.jp/upload/tekiji_pdf/T~~42900~000000~4302~0~20261228~1600~20261228504464G.pdf"
+            },
+            {
+              "label": "Prestige International notice — Japan IR (Dec 28)",
+              "url": "https://japanir.jp/en/company/company-4290/ir/4290-20261228-01_wp_general_ir/"
+            },
+            {
+              "label": "Jiji — (Dec 28)",
+              "url": "https://sp.m.jiji.com/article/show/3941514"
+            },
+            {
+              "label": "CyberSIXT — Prestige International 10 million (Dec 28 07:25 UTC)",
+              "url": "https://cybersixt.com/originals/prestige-international-10-million"
+            },
+            {
+              "label": "Tokyo Brief — Prestige International breach recount 10.6mn people (Dec 28 13:25 UTC)",
+              "url": "https://tokyobrief.com/articles/prestige-international-breach-recount-10-6mn-people"
+            },
+            {
+              "label": "TMC Insight — Data breach at Prestige International exposes 10.6 million people (Dec 28 12:33 UTC)",
+              "url": "https://insight.tmcnet.com/insight/data-breach-at-prestige-international-exposes-106-million-people-7ed15d"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Zurich Life Japan said unauthorised access exposed up to 1.5 million customer data items and kept portals offline",
+          "tldr": "Zurich Life Insurance Japan said on Dec 25 that it detected unauthorised third-party access on Dec 22 to its customer portal My Page/Z-Life and agent site Z-Navi, took both offline, and that up to 1.5 million data items may have leaked (a data-item count, not a headcount) — per the company's notice and ITmedia.",
+          "source": "Zurich Life Japan",
+          "url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225",
+          "summary": "Zurich Life Insurance Japan said on Dec 25 that it detected unauthorised third-party access on Dec 22 to its customer portal My Page/Z-Life and agent site Z-Navi, took both offline and cut internet access, and that up to 1.5 million data items may have leaked (a data-item count, not a headcount). Exposed fields include policy numbers, names, dates of birth, phone numbers, addresses, email addresses, customer numbers, agent codes and agent registration numbers; the company said bank account details, credit-card information, My Number identifiers and health information were not confirmed to have leaked. It said the access occurred between 19:00 Dec 21 and 15:00 Dec 22 Japan time, the cause is under investigation, no misuse had been confirmed, and it had reported to police; affected customers will be contacted individually. Both portals remained closed with no restart date.",
+          "details": [
+            "Disclosure: Zurich Life Insurance Japan said on Dec 25 that it detected unauthorised third-party access on Dec 22 to its customer portal My Page/Z-Life and agent site Z-Navi, took both offline and cut internet access; coverage continued Dec 25–28 (CNET Japan 04:55 UTC Dec 25, ITmedia 04:15 UTC Dec 25, hacked.com Dec 26 09:03 UTC, Cybernews Dec 28 09:04 UTC).",
+            "Scope: up to 1.5 million data items may have leaked (a data-item count, not a headcount).",
+            "Data: exposed fields include policy numbers, names, dates of birth, phone numbers, addresses, email addresses, customer numbers, agent codes and agent registration numbers; the company said bank account details, credit-card information, My Number identifiers and health information were not confirmed to have leaked.",
+            "Timing and response: the access occurred between 19:00 Dec 21 and 15:00 Dec 22 Japan time, the cause is under investigation, no misuse had been confirmed, and it had reported to police; affected customers will be contacted individually.",
+            "Status: both portals remained closed with no restart date.",
+            "Developing: cause; identity of affected individuals; notifications; portal restoration."
+          ],
+          "links": [
+            {
+              "label": "Zurich Life Japan notice — (Dec 25)",
+              "url": "https://www.zurichlife.co.jp/aboutus/pressrelease/2026/20261225"
+            },
+            {
+              "label": "Zurich Japan notice — (Dec 25)",
+              "url": "https://www.zurich.co.jp/aboutus/news/news/2026/1225/"
+            },
+            {
+              "label": "CNET Japan — (Dec 25 04:55 UTC, Japanese)",
+              "url": "https://japan.cnet.com/article/35257011/"
+            },
+            {
+              "label": "ITmedia — (Dec 25 04:15 UTC, Japanese)",
+              "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004408/"
+            },
+            {
+              "label": "hacked.com — Zurich Life Japan breach (Dec 26 09:03 UTC)",
+              "url": "https://hacked.com/news/zurich-life-japan-breach-insurance-enquiries/"
+            },
+            {
+              "label": "Cybernews — Zurich Life Japan data leak (Dec 28 09:04 UTC)",
+              "url": "https://cybernews.com/security/zurich-life-japan-data-leak/"
+            },
+            {
+              "label": "The Insurance Reporter — Zurich Life Japan breach (Dec 25 09:24 UTC)",
+              "url": "https://theinsurancereporter.com/global-insurance/zurich-life-japan-breach-1-5-million-data-items-exposed-portals-shut/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "J&T Banka restricted online banking and outgoing payments for 120,000 clients after cyberattacks",
+          "tldr": "J&T Banka said it has faced cyberattacks since Dec 25 and temporarily restricted internet and mobile banking and outgoing payments for all 120,000 clients in Czechia and Slovakia, while card payments and ATM withdrawals remained available and no client had suffered a financial loss; in a Dec 27 email to clients the bank also reported unauthorised access to some customers' personal data — per Radio Prague International and Lupa.cz.",
+          "source": "Radio Prague International",
+          "url": "https://english.radio.cz/jt-bank-restricts-online-services-following-cyberattacks-8906142",
+          "summary": "J&T Banka said it has faced cyberattacks since Dec 25 and temporarily restricted internet and mobile banking and the processing of outgoing payments for all 120,000 clients in Czechia and Slovakia as an exceptional security measure; card payments and ATM withdrawals remained available, and the bank said no client had suffered a financial loss. In a Dec 27 email to clients reported by Lupa.cz, the bank also said it had recorded unauthorised access to some customers' personal data, that it was investigating the exact scope and would inform those affected, and that it had taken security measures and warned of an increased risk of targeted fraud. Spokesperson Martin Tesař said services would be restored gradually once safe, with no timetable, and that the bank is in contact with regulators and investigators. Similar problems were reported at Roklen and Penta Bank; J&T's Croatian and German operations were not directly affected. The bank has not named an attacker or described the entry vector.",
+          "details": [
+            "Measures: J&T Banka said it has faced cyberattacks since Dec 25 and temporarily restricted internet and mobile banking and the processing of outgoing payments for all 120,000 clients in Czechia and Slovakia as an exceptional security measure; card payments and ATM withdrawals remained available, and the bank said no client had suffered a financial loss.",
+            "Data access: in a Dec 27 email to clients reported by Lupa.cz, the bank also said it had recorded unauthorised access to some customers' personal data, that it was investigating the exact scope and would inform those affected, and that it had taken security measures and warned of an increased risk of targeted fraud.",
+            "Restoration: spokesperson Martin Tesař said services would be restored gradually once safe, with no timetable, and that the bank is in contact with regulators and investigators.",
+            "Sector context: similar problems were reported at Roklen and Penta Bank; J&T's Croatian and German operations were not directly affected.",
+            "Not disclosed: the bank has not named an attacker or described the entry vector.",
+            "Developing: data scope; entry vector; service restoration."
+          ],
+          "links": [
+            {
+              "label": "Radio Prague International — J&T Bank restricts online services following cyberattacks (Dec 28 05:48 UTC)",
+              "url": "https://english.radio.cz/jt-bank-restricts-online-services-following-cyberattacks-8906142"
+            },
+            {
+              "label": "ČT24 — J&T Banka faces cyberattacks (Dec 27 17:09 UTC, Czech)",
+              "url": "https://ct24.ceskatelevize.cz/clanek/domaci/jt-banka-celi-kyberutokum-omezila-internetove-i-mobilni-bankovnictvi-380780"
+            },
+            {
+              "label": "Lupa.cz — Czech bank restricts banking and payments after cyberattack; customer data leaked (Dec 27 21:49 UTC, Czech)",
+              "url": "https://www.lupa.cz/aktuality/ceska-banka-po-kyberutoku-vypla-bankovnictvi-i-platby-unikla-data-zakazniku/"
+            },
+            {
+              "label": "CyberSIXT — J&T Banka cyberattack (Dec 27 17:24 UTC)",
+              "url": "https://cybersixt.com/originals/jt-banka-cyberattack"
+            },
+            {
+              "label": "TASR — (Dec 27, Slovak)",
+              "url": "https://www.tasr.sk/tasr-clanok/TASR:2026122700000244"
+            },
+            {
+              "label": "e15 — J&T Banka faces cyberattacks (Dec 27 20:32 UTC, Czech)",
+              "url": "https://www.e15.cz/byznys/finance-a-bankovnictvi/j-t-banka-celi-kyberutokum-omezila-sluzby-vsem-120-tisicum-klientu-1438408"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "China began reviewing its first comprehensive AI law, a six-chapter, 81-article draft",
+          "tldr": "China's draft Artificial Intelligence Law was submitted to the Standing Committee of the 14th National People's Congress for its first reading on Dec 28, the first comprehensive national AI law; Xinhua said the draft has six chapters and 81 articles and covers AI development, governance and international cooperation, balancing development with security — per Xinhua and SCMP.",
+          "source": "Xinhua",
+          "url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html",
+          "summary": "China's draft Artificial Intelligence Law was submitted to the Standing Committee of the 14th National People's Congress for its first reading on Dec 28, the first comprehensive national AI law. State news agency Xinhua said the draft has six chapters and 81 articles and covers AI development, governance and international cooperation, balancing development with security and establishing a tiered and category-based governance mechanism plus a system to prevent and address safety risks across the AI lifecycle. It proposes ethics and safety-governance principles, special governance rules for \"critical AI,\" a national coordination mechanism, support for innovation and application, and legal liability for those who fail safety obligations or endanger AI's own safety. Xinhua, Reuters and SCMP said the session runs Monday to Thursday and that a revised draft is expected to be published for public comment next month before a second review; the draft does not specify which models count as critical AI.",
+          "details": [
+            "First reading: China's draft Artificial Intelligence Law was submitted to the Standing Committee of the 14th National People's Congress for its first reading on Dec 28, the first comprehensive national AI law; State news agency Xinhua said the draft has six chapters and 81 articles and covers AI development, governance and international cooperation.",
+            "Approach: it balances development with security and establishes a tiered and category-based governance mechanism plus a system to prevent and address safety risks across the AI lifecycle.",
+            "Proposals: ethics and safety-governance principles, special governance rules for \"critical AI,\" a national coordination mechanism, support for innovation and application, and legal liability for those who fail safety obligations or endanger AI's own safety.",
+            "Next steps: Xinhua, Reuters and SCMP said the session runs Monday to Thursday and that a revised draft is expected to be published for public comment next month before a second review; the draft does not specify which models count as critical AI.",
+            "Developing: revised text after first review; definition of \"critical AI\"; public-comment period; enforcement provisions."
+          ],
+          "links": [
+            {
+              "label": "Xinhua — (Dec 28 14:15 UTC)",
+              "url": "https://english.news.cn/20261228/8da61002ce054943b336062eeeba8564/c.html"
+            },
+            {
+              "label": "NPC — (Dec 28, Chinese)",
+              "url": "http://www.npc.gov.cn/npc/c2/c30834/202612/t20261228_459499.html"
+            },
+            {
+              "label": "SCMP — China's top legislature begins reviewing first comprehensive AI law (Dec 28 09:55 UTC)",
+              "url": "https://www.scmp.com/news/china/politics/article/3379549/chinas-top-legislature-begins-reviewing-first-comprehensive-ai-law"
+            },
+            {
+              "label": "Reuters via Investing.com — China submits draft AI bill to top legislature for first review (Dec 28 02:28 UTC)",
+              "url": "https://www.investing.com/news/stock-market-news/china-submits-draft-ai-bill-to-top-legislature-for-first-review-xinhua-reports-5104235"
+            },
+            {
+              "label": "Anadolu Agency — China unveils landmark draft law on artificial intelligence (Dec 28 12:44 UTC)",
+              "url": "https://www.aa.com.tr/en/economy/china-unveils-landmark-draft-law-on-artificial-intelligence/4173228"
+            },
+            {
+              "label": "Lianhe Zaobao — China's draft AI law goes to top legislature for first reading (Dec 28 02:44 UTC)",
+              "url": "https://www.zaobao.com.sg/en/news/china/chinas-draft-ai-law-goes-top-legislature-first-reading"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-27",
       "items": [
