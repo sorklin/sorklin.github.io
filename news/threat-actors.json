@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-04",
+  "updated": "2026-12-28",
   "generated_from": "threat-actors-2025-2026/dossiers — regenerate with scripts/build-threat-actors.mjs; never hand-edit",
   "actors": [
     {
@@ -11739,8 +11739,9 @@
       "name": "Famous Chollima",
       "category": "China-nexus + DPRK",
       "roster_row": "C26",
-      "compiled": "2026-12-04",
-      "profile_md": "## 1. Group profile\n\n**Aliases:** [object Object], [object Object], [object Object], [object Object], [object Object], [object Object], [object Object]\n[object Object]\n\n**Scope:** [object Object]\n\n**Current status:** undefined",
+      "compiled": "2026-12-28",
+      "alias_map_md": "Alias map (overlap edges — never equivalences).: CrowdStrike's FAMOUS CHOLLIMA is an umbrella wider than any other vendor's cluster, and houses split the two arms differently. CrowdStrike — name \"FAMOUS CHOLLIMA\" (formerly \"BadClone\"); community identifiers listed on its profile: \"Jasper Sleet\", \"Wagemole\", \"UNC5267\", \"NICKEL TAPESTRY\", \"PurpleDelta\", \"UNC5342\", \"Storm-1877\", \"Void Dokkaebi\", \"Contagious Interview\", \"PurpleBravo\", \"Gwisin Gang\", \"Tenacious Pungsan\". Microsoft — \"Jasper Sleet\" (formerly \"Storm-0287\") is the remote IT-worker activity; \"Coral Sleet\" (formerly \"Storm-1877\") is a separate DPRK cluster using job/interview lures, malicious npm packages and, since April 2026, trojanized private GitHub repositories. Unit 42 — \"Wagemole\" (CL-STA-0241, fraudulent job-seekers) and \"Contagious Interview\" (CL-STA-0240, fake recruiters), attributed to DPRK with high and moderate confidence respectively. Google/Mandiant — \"UNC5267\" (IT workers) and \"UNC5342\" (Contagious Interview). Recorded Future — \"PurpleDelta\" (North Korean IT workers) vs \"PurpleBravo\" (Contagious Interview; formerly \"TAG-120\"), tracked separately with documented intersections. ESET — \"WageMole\" (IT workers) vs \"DeceptiveDevelopment\" (fake recruiters, overlapping Contagious Interview); ESET assesses with medium confidence they are separate but cooperating groups. Trend Micro — \"Void Dokkaebi\" for the fake-recruiter cluster (Trend says it is also tracked as Famous Chollima). Sophos — \"NICKEL TAPESTRY\" for the IT-worker schemes (its alias list includes Famous Chollima, Jasper Sleet, Wagemole, PurpleDelta, Storm-0287 and UNC5267). Government — the 18 Sep 2026 joint advisory uses \"WaterPlum\" for the \"Contagious Interview\" actor and tracks North Korean IT workers separately. CrowdStrike is the only house that treats both arms as one group; the other names are partial overlaps, so an event labelled \"Famous Chollima\" does not automatically equal Jasper Sleet, Contagious Interview or WaterPlum. CrowdStrike profile · Microsoft naming table · Unit 42, 2023-11-21 · Recorded Future, 2026-01-21 · ESET, 2025-09-25 · Trend Micro, 2026-04-21 · Sophos NICKEL TAPESTRY · IC3 joint advisory, 2026-09-18 · CTI Academy, 2026-09-29",
+      "profile_md": "## 1. Group profile\n\n- **What it is.** **FAMOUS CHOLLIMA** is CrowdStrike's name for a North Korea-linked, state-sponsored adversary **active since at least 2018**, formerly tracked by CrowdStrike as the \"BadClone\" activity cluster. CrowdStrike assesses it likely conducts operations on behalf of North Korea's **Munitions Industry Department (MID)**, which funds and oversees the DPRK's missile and nuclear weapons programme, and describes two lines of activity: illicit freelance/full-time IT employment that generates salary income for the regime — CrowdStrike says it \"primarily conducts operations to illicitly obtain freelance or full-time equivalent (FTE) work\" — and fake-recruiter malware campaigns; the profile also links it to the custom malware families **BeaverTail** and **InvisibleFerret**. [CrowdStrike profile](https://www.crowdstrike.com/en-us/adversaries/famous-chollima/) · [CTI Academy, 2026-09-29](https://ctiacademy.io/blog/north-korean-it-workers)\n- **Objective and motivation.** **State-sponsored financial gain.** The employment arm turns fraudulent salaries — and, where access permits, stolen data and extortion — into DPRK revenue; the fake-recruiter arm steals cryptocurrency, browser credentials and developer access. CrowdStrike lists Objective \"Financial Gain\", Motivation \"State-Sponsored\". Microsoft says the workers are \"primarily focused on revenue generation\" and may also steal intellectual property, source code or trade secrets, sometimes extorting employers. [CrowdStrike profile](https://www.crowdstrike.com/en-us/adversaries/famous-chollima/) · [Microsoft, 2025-06-30](https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/) · [Microsoft, 2026-10-29](https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/)\n- **Alias map (overlap edges — never equivalences).** CrowdStrike's FAMOUS CHOLLIMA is an **umbrella wider than any other vendor's cluster**, and houses split the two arms differently. **CrowdStrike** — name \"FAMOUS CHOLLIMA\" (formerly \"BadClone\"); community identifiers listed on its profile: \"Jasper Sleet\", \"Wagemole\", \"UNC5267\", \"NICKEL TAPESTRY\", \"PurpleDelta\", \"UNC5342\", \"Storm-1877\", \"Void Dokkaebi\", \"Contagious Interview\", \"PurpleBravo\", \"Gwisin Gang\", \"Tenacious Pungsan\". **Microsoft** — \"Jasper Sleet\" (formerly \"Storm-0287\") is the remote IT-worker activity; \"Coral Sleet\" (formerly \"Storm-1877\") is a separate DPRK cluster using job/interview lures, malicious npm packages and, since April 2026, trojanized private GitHub repositories. **Unit 42** — \"Wagemole\" (CL-STA-0241, fraudulent job-seekers) and \"Contagious Interview\" (CL-STA-0240, fake recruiters), attributed to DPRK with high and moderate confidence respectively. **Google/Mandiant** — \"UNC5267\" (IT workers) and \"UNC5342\" (Contagious Interview). **Recorded Future** — \"PurpleDelta\" (North Korean IT workers) vs \"PurpleBravo\" (Contagious Interview; formerly \"TAG-120\"), tracked separately with documented intersections. **ESET** — \"WageMole\" (IT workers) vs \"DeceptiveDevelopment\" (fake recruiters, overlapping Contagious Interview); ESET assesses with medium confidence they are separate but cooperating groups. **Trend Micro** — \"Void Dokkaebi\" for the fake-recruiter cluster (Trend says it is also tracked as Famous Chollima). **Sophos** — \"NICKEL TAPESTRY\" for the IT-worker schemes (its alias list includes Famous Chollima, Jasper Sleet, Wagemole, PurpleDelta, Storm-0287 and UNC5267). **Government** — the 18 Sep 2026 joint advisory uses \"WaterPlum\" for the \"Contagious Interview\" actor and tracks North Korean IT workers separately. CrowdStrike is the only house that treats both arms as one group; the other names are partial overlaps, so an event labelled \"Famous Chollima\" does not automatically equal Jasper Sleet, Contagious Interview or WaterPlum. [CrowdStrike profile](https://www.crowdstrike.com/en-us/adversaries/famous-chollima/) · [Microsoft naming table](https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming) · [Unit 42, 2023-11-21](https://unit42.paloaltonetworks.com/two-campaigns-by-north-korea-bad-actors-target-job-hunters/) · [Recorded Future, 2026-01-21](https://www.recordedfuture.com/research/purplebravos-targeting-it-software-supply-chain) · [ESET, 2025-09-25](https://www.eset.com/us/about/newsroom/research/eset-research-deep-dive-deceptivedevelopment-virusbulletin/) · [Trend Micro, 2026-04-21](https://www.trendmicro.com/en_us/research/26/d/void-dokkaebi-uses-fake-job-interview-lure-to-spread-malware-via-code-repositories.html) · [Sophos NICKEL TAPESTRY](https://www.sophos.com/en-us/threat-profiles/nickel-tapestry) · [IC3 joint advisory, 2026-09-18](https://www.ic3.gov/CSA/2026/260918.pdf) · [CTI Academy, 2026-09-29](https://ctiacademy.io/blog/north-korean-it-workers)\n- **Attribution and structure.** CrowdStrike assesses \"likely\" MID. The **18 Sep 2026 joint advisory** (Japan NPA/NCO, FBI, DC3, Australia ASD/ACSC, Germany BND/BfV) adds that the NPA and FBI assess **WaterPlum actors and some North Korean IT workers operate under the 313 General Bureau of the MID**, and that the two overlap operationally (shared IP addresses; \"in some cases the same people\") — a government-level link between the arms, but only partial personnel overlap, not one roster. MITRE ATT&CK has **no group page for FAMOUS CHOLLIMA**; it separately tracks \"Contagious Interview\" as **G1052**, which does not list FAMOUS CHOLLIMA among its associated groups. CrowdStrike keeps FAMOUS CHOLLIMA distinct from **LABYRINTH CHOLLIMA** (Lazarus): job-themed \"Dream Job\" activity attributed to Lazarus is not merged here. [IC3 joint advisory, 2026-09-18](https://www.ic3.gov/CSA/2026/260918.pdf) · [CTI Academy, 2026-09-29](https://ctiacademy.io/blog/north-korean-it-workers) · [CrowdStrike profile](https://www.crowdstrike.com/en-us/adversaries/famous-chollima/)\n- **Operating model — arm 1: fraudulent remote IT workers.** Workers use stolen, rented or fabricated identities (identity documents, résumés, GitHub/LinkedIn portfolios), AI-edited photos and voice-changing during interviews, and witting facilitators. After hiring, company laptops are routed to U.S. **laptop farms** (false stolen-laptop reports, last-minute relocation claims, staffing-company channels), where facilitators install remote-access tooling — AnyDesk, TeamViewer, RustDesk, PiKVM/TinyPilot, Google Chrome Remote Desktop, VS Code Dev Tunnels — and workers connect from abroad via VPN/proxy/VPS. Microsoft says North Korea has \"deployed thousands of remote IT workers ... in software and web development\"; CrowdStrike recorded **304 incidents in 2024** (nearly 40% insider-threat operations) and **320+ incidents in the 12 months to 30 June 2026**, a **220% year-over-year increase**. [Microsoft, 2025-06-30](https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/) · [CrowdStrike 2025 Global Threat Report](https://go.crowdstrike.com/rs/281-OBQ-266/images/CrowdStrikeGlobalThreatReport2025.pdf) · [CyberScoop, 2025-08-04](https://cyberscoop.com/crowdstrike-north-korean-operatives/)\n- **Operating model — arm 2: fake recruiters (\"Contagious Interview\" / \"DeceptiveDevelopment\" / \"Void Dokkaebi\").** Operators pose as employers on job and freelance platforms, run online interviews or coding assessments, and induce targets to run trojanized code: malicious npm/Node.js packages, `.vscode/tasks.json` tasks that execute on folder open, malicious GitHub/GitLab/Bitbucket repositories, ClickFix prompts. Recent waves added **worm-like repository propagation** (injected obfuscated JavaScript, commit tampering, backdated force-pushes) and blockchain-staged payloads (Tron/Aptos/Binance Smart Chain). Observed payloads include **BeaverTail**, **InvisibleFerret**, **OtterCookie**, **OtterCandy**, **StoatWaffle**, **GolangGhost**, **PylangGhost**, **WeaselStore** and **DEV#POPPER**. [Unit 42, 2023-11-21](https://unit42.paloaltonetworks.com/two-campaigns-by-north-korea-bad-actors-target-job-hunters/) · [Microsoft, 2026-03-11](https://www.microsoft.com/en-us/security/blog/2026/03/11/contagious-interview-malware-delivered-through-fake-developer-job-interviews/) · [Trend Micro, 2026-04-21](https://www.trendmicro.com/en_us/research/26/d/void-dokkaebi-uses-fake-job-interview-lure-to-spread-malware-via-code-repositories.html) · [Cisco Talos, 2025-10-16](https://blog.talosintelligence.com/beavertail-and-ottercookie/) · [IC3 joint advisory, 2026-09-18](https://www.ic3.gov/CSA/2026/260918.pdf)\n- **Scale and impact.** The 18 Sep 2026 joint advisory reports WaterPlum actors infected **at least 30,000 devices in more than 100 countries**, exfiltrated funds or credentials from **over 7,000 cryptocurrency wallets**, and transferred **JPY 1.7 billion (≈ US$10.71 million)** to the DPRK; it also notes some WaterPlum actors work as IT workers on corporate web systems for clients. [IC3 joint advisory, 2026-09-18](https://www.ic3.gov/CSA/2026/260918.pdf)\n- **Recent trajectory (2025 → December 2026).** AI is embedded across the operation: Microsoft (29 Oct 2026) rates \"Jasper Sleet\" and \"Coral Sleet\" as **operationalized** AI adopters (AI-generated personas/résumés, face-swaps and voice-changing, AI coding tools; Coral Sleet's GitHub-repository trojanization built from April 2026), and CrowdStrike reported genAI use \"across all stages\" in 2025. Enforcement escalated in late 2026: **Operation Lonestar Roundup** (searches of 40+ Texas residences, ~187 laptops/KVMs; announced 13 Oct), an **Ohio indictment of 14 defendants** (>70 U.S. companies, ≈US$3 million; 13 Oct), **OFAC sanctions of 10 individuals and one entity** (28 Oct) plus an earlier March 2026 action (6 individuals, 2 entities), and guilty pleas by U.S. facilitators (Kurrle, 28 Oct; Nolte, plea 26 Oct, plea order 22 Dec). From May 2026 CrowdStrike observed **device-hash spoofing** (e.g., a video-capture card posing as a webcam) and reuse of disguised devices across victims; DOJ/FBI note workers increasingly recruit U.S. facilitators and subcontract work to third-country freelancers. On 27 Dec 2026 ESET presented \"Jucheware\", a study of the time-tracking, communications and VPN tools North Korean IT workers use on their own machines (CallRT/TaskView, Hopmon/NetProvider, OConnect/NetKey/Hangro) — a rare look at the worker-side infrastructure of the scheme. [CrowdStrike, 2026-10-13](https://www.crowdstrike.com/en-us/blog/fbi-disrupts-famous-chollima-operation-with-crowdstrike-assistance/) · [DOJ, 2026-10-13](https://www.justice.gov/opa/pr/justice-department-announces-coordinated-actions-combat-north-korean-remote-it-worker) · [Treasury, 2026-10-28](https://home.treasury.gov/news/press-releases/sb0669) · [Treasury, 2026-03-12](https://home.treasury.gov/news/press-releases/sb0416) · [Microsoft, 2026-10-29](https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/) · [ESET/40C3, 2026-12-27](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) · [USAO EDVA, 2026-10-28](https://www.justice.gov/usao-edva/pr/defense-contractor-employee-pleads-guilty-aiding-north-korean-remote-it-scheme) · [CourtListener, 2026-12-22](https://storage.courtlistener.com/recap/gov.uscourts.ohnd.332641/gov.uscourts.ohnd.332641.22.0.pdf)\n- **Current status (as of 2026-12-28).** **Active and adapting.** CrowdStrike says FAMOUS CHOLLIMA's U.S. operations are \"ongoing\" and that the September disruption \"will likely slow ... operations only in the immediate areas where the laptop farms were shut down and is unlikely to create long-lasting effects\"; the fake-recruiter arm continues to evolve AI-assisted tooling and repository propagation. No takedown of the group itself, and no disruption of the fake-recruiter arm, is reported in the sources collected. [CrowdStrike, 2026-10-13](https://www.crowdstrike.com/en-us/blog/fbi-disrupts-famous-chollima-operation-with-crowdstrike-assistance/) · [Microsoft, 2026-10-29](https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/) · [Trend Micro, 2026-04-21](https://www.trendmicro.com/en_us/research/26/d/void-dokkaebi-uses-fake-job-interview-lure-to-spread-malware-via-code-repositories.html)\n- **What this dossier covers.** Sections 2–5 map explicitly stated behaviors across both arms; because MITRE has no FAMOUS CHOLLIMA group page, §3 anchors each technique to a vendor- or government-published statement and flags analyst mappings as inference. §2 events through 2026-10-13 were compiled 2026-12-04; the late-2026 additions were added 2026-12-28.",
       "events": [
         {
           "group": "2025",
@@ -12093,6 +12094,79 @@
             {
               "label": "justice.gov",
               "url": "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-actions-combat-north-korean-remote-it-worker"
+            }
+          ]
+        },
+        {
+          "group": "2026",
+          "title": "2026-10-28 — Treasury sanctions 10 individuals and one entity over DPRK IT-worker networks",
+          "text_md": "(ecosystem-inferred): OFAC designated facilitators and IT workers based in the DPRK and Russia — the First Financial and Technical Development Center (FFTDC), Alis delegation leads Kim Ki Hyok and Kim Hyo Dong, Russian intermediaries Vitold Obertas and Ilya Boykov, and six Russia-based IT workers Treasury says generated over $750,000 for the FFTDC since 2025. Treasury describes the networks as using cryptocurrency, money laundering and \"emerging technologies, including artificial intelligence tools\"; the action builds on OFAC's 12 March 2026 designation of a separate IT-worker network. Sanctions are designations, not criminal convictions, and the entities are not established as Famous Chollima subunits. — [home.treasury.gov](https://home.treasury.gov/news/press-releases/sb0669) · [home.treasury.gov](https://home.treasury.gov/news/press-releases/sb0416)",
+          "claim_type": "ecosystem-inferred",
+          "claim_note": "ecosystem-inferred",
+          "sources": [
+            {
+              "label": "home.treasury.gov",
+              "url": "https://home.treasury.gov/news/press-releases/sb0669"
+            },
+            {
+              "label": "home.treasury.gov",
+              "url": "https://home.treasury.gov/news/press-releases/sb0416"
+            }
+          ]
+        },
+        {
+          "group": "2026",
+          "title": "2026-10-28 — Former defense-contractor employee pleads guilty to facilitating the scheme",
+          "text_md": "(ecosystem-inferred): John Allen Kurrle Jr., 62, who held an active Top Secret clearance with SCI access while employed by a U.S. defense contractor (June–August 2025), pleaded guilty in the Eastern District of Virginia to conspiracy to commit wire fraud: he let foreign individuals apply for remote roles under his identity (and a third person's identity), received victim-company laptops at his Gainesville home, and enabled remote access from abroad; the applications produced nine job offers. Sentencing is set for 28 January 2027; the plea is an adjudicated outcome for this facilitator, not a finding about the wider Famous Chollima organisation. — [justice.gov](https://www.justice.gov/usao-edva/pr/defense-contractor-employee-pleads-guilty-aiding-north-korean-remote-it-scheme)",
+          "claim_type": "ecosystem-inferred",
+          "claim_note": "ecosystem-inferred",
+          "sources": [
+            {
+              "label": "justice.gov",
+              "url": "https://www.justice.gov/usao-edva/pr/defense-contractor-employee-pleads-guilty-aiding-north-korean-remote-it-scheme"
+            }
+          ]
+        },
+        {
+          "group": "2026",
+          "title": "2026-10-29 — Microsoft: Jasper Sleet and Coral Sleet have \"operationalized\" AI",
+          "text_md": "(vendor-attributed): Microsoft placed both clusters in its top AI-adoption tier, citing AI-built personas/résumés and interview support for Jasper Sleet and AI-assisted tooling for Coral Sleet — including a workflow, in place since April 2026, to trojanize private GitHub repositories; Microsoft also notes Jasper Sleet uses repeatable AI-assisted résumé workflows to scale applications and sustain multiple personas. — [microsoft.com](https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/)",
+          "claim_type": "vendor-attributed",
+          "claim_note": "vendor-attributed",
+          "sources": [
+            {
+              "label": "microsoft.com",
+              "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
+            }
+          ]
+        },
+        {
+          "group": "2026",
+          "title": "2026-12-22 — Trey Michael Nolte's guilty plea accepted in Ohio facilitator case",
+          "text_md": "(ecosystem-inferred): a federal court entered an order accepting Nolte's guilty plea (plea hearing 26 October 2026) to wire-fraud, money-laundering and identity-theft counts arising from a scheme that hosted company-issued laptops for DPRK IT workers and moved their wages overseas; sentencing is pending. The case sits within the Ohio facilitator prosecutions announced 13 October 2026. — [storage.courtlistener.com](https://storage.courtlistener.com/recap/gov.uscourts.ohnd.332641/gov.uscourts.ohnd.332641.22.0.pdf)",
+          "claim_type": "ecosystem-inferred",
+          "claim_note": "ecosystem-inferred",
+          "sources": [
+            {
+              "label": "storage.courtlistener.com",
+              "url": "https://storage.courtlistener.com/recap/gov.uscourts.ohnd.332641/gov.uscourts.ohnd.332641.22.0.pdf"
+            }
+          ]
+        },
+        {
+          "group": "2026",
+          "title": "2026-12-27 — ESET presents \"Jucheware\", the software North Korean IT workers use",
+          "text_md": "(ecosystem-inferred; context — IT-worker scheme, not a named Famous Chollima operation): at the 40C3 conference, ESET researchers Peter Kálnai and Ettore Bordoni described the everyday DPRK-built software surfacing through IT-worker machines — time-tracking/activity monitoring (CallRT/TaskView), audio/video communication (Hopmon/NetProvider) and VPN/network access (OConnect/NetKey/Hangro) — noting silent persistence and missing EULAs. The talk is about worker-side tooling; tool names are hunting leads pending ESET's written research. — [media.ccc.de](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers) · [events.ccc.de](https://events.ccc.de/congress/2026/hub/en/event/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)",
+          "claim_type": "ecosystem-inferred",
+          "claim_note": "ecosystem-inferred; context — IT-worker scheme, not a named Famous Chollima operation",
+          "sources": [
+            {
+              "label": "media.ccc.de",
+              "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
+            },
+            {
+              "label": "events.ccc.de",
+              "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
             }
           ]
         }
@@ -12508,6 +12582,94 @@
       ],
       "sources": [
         {
+          "label": "CrowdStrike profile",
+          "url": "https://www.crowdstrike.com/en-us/adversaries/famous-chollima/"
+        },
+        {
+          "label": "CTI Academy, 2026-09-29",
+          "url": "https://ctiacademy.io/blog/north-korean-it-workers"
+        },
+        {
+          "label": "Microsoft, 2025-06-30",
+          "url": "https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/"
+        },
+        {
+          "label": "Microsoft, 2026-10-29",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/29/tracking-ai-adoption-in-north-korean-threat-actor-tradecraft/"
+        },
+        {
+          "label": "Microsoft naming table",
+          "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
+        },
+        {
+          "label": "Unit 42, 2023-11-21",
+          "url": "https://unit42.paloaltonetworks.com/two-campaigns-by-north-korea-bad-actors-target-job-hunters/"
+        },
+        {
+          "label": "Recorded Future, 2026-01-21",
+          "url": "https://www.recordedfuture.com/research/purplebravos-targeting-it-software-supply-chain"
+        },
+        {
+          "label": "ESET, 2025-09-25",
+          "url": "https://www.eset.com/us/about/newsroom/research/eset-research-deep-dive-deceptivedevelopment-virusbulletin/"
+        },
+        {
+          "label": "Trend Micro, 2026-04-21",
+          "url": "https://www.trendmicro.com/en_us/research/26/d/void-dokkaebi-uses-fake-job-interview-lure-to-spread-malware-via-code-repositories.html"
+        },
+        {
+          "label": "Sophos NICKEL TAPESTRY",
+          "url": "https://www.sophos.com/en-us/threat-profiles/nickel-tapestry"
+        },
+        {
+          "label": "IC3 joint advisory, 2026-09-18",
+          "url": "https://www.ic3.gov/CSA/2026/260918.pdf"
+        },
+        {
+          "label": "CrowdStrike 2025 Global Threat Report",
+          "url": "https://go.crowdstrike.com/rs/281-OBQ-266/images/CrowdStrikeGlobalThreatReport2025.pdf"
+        },
+        {
+          "label": "CyberScoop, 2025-08-04",
+          "url": "https://cyberscoop.com/crowdstrike-north-korean-operatives/"
+        },
+        {
+          "label": "Microsoft, 2026-03-11",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/03/11/contagious-interview-malware-delivered-through-fake-developer-job-interviews/"
+        },
+        {
+          "label": "Cisco Talos, 2025-10-16",
+          "url": "https://blog.talosintelligence.com/beavertail-and-ottercookie/"
+        },
+        {
+          "label": "CrowdStrike, 2026-10-13",
+          "url": "https://www.crowdstrike.com/en-us/blog/fbi-disrupts-famous-chollima-operation-with-crowdstrike-assistance/"
+        },
+        {
+          "label": "DOJ, 2026-10-13",
+          "url": "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-actions-combat-north-korean-remote-it-worker"
+        },
+        {
+          "label": "Treasury, 2026-10-28",
+          "url": "https://home.treasury.gov/news/press-releases/sb0669"
+        },
+        {
+          "label": "Treasury, 2026-03-12",
+          "url": "https://home.treasury.gov/news/press-releases/sb0416"
+        },
+        {
+          "label": "ESET/40C3, 2026-12-27",
+          "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
+        },
+        {
+          "label": "USAO EDVA, 2026-10-28",
+          "url": "https://www.justice.gov/usao-edva/pr/defense-contractor-employee-pleads-guilty-aiding-north-korean-remote-it-scheme"
+        },
+        {
+          "label": "CourtListener, 2026-12-22",
+          "url": "https://storage.courtlistener.com/recap/gov.uscourts.ohnd.332641/gov.uscourts.ohnd.332641.22.0.pdf"
+        },
+        {
           "label": "home.treasury.gov",
           "url": "https://home.treasury.gov/news/press-releases/jy2790"
         },
@@ -12530,10 +12692,6 @@
         {
           "label": "justice.gov",
           "url": "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote"
-        },
-        {
-          "label": "microsoft.com",
-          "url": "https://www.microsoft.com/en-us/security/blog/2025/06/30/jasper-sleet-north-korean-remote-it-workers-evolving-tactics-to-infiltrate-organizations/"
         },
         {
           "label": "home.treasury.gov",
@@ -12576,14 +12734,6 @@
           "url": "https://www.microsoft.com/en-us/security/blog/2026/03/06/ai-as-tradecraft-how-threat-actors-operationalize-ai/"
         },
         {
-          "label": "learn.microsoft.com",
-          "url": "https://learn.microsoft.com/en-us/defender-xdr/microsoft-threat-actor-naming"
-        },
-        {
-          "label": "microsoft.com",
-          "url": "https://www.microsoft.com/en-us/security/blog/2026/03/11/contagious-interview-malware-delivered-through-fake-developer-job-interviews/"
-        },
-        {
           "label": "socket.dev",
           "url": "https://socket.dev/blog/contagious-interview-campaign-spreads-across-5-ecosystems"
         },
@@ -12604,20 +12754,12 @@
           "url": "https://www.justice.gov/opa/pr/two-us-nationals-sentenced-facilitating-fraudulent-remote-information-technology-worker-0"
         },
         {
-          "label": "crowdstrike.com",
-          "url": "https://www.crowdstrike.com/en-us/blog/fbi-disrupts-famous-chollima-operation-with-crowdstrike-assistance/"
+          "label": "events.ccc.de",
+          "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers"
         },
         {
-          "label": "ic3.gov",
-          "url": "https://www.ic3.gov/CSA/2026/260918.pdf"
-        },
-        {
-          "label": "justice.gov",
-          "url": "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-actions-combat-north-korean-remote-it-worker"
-        },
-        {
-          "label": "FAMOUS CHOLLIMA adversary profile",
-          "url": "https://www.crowdstrike.com/en-us/adversaries/famous-chollima/"
+          "label": "DeceptiveDevelopment and North Korean IT workers: from primitive crypto theft to sophisticated AI-based deception (Virus Bulletin 2025 paper)",
+          "url": "https://virusbulletin.com/uploads/pdf/conference/vb2025/papers/DeceptiveDevelopment-and-North-Korean-IT-workers-from-primitive-crypto-theft-to-sophisticated-AI-based-deception.pdf"
         }
       ]
     },
