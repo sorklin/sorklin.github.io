@@ -104,6 +104,10 @@ index.html                     the front site: Daily Brief + About + Projects on
 assets/css/brief.css           all styling for index.html
 assets/js/brief.js             feed parsing, rendering, filters, paging, routing, motion
 assets/js/brief-cloud.js       word-cloud name detection for the brief
+threat-actors/index.html       threat-actor directory + #/actor/<id> dossier pages
+assets/css/threat-actors.css   styling for the /threat-actors/ page
+assets/js/threat-actors.js     threat-actor feed loader, directory, routing, markdown rendering
+news/threat-actors.json        generated threat-actor dossier feed — never hand-edit
 news/index.html                redirect stub (old news page, incl. #story- / #day- anchors)
 news/deep-dive/index.html      redirect stub (old /news/deep-dive/?s=<slug> links)
 about/index.html               redirect stub (→ /#/about)
@@ -139,8 +143,9 @@ git history — `git show pre-refresh:index.html` (or the tag itself) gets them 
 The nav and footer are **duplicated HTML in the chrome pages** (`projects/rthunder/`,
 `projects/sorkgpt/`, `404.html` — `grep -l "nav-links" */index.html 404.html` finds them). This is a
 static site with no templating and no build step; injecting them with JavaScript would give search
-engines and no-JS visitors an empty page. The front page (`index.html`) carries its own nav and
-footer inline — change a menu item there and in the chrome pages that still show it.
+engines and no-JS visitors an empty page. The front page (`index.html`) and the threat-actors page
+carry their own nav and footer inline — change a menu item in both, and in the chrome pages that
+still show it.
 
 ---
 
@@ -164,6 +169,19 @@ routes — `/#/story/<date>/<n>` for a story, `/#/dive/<slug>` for a deep dive,
 `/#/day/<date>` for one edition — and the old `/news/…` addresses redirect to
 them. Publisher links open in a new tab and appear only under **Sources**
 (and in a card's accordion); the title always opens the on-site page.
+
+---
+
+## Threat actors
+
+`/threat-actors/` is the directory page over `news/threat-actors.json` (generated from the dossier
+project, never hand-edited). `assets/js/threat-actors.js` fetches the feed
+(`cache: 'no-store'`), renders the searchable/filterable card directory, and turns each card into
+`/threat-actors/#/actor/<id>` using the same `article-head` / `article-cols` layout as a deep dive.
+Markdown in the dossier fields is rendered to DOM nodes (links open in a new tab; internal `*.md`
+cross-links map to another actor in the directory). The page uses the front page's `brief.css` plus
+`assets/css/threat-actors.css`; its header/footer are duplicated from `index.html` with a
+"Threat actors" nav item. `scripts/check.mjs` validates the feed shape (section 5e).
 
 ---
 

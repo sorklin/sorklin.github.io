@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Threat actors · The Sorklin Group</title>
+<meta name="description" content="Dossiers on the threat actors tracked in the Daily Brief: group profiles, timelines, ATT&amp;CK techniques, disputed claims and sources.">
+<meta property="og:title" content="Threat actors · The Sorklin Group">
+<meta property="og:description" content="Dossiers on the threat actors tracked in the Daily Brief: group profiles, timelines, ATT&amp;CK techniques, disputed claims and sources.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.sorklin.com/threat-actors/">
+<link rel="canonical" href="https://www.sorklin.com/threat-actors/">
+<meta name="theme-color" content="#f4f6f8">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=IBM+Plex+Sans:wght@400;600&family=IBM+Plex+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&family=DM+Sans:wght@400;600&display=swap">
+<link rel="stylesheet" href="/assets/css/brief.css">
+<link rel="stylesheet" href="/assets/css/threat-actors.css">
+</head>
+<body class="pin">
+<a class="ta-skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/#/">
+      <svg width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <rect x="1" y="1" width="34" height="34" rx="8" fill="none" stroke-width="2"/>
+        <path class="curve" d="M8 10 C 20 11, 15 27, 29 27" fill="none" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name hue" aria-label="The Sorklin Group">The <span class="scramble" aria-hidden="true"><span class="sizer">Sorklin</span><span>Sorklin</span></span> Group</span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="/#/">Today</a>
+      <a href="/#/dives">Deep dives</a>
+      <a href="/threat-actors/" aria-current="page">Threat actors</a>
+      <a href="/#/about">About</a>
+      <a href="https://www.linkedin.com/in/brendan-j-fitzpatrick/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section id="view-browse">
+  <div class="ta-hero">
+    <div class="wrap">
+      <div class="ta-hero-grid">
+        <div class="ta-hero-copy">
+          <p class="eyebrow">Sorklin Research · Threat actors</p>
+          <h1>Threat actors, <span class="hue">on the record.</span></h1>
+          <p class="lead">Dossiers on the groups that show up in the Daily Brief — who they are, what they have done, and how sure the public record is. Start with a name, a sector, or a technique.</p>
+        </div>
+        <aside class="ta-hero-aside">
+          <p><strong><span data-stat="total">148</span> actors</strong> tracked · <strong><span data-stat="dossiers">117</span> full dossiers</strong> · <span data-stat="longTail">30</span> long-tail profiles.</p>
+          <p>Compiled from public reporting and vendor advisories. Snapshot <span data-meta="updated">4 Dec 2026</span>.</p>
+        </aside>
+      </div>
+      <div class="ta-stat-row">
+        <div class="ta-stat"><b data-stat="total">148</b><span>actors</span></div>
+        <div class="ta-stat"><b data-stat="dossiers">117</b><span>full dossiers</span></div>
+        <div class="ta-stat"><b data-stat="longTail">30</b><span>long-tail</span></div>
+        <div class="ta-stat"><b data-stat="categories">6</b><span>categories</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap ta-browse">
+    <div class="tabs-row" id="category-tabs" role="group" aria-label="Filter by category"></div>
+    <div class="ta-tools">
+      <input type="search" class="control search" id="search" placeholder="Search actors, aliases, techniques" aria-label="Search threat actors">
+      <select class="control" id="sort" aria-label="Sort threat actors">
+        <option value="name">Sort: A–Z</option>
+        <option value="category">Sort: category</option>
+        <option value="sources">Sort: most sources</option>
+        <option value="events">Sort: most timeline entries</option>
+      </select>
+      <button type="button" class="control" id="clear">Clear</button>
+    </div>
+    <p class="ta-count" id="count" role="status">Loading the roster…</p>
+    <div class="ta-grid" id="grid"></div>
+    <p class="ta-empty" id="empty" hidden></p>
+  </div>
+</section>
+
+<section id="view-detail" hidden>
+  <div class="wrap ta-detail" id="detail"></div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>Brendan Fitzpatrick, CISSP, CRISC. Product owner for quantification at Axio.</span>
+    <span>Entries are generated automatically. Linked articles belong to their publishers. No cookies or trackers.</span>
+    <button type="button" class="theme-link" id="theme">Switch to Signal colours</button>
+  </div>
+</footer>
+
+<button type="button" class="to-top" id="to-top" aria-label="Back to top" title="Back to top" hidden><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V5M5 12l7-7 7 7"/></svg></button>
+
+<script src="/assets/js/threat-actors.js"></script>
+</body>
+</html>

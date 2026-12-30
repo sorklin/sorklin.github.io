@@ -39,7 +39,7 @@ const required = [
   "cyber-risk-quant/index.html", "cyber-security/index.html", "projects/index.html",
   "projects/dnd-shop/index.html", "projects/rthunder/index.html",
   "projects/rthunder/play/index.html", "projects/sorkgpt/index.html",
-  "about/index.html", "news/index.html",
+  "about/index.html", "news/index.html", "threat-actors/index.html",
 ];
 const missing = required.filter((r) => !existsSync(path.join(ROOT, r)));
 if (missing.length) missing.forEach((m) => bad("missing required file: " + m));
@@ -52,6 +52,7 @@ if (localOnly.length) note(`local tooling absent, fine if gitignored: ${localOnl
 // like links (they are neither).
 const STANDALONE = [
   "index.html",                     // the refresh: single-page brief, own stylesheet (brief.css)
+  "threat-actors/index.html",       // actor directory: brief.css plus threat-actors.css
   "projects/dnd-shop/index.html",   // vendored single-file app, own chrome
   "projects/rthunder/play/index.html", // game page: full-viewport, no site chrome
   "projects/rthunder/play/probe.html", // developer diagnostic
