@@ -383,6 +383,7 @@ if (!existsSync(taPath)) {
     if (typeof ta !== "object" || ta === null || Array.isArray(ta)) throw new Error("root must be an object");
     if (ta.version !== 1) throw new Error("version must be 1");
     if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ta.updated || ""))) throw new Error("updated must be YYYY-MM-DD (a date, never a timestamp)");
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(ta.last_updated || ""))) throw new Error("last_updated must be YYYY-MM-DD (a date, never a timestamp)");
     if (!Array.isArray(ta.actors)) throw new Error("actors must be an array");
     const ids = new Set();
     let linkCount = 0, eventCount = 0, attackCount = 0;
@@ -393,6 +394,7 @@ if (!existsSync(taPath)) {
       if (ids.has(a.id)) throw new Error(`duplicate actor id ${a.id}`);
       ids.add(a.id);
       if (typeof a.name !== "string" || !a.name.trim()) throw new Error(`${where}.name missing`);
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(String(a.last_updated || ""))) bad(`${where}.last_updated missing or not YYYY-MM-DD`);
       if (a.entry_type !== undefined && !["dossier", "long-tail", "cross-reference stub"].includes(a.entry_type)) {
         warn(`${where}.entry_type "${a.entry_type}" is unknown`);
       }
