@@ -1,7 +1,550 @@
 {
   "version": 3,
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "days": [
+    {
+      "date": "2026-12-30",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Google said an attacker exploited an employee credential to copy code from two Gemini 4 models",
+          "tldr": "Google said on Dec 29 that on Dec 24–25 an attacker gained unauthorized external access to a standalone cloud testing environment hosting Gemini models and \"exploited a vulnerability involving an employee credential\" to obtain copies of code from versions of Gemini 4 Hydrogen and Gemini 4 Carbon; Alphabet told the SEC the incident was material, and the Financial Times reported the FBI is investigating — per Google's blog post and SEC filing, CNBC and The Decoder (the FBI report is single-source via The Decoder).",
+          "source": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "summary": "Google said on Dec 29 that on Dec 24 and 25 an attacker gained unauthorized external access to a standalone cloud testing environment hosting Gemini models and \"exploited a vulnerability involving an employee credential\" to obtain copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon. Google said its security teams blocked the attacker's access, found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" and had no indication the attacker reached any other models — including its unreleased next-generation offerings. It said products and operations continue normally and that it is working with law enforcement to investigate and identify the attacker. Alphabet reported the incident to the SEC and described it as material in the filing; The Decoder and The New Stack report that the Financial Times said the FBI is investigating and that a person familiar with the matter said it would be difficult to recreate either model from the stolen code alone — that FBI report is single-source via The Decoder. Google did not say whether model weights were copied, how much code was taken, or how the employee credential was exploited; it said it has seen \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.\"",
+          "details": [
+            "Incident: Google said on Dec 29 that on Dec 24 and 25 an attacker gained unauthorized external access to a standalone cloud testing environment hosting Gemini models and \"exploited a vulnerability involving an employee credential\" to obtain copies of code from versions of two widely available models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
+            "No evidence of tampering: Google said its security teams blocked the attacker's access, found \"no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data,\" and had no indication the attacker reached any other models — including its unreleased next-generation offerings; it said products and operations continue normally and that it is working with law enforcement to investigate and identify the attacker.",
+            "SEC filing: Alphabet reported the incident to the SEC and described it as material in the filing.",
+            "Investigation: The Financial Times reported the FBI is investigating and that a person familiar with the matter said it would be difficult to recreate either model from the stolen code alone — that report is single-source via The Decoder. Google said it has seen \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.\"",
+            "Not disclosed: whether model weights were copied, how much code was taken, how the employee credential was exploited, and whether other AI labs have suffered similar code theft.",
+            "Developing: attacker identity and law-enforcement action; whether model weights were copied; how the employee credential was exploited."
+          ],
+          "links": [
+            {
+              "label": "Google — Unauthorized exfiltration from a testing environment (Dec 29)",
+              "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+            },
+            {
+              "label": "CNBC — Google says attacker stole code of Gemini AI models in cyber breach (Dec 29 16:11 UTC)",
+              "url": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html"
+            },
+            {
+              "label": "BleepingComputer — Google confirms hackers stole Gemini 4 AI model code in breach (Dec 29 15:00 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/"
+            },
+            {
+              "label": "The Record — Google Gemini cyberattack (Dec 29 15:55 UTC)",
+              "url": "https://therecord.media/google-gemini-cyberattack-ai"
+            },
+            {
+              "label": "CyberScoop — Google SEC disclosure on Gemini 4 Carbon and Hydrogen code theft (Dec 29 17:37 UTC)",
+              "url": "https://cyberscoop.com/google-sec-disclosure-gemini-4-carbon-hydrogen-code-theft-breach/"
+            },
+            {
+              "label": "AP — Google AI hack (Dec 30 07:59 UTC)",
+              "url": "https://apnews.com/article/google-ai-hack-cyber-a51f30e04f8287febea1b03cefcbf938"
+            },
+            {
+              "label": "BBC — Google AI code theft (Dec 30 01:21 UTC)",
+              "url": "https://www.bbc.com/news/articles/cw3dd82971jgo"
+            },
+            {
+              "label": "The Decoder — Alphabet calls the Gemini code theft material but won't say whether model weights were stolen too (Dec 30 10:08 UTC)",
+              "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
+            },
+            {
+              "label": "The Register — Google cries thief as attacker steals code from two AI models (Dec 29 23:24 UTC)",
+              "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581"
+            },
+            {
+              "label": "The New Stack — Google Gemini code theft (Dec 30 13:30 UTC)",
+              "url": "https://thenewstack.io/google-gemini-code-theft/"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Anthropic disabled and removed an undisclosed device-scanning module from Claude Desktop",
+          "tldr": "Anthropic said it had ended a \"fraud prevention test\" that ran in Claude Desktop from Dec 15 to Dec 27 on fewer than 10% of Free, Pro, Max and Ultra accounts, removed the module in Dec 28 app releases and said it would delete the data collected except where legally required to keep it — per Anthropic's support article, CNBC and Axios.",
+          "source": "Anthropic",
+          "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+          "summary": "Anthropic said it had ended a \"fraud prevention test\" that ran in Claude Desktop from Dec 15 to Dec 27 on fewer than 10% of Free, Pro, Max and Ultra accounts, and would delete the data collected except where legally required to keep it. It said the test did not run on Team or Enterprise plans, API accounts or Claude Code in the terminal, and \"did not read your chats, documents, or anything you typed.\" According to Anthropic, the module — called \"Umber Finch\" by researchers — collected hashed device identifiers (machine IDs, hardware serial numbers, a TPM public key), hardware details, OS and security settings, network settings including whether a VPN or proxy was in use, region settings, whether the device was remotely managed, and whether certain tools used to disguise a device were present. Anthropic said the code was \"broader than the test required\" and \"could have allowed for access to data that we did not collect,\" and apologized; a researcher found the encrypted module and Axios's code review found it could also check whether a screen was locked, count keypresses and mouse/scroll activity within Claude over a five-second period, check disk encryption and antivirus, and could run checks without an app update. Anthropic said the test had aimed at account farms and resale of access to banned users or unsupported regions. The company did not disclose how many accounts were included or confirm the research's count of 136 data fields; it said the iOS and Android apps had similar code that is now off and will be removed in future updates. Critics including CrowdStrike CEO George Kurtz attacked the disclosure, and The Pragmatic Engineer's Gergely Orosz likened the tool to \"spyware\"; Anthropic staff member Addy Osmani apologized and said the code was broader than it needed to be.",
+          "details": [
+            "Test and removal: Anthropic said it had ended a \"fraud prevention test\" that ran in Claude Desktop from Dec 15 to Dec 27, that the module was removed in Dec 28 app releases, and that it would delete the data collected except where legally required to keep it.",
+            "Scope: the test ran on fewer than 10% of Free, Pro, Max and Ultra accounts; it did not run on Team or Enterprise plans, API accounts or Claude Code in the terminal; Anthropic said it \"did not read your chats, documents, or anything you typed.\"",
+            "Data collected: hashed device identifiers (machine IDs, hardware serial numbers, a TPM public key), hardware details, OS and security settings, network settings including whether a VPN or proxy was in use, region settings, whether the device was remotely managed, and whether certain tools used to disguise a device were present.",
+            "Code review: researchers called the module \"Umber Finch\"; Axios's review found it could also check whether a screen was locked, count keypresses and mouse/scroll activity within Claude over a five-second period, check disk encryption and antivirus, and run checks without an app update. Anthropic said the code was \"broader than the test required\" and \"could have allowed for access to data that we did not collect.\"",
+            "Reaction: critics including CrowdStrike CEO George Kurtz attacked the disclosure; Gergely Orosz of The Pragmatic Engineer likened the tool to \"spyware\"; Anthropic staff member Addy Osmani apologized and said the code was broader than it needed to be.",
+            "Not disclosed: how many accounts were included or whether the research's count of 136 data fields is correct; Anthropic said the iOS and Android apps had similar code that is now off and will be removed in future updates.",
+            "Developing: regulator inquiries; the promised \"more transparent\" approach; whether any data was accessed or retained beyond Anthropic's account."
+          ],
+          "links": [
+            {
+              "label": "Anthropic — Removing a fraud prevention test from Claude (Dec 29)",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            },
+            {
+              "label": "CNBC — Anthropic Claude Desktop fraud test privacy backlash (Dec 29 14:58 UTC)",
+              "url": "https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html"
+            },
+            {
+              "label": "Axios — Anthropic backlash over Claude secret tracking tool (Dec 29 10:10 UTC)",
+              "url": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool"
+            },
+            {
+              "label": "The Verge — Anthropic Claude Umber Finch module device scanner (Dec 29 11:11 UTC)",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner"
+            },
+            {
+              "label": "The Guardian — Anthropic fraud prevention test and AI users' data (Dec 29 21:57 UTC)",
+              "url": "https://www.theguardian.com/technology/2026/dec/29/anthropic-fraud-prevention-test-ai-users-data-scan"
+            },
+            {
+              "label": "CyberScoop — Anthropic removes system fingerprinting check and apologizes (Dec 29 17:34 UTC)",
+              "url": "https://cyberscoop.com/anthropic-removes-system-fingerprinting-check-claude-apps-apology/"
+            },
+            {
+              "label": "BleepingComputer — Anthropic says hidden Claude code data collector impacts 10 percent of users (Dec 29 14:43 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/"
+            },
+            {
+              "label": "Los Angeles Times — Hidden scanner found in Claude app (Dec 29 11:00 UTC)",
+              "url": "https://www.latimes.com/business/technology/story/2026-12-29/hidden-scanner-found-in-claude-app-raises-questions-about-ai-privacy"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "42",
+              "name": "Wholesale Trade"
+            }
+          ],
+          "title": "RS Group said a cyber security incident disrupted its EMEA and Asia Pacific operations",
+          "tldr": "RS Group plc said it identified and took immediate action to contain a cyber security incident impacting its EMEA and Asia Pacific operations; digital commerce websites taken offline as a precaution had been restored, other Services & Solutions propositions were returning through a \"phased and secure recovery process over the coming weeks,\" and the one-off revenue impact is unlikely to be greater than £100 million — per the company's LSE RNS statement and Reuters.",
+          "source": "RS Group",
+          "url": "https://www.londonstockexchange.com/en/news/article/RS1/statement-regarding-cyber-security-incident/5b50-ec-da-29-20-434fbf",
+          "summary": "RS Group plc said it identified and took immediate action to contain and manage a cyber security incident impacting its EMEA and Asia Pacific operations, and engaged external cybersecurity specialists to support the investigation, data security and full resumption of operations. It said the incident had been contained and that digital commerce websites in EMEA and Asia Pacific that were taken offline as a precaution had been restored, while other Services & Solutions propositions would return through a \"phased and secure recovery process over the coming weeks.\" All distribution centres remained operational and affected customers were being directed to alternative ordering channels. RS said there had been no material impact on trading to date, but the phased recovery was expected to cause ongoing disruption for some customers in Q4; the one-off revenue impact is unlikely to be greater than £100 million, and FY 2027 adjusted profit before tax is now expected toward the lower end of the analysts' forecast range of £242 million to £286 million, before any insurance recoveries. The company has cyber insurance including business interruption cover. The statement did not say when the incident began, what the attack method was, whether data was accessed, whether ransomware was involved, or whether the Americas were affected; no group had claimed it. Reuters reported shares fell and that RS reported £2.88 billion in revenue in fiscal 2026; MarketWatch put the early share fall at about 7.7%.",
+          "details": [
+            "Incident: RS Group plc said it identified and took immediate action to contain and manage a cyber security incident impacting its EMEA and Asia Pacific operations, and engaged external cybersecurity specialists to support the investigation, data security and full resumption of operations.",
+            "Containment and status: the incident had been contained; digital commerce websites in EMEA and Asia Pacific that were taken offline as a precaution had been restored, while other Services & Solutions propositions would return through a \"phased and secure recovery process over the coming weeks\"; all distribution centres remained operational and affected customers were being directed to alternative ordering channels.",
+            "Financial impact: no material impact on trading to date, but the phased recovery was expected to cause ongoing disruption for some customers in Q4; the one-off revenue impact is unlikely to be greater than £100 million; FY 2027 adjusted profit before tax is now expected toward the lower end of the analysts' forecast range of £242 million to £286 million, before any insurance recoveries; the company has cyber insurance including business interruption cover.",
+            "Markets: Reuters reported shares fell; RS reported £2.88 billion in revenue in fiscal 2026; MarketWatch put the early share fall at about 7.7%.",
+            "Not disclosed: when the incident began, the attack method, whether data was accessed, whether ransomware was involved, or whether the Americas were affected; no group had claimed it.",
+            "Developing: incident start date, entry vector, data scope, attribution and ransom; which Services & Solutions products remain down; FY 2027 insurance recovery."
+          ],
+          "links": [
+            {
+              "label": "RS Group — Statement regarding cyber security incident (LSE RNS, Dec 30 07:00 UTC)",
+              "url": "https://www.londonstockexchange.com/en/news/article/RS1/statement-regarding-cyber-security-incident/5b50-ec-da-29-20-434fbf"
+            },
+            {
+              "label": "Reuters via MWC/Syndication — UK industrial supplier RS Group expects profit, sales hit after cyber security incident (Dec 30 07:56 UTC)",
+              "url": "https://d2233.cms.socastsrm.com/2026/12/30/uk-industrial-supplier-rs-group-expects-profit-sales-hit-after-cyber-security-incident/"
+            },
+            {
+              "label": "City AM — FTSE 250 distributor braces for up to £100m hit from cybersecurity incident (Dec 30 08:50 UTC)",
+              "url": "https://www.cityam.com/ftse-250-distributor-braces-for-up-to-100m-hit-from-cybersecurity-incident/"
+            },
+            {
+              "label": "MarketWatch — RS Group shares fall after company becomes latest cyberattack victim (Dec 30 08:53 UTC)",
+              "url": "https://www.marketwatch.com/story/rs-group-shares-fall-after-company-becomes-latest-cyberattack-victim-54e43f0a"
+            },
+            {
+              "label": "RTTNews — RS Group sees FY27 adjusted pretax profit at lower end of forecast after cyber incident (Dec 30 07:47 UTC)",
+              "url": "https://www.rttnews.com/3726007/rs-group-sees-fy27-adjusted-pretax-profit-at-lower-end-of-forecast-after-cyber-incident.aspx"
+            },
+            {
+              "label": "Investing.com — RS Group flags cyber incident hitting EMEA and Asia Pacific ops (Dec 30 07:35 UTC)",
+              "url": "https://www.investing.com/news/stock-market-news/rs-group-flags-cyber-incident-hitting-emea-and-asia-pacific-ops-5107119"
+            },
+            {
+              "label": "CyberSIXT — RS Group cyber incident (Dec 30 07:56 UTC)",
+              "url": "https://cybersixt.com/originals/rs-group-cyber-incident"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "48-49",
+              "name": "Transportation and Warehousing"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Bank of Valletta kept online and mobile banking suspended for a third day after a cyber incident exposed customer data",
+          "tldr": "Bank of Valletta (BOV) detected suspicious activity on Dec 27, suspended internet and mobile banking overnight and later said the confidentiality of \"certain customer information\" had been affected; by Dec 30 online and mobile banking remained unavailable for a third day while cards worked at ATMs and point-of-sale terminals, and BOV denied claims it had suffered a ransomware attack — per Times of Malta, MaltaToday and Reuters.",
+          "source": "Times of Malta",
+          "url": "https://timesofmalta.com/article/bov-suspends-banking-services-precaution-cyberattack-fears.1139129",
+          "summary": "Bank of Valletta (BOV), Malta's biggest bank, said it detected suspicious activity on Sunday Dec 27 that may be linked to a cybersecurity incident and, as a precaution, temporarily suspended BOV Internet Banking and BOV Mobile Banking overnight. It later said the confidentiality of \"certain customer information\" had been affected, and that the files involved contained some \"basic\" customer information; it said there was no indication that account credentials, PINs, passwords or transaction details had been accessed, and no evidence of unauthorised transactions or changes to account balances. On Dec 29 BOV denied claims circulating on social media that it had suffered a ransomware attack, saying the incident was \"not a ransomware incident or one that compromised any of our customer accounts.\" By Dec 30 online and mobile banking remained unavailable for a third day; cards worked at ATMs and point-of-sale terminals, online card payments worked except some requiring 3D Secure authentication, branches and 15 extended-hours branches were open, and Google Wallet, Apple Pay and BOV MobilePOS were operational. The Central Bank of Malta said it was helping banks process critical payments including salaries and pensions, and the government said public-sector salaries would be paid on time. Malta Public Transport, Virtu Ferries and Gozo Highspeed reported payment-processing problems because of the BOV disruption; EV charging points were also affected. BOV said it would not charge penalties for payments missed because of the outage and postponed new cheque and over-the-counter transfer tariffs. The bank has not said how many customers or what data was affected, has not attributed the incident, and has given no restoration date; it said it is working with the relevant authorities and regulators.",
+          "details": [
+            "Detection and suspension: Bank of Valletta (BOV) detected suspicious activity on Sunday Dec 27 that may be linked to a cybersecurity incident and, as a precaution, temporarily suspended BOV Internet Banking and BOV Mobile Banking overnight.",
+            "Data: the confidentiality of \"certain customer information\" was affected, and the files involved contained some \"basic\" customer information; BOV said there was no indication that account credentials, PINs, passwords or transaction details had been accessed, and no evidence of unauthorised transactions or changes to account balances.",
+            "Ransomware denial: on Dec 29 BOV denied claims circulating on social media that it had suffered a ransomware attack, saying the incident was \"not a ransomware incident or one that compromised any of our customer accounts.\"",
+            "Status: by Dec 30 online and mobile banking remained unavailable for a third day; cards worked at ATMs and point-of-sale terminals, online card payments worked except some requiring 3D Secure authentication, branches and 15 extended-hours branches were open, and Google Wallet, Apple Pay and BOV MobilePOS were operational.",
+            "Knock-on effects: the Central Bank of Malta said it was helping banks process critical payments including salaries and pensions, and the government said public-sector salaries would be paid on time; Malta Public Transport, Virtu Ferries and Gozo Highspeed reported payment-processing problems because of the BOV disruption; EV charging points were also affected; BOV said it would not charge penalties for payments missed because of the outage and postponed new cheque and over-the-counter transfer tariffs.",
+            "Not disclosed: how many customers or what data was affected; attribution; restoration date; BOV said it is working with the relevant authorities and regulators.",
+            "Developing: data scope, entry vector, whether any data was exfiltrated, restoration date and regulator inquiries."
+          ],
+          "links": [
+            {
+              "label": "Times of Malta — BOV suspends banking services as precaution amid cyberattack fears (Dec 28 05:30 UTC)",
+              "url": "https://timesofmalta.com/article/bov-suspends-banking-services-precaution-cyberattack-fears.1139129"
+            },
+            {
+              "label": "The Malta Independent — BOV suspends certain banking services as a precautionary measure (Dec 28)",
+              "url": "https://www.independent.com.mt/articles/2026-12-28/local-news/BOV-suspends-certain-banking-services-a-precautionary-measure-6736295788"
+            },
+            {
+              "label": "MaltaToday — BOV still battling cyber threats as it prioritises pension and salary payments (Dec 29 17:51 UTC)",
+              "url": "https://www.maltatoday.com.mt/news/national/146580/bov_still_battling_cyber_threats_says_it_will_prioritise_pension_salary_payments_"
+            },
+            {
+              "label": "Lovin Malta — BOV confirms customer information affected as online banking remains suspended (Dec 29 08:50 UTC)",
+              "url": "https://lovinmalta.com/news/local/bov-confirms-customer-information-affected-in-cybersecurity-incident-as-online-banking-remains-suspended/"
+            },
+            {
+              "label": "Malta Independent — BOV making progress in processing of payments after cyberattack (Dec 30 10:39 UTC)",
+              "url": "https://www.independent.com.mt/articles/2026-12-30/local-news/BOV-making-progress-in-processing-of-payments-after-cyber-attack-6736295847"
+            },
+            {
+              "label": "Reuters via Economic Times — Malta's biggest bank keeps online services suspended for third day over cyber fears (Dec 30 09:26 UTC)",
+              "url": "https://economictimes.indiatimes.com/tech/technology/maltas-biggest-bank-keeps-online-services-suspended-for-third-day-over-cyber-fears/articleshow/137165231.cms"
+            },
+            {
+              "label": "MaltaToday explainer — What we know so far about the cyber threats closing down digital banking services (Dec 30 12:10 UTC)",
+              "url": "https://www.maltatoday.com.mt/news/national/146588/what_we_know_so_far_about_the_cyber_threats_closing_down_digital_banking_services"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "44-45",
+              "name": "Retail Trade"
+            }
+          ],
+          "title": "Foodstuffs' New World and PAK'nSAVE online shopping stayed offline six days after a Christmas Eve breach attempt",
+          "tldr": "Foodstuffs said it detected malicious activity attempting to breach its digital infrastructure on Christmas Eve and proactively disabled customer websites; as of Dec 30 — six days later — online grocery shopping, the weekly mailers and some Club+ online services remained unavailable with no restoration timeframe, while New World and PAK'nSAVE stores stayed open and the supply chain operated normally — per Foodstuffs' updates, NZ Herald and Stuff.",
+          "source": "Foodstuffs",
+          "url": "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update",
+          "summary": "Foodstuffs, which owns New World, PAK'nSAVE, Four Square, Gilmours and Liquor Land, said it detected malicious activity attempting to breach its digital infrastructure on the afternoon and evening of Christmas Eve and proactively disabled its customer websites while its teams and specialist partners worked to confirm the attack had been defended. New World, PAK'nSAVE and Four Square stores remained open and the supply chain operated normally, but online grocery shopping, the weekly mailers and some Club+ online services were unavailable, and as of Dec 30 — six days later — there was still no restoration timeframe. Foodstuffs said there was \"no indication or evidence that customer data has been accessed\" but on Dec 25 said it had identified \"an apparent attempt by an unauthorised party to access a small number of customer invoices containing basic transaction information\" and that it was still working out whether any information was accessed or taken; it said there was no indication that sensitive personal information, passwords or account credentials were involved. A small number of orders placed before 4pm on Dec 24 could not be fulfilled. Foodstuffs has not named the attackers or described the attack type.",
+          "details": [
+            "Trigger: Foodstuffs, which owns New World, PAK'nSAVE, Four Square, Gilmours and Liquor Land, said it detected malicious activity attempting to breach its digital infrastructure on the afternoon and evening of Christmas Eve and proactively disabled its customer websites while its teams and specialist partners worked to confirm the attack had been defended.",
+            "Impact: New World, PAK'nSAVE and Four Square stores remained open and the supply chain operated normally, but online grocery shopping, the weekly mailers and some Club+ online services were unavailable; as of Dec 30, six days later, there was still no restoration timeframe.",
+            "Invoice attempt: on Dec 25 Foodstuffs said it had identified \"an apparent attempt by an unauthorised party to access a small number of customer invoices containing basic transaction information\" and that it was still working out whether any information was accessed or taken; it said there was no indication that sensitive personal information, passwords or account credentials were involved.",
+            "Customer data: Foodstuffs said there was \"no indication or evidence that customer data has been accessed.\"",
+            "Orders: a small number of orders placed before 4pm on Dec 24 could not be fulfilled.",
+            "Not disclosed: the attackers or the attack type.",
+            "Developing: attack vector and attribution; whether the invoice access succeeded; when online shopping and Club+ return; whether any customer notifications will be required."
+          ],
+          "links": [
+            {
+              "label": "Foodstuffs — Grocery supply and online shopping update (Dec 30)",
+              "url": "https://www.foodstuffs.co.nz/news-room/2026/grocery-supply-and-online-shopping-update"
+            },
+            {
+              "label": "Foodstuffs — Grocery supply and online shopping update (Dec 28)",
+              "url": "https://www.foodstuffs-si.co.nz/news-room/2026/grocery-supply-and-online-shopping-update"
+            },
+            {
+              "label": "1News — Hellofresh confirms cyberattack; no return time yet for Foodstuffs (Dec 25 20:43 UTC)",
+              "url": "https://www.1news.co.nz/2026/12/26/hellofresh-confirms-cyber-attack-no-return-time-yet-for-foodstuffs/"
+            },
+            {
+              "label": "RNZ — Supermarket website outages leave shoppers with disabilities struggling to access groceries (Dec 26 05:17 UTC)",
+              "url": "https://www.rnz.co.nz/news/science-and-technology/3364960/supermarket-website-outages-leave-shoppers-with-disabilities-struggling-to-access-groceries"
+            },
+            {
+              "label": "NZ Herald — Foodstuffs cyberattack: New World, PAK'nSAVE online shopping blackout enters sixth day (Dec 28 22:00 UTC)",
+              "url": "https://www.nzherald.co.nz/nz/foodstuffs-cyber-attack-new-world-paknsave-online-shopping-blackout-enters-sixth-day/WZFC2ZYHKVAHNADKZPKVSAACPA/"
+            },
+            {
+              "label": "Stuff — PAK'nSAVE and New World online shopping still offline six days on (Dec 30 01:45 UTC)",
+              "url": "https://www.stuff.co.nz/nz-news/361075650/paknsave-and-new-world-online-shopping-still-offline-six-days"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Citrix said an attacker exploited a known Apache Axis flaw to breach its Endpoint Management cloud service",
+          "tldr": "Citrix said an attacker gained unauthorized access to the production environment of its Citrix Endpoint Management (CEM) cloud service on Dec 24 and copied customer data, after first compromising a CEM cloud server through CVE-2026-90436, a vulnerability in the unmaintained Apache Axis 1.4 component; Citrix said it is treating every credential and key stored in the service for an affected customer as exposed — per BleepingComputer, CyberScoop and SecurityWeek.",
+          "source": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+          "summary": "Citrix said an attacker gained unauthorized access to the production environment of its Citrix Endpoint Management (CEM) cloud service on Dec 24 and copied customer data, after first compromising a CEM cloud server through CVE-2026-90436, a vulnerability in the unmaintained Apache Axis 1.4 component. The attacker reached service credentials, customer databases and backup data, according to Citrix, and the copied data includes user names, email addresses, mobile numbers, device details including location history, directory and gateway settings, and credentials, tokens, certificates and keys configured in the service. Citrix said it is \"treating every credential and key stored in the service for an affected customer as exposed, including values that were encrypted,\" revoked the attacker's access, blocked the network addresses involved, kept servers for forensics, rebuilt the CEM cloud environment on new servers, rotated Citrix-managed secrets, patched the service and removed the vulnerable component, and issued a patch for XenMobile Server. It said it found no evidence other Citrix products were accessed, had not attributed the attack, and did not say how many customers were affected or when it detected the intrusion; some, not all, cloud customers were affected and were notified directly. Citrix advised all CEM cloud customers to rotate access tokens and API keys, replace certificates, reset Active Directory and Microsoft Entra ID credentials provisioned to or through CEM, change Wi-Fi and VPN passwords and review devices and accounts provisioned since Dec 24. CISA added CVE-2026-90436 to its Known Exploited Vulnerabilities catalog on Nov 18; the flaw was disclosed Nov 6 and had earlier been exploited against Atlassian Confluence Data Center and N-able N-central. Citrix said self-hosted XenMobile deployments were not part of the cloud data breach but that exploitation of the flaw had been observed on unmitigated XenMobile servers.",
+          "details": [
+            "Breach: Citrix said an attacker gained unauthorized access to the production environment of its Citrix Endpoint Management (CEM) cloud service on Dec 24 and copied customer data, after first compromising a CEM cloud server through CVE-2026-90436, a vulnerability in the unmaintained Apache Axis 1.4 component.",
+            "Reach: the attacker reached service credentials, customer databases and backup data, according to Citrix, and the copied data includes user names, email addresses, mobile numbers, device details including location history, directory and gateway settings, and credentials, tokens, certificates and keys configured in the service.",
+            "Response: Citrix said it is \"treating every credential and key stored in the service for an affected customer as exposed, including values that were encrypted,\" revoked the attacker's access, blocked the network addresses involved, kept servers for forensics, rebuilt the CEM cloud environment on new servers, rotated Citrix-managed secrets, patched the service and removed the vulnerable component, and issued a patch for XenMobile Server.",
+            "Scope and limits: it found no evidence other Citrix products were accessed, had not attributed the attack, and did not say how many customers were affected or when it detected the intrusion; some, not all, cloud customers were affected and were notified directly.",
+            "Guidance: Citrix advised all CEM cloud customers to rotate access tokens and API keys, replace certificates, reset Active Directory and Microsoft Entra ID credentials provisioned to or through CEM, change Wi-Fi and VPN passwords, and review devices and accounts provisioned since Dec 24.",
+            "Vulnerability context: CISA added CVE-2026-90436 to its Known Exploited Vulnerabilities catalog on Nov 18; the flaw was disclosed Nov 6 and had earlier been exploited against Atlassian Confluence Data Center and N-able N-central; self-hosted XenMobile deployments were not part of the cloud data breach, but exploitation of the flaw had been observed on unmitigated XenMobile servers.",
+            "Developing: number of customers and affected devices; detection date; attribution; whether any credentials, tokens or certificates have been misused; extent of XenMobile on-premises exploitation."
+          ],
+          "links": [
+            {
+              "label": "BleepingComputer — Citrix urges customers to rotate API keys, access tokens after cloud breach (Dec 29 08:14 UTC)",
+              "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+            },
+            {
+              "label": "CyberScoop — Citrix Endpoint Management cloud breach via CVE-2026-90436 Apache Axis (Dec 29 15:34 UTC)",
+              "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
+            },
+            {
+              "label": "The Record — Citrix cyberattack and cloud breach (Dec 29 13:31 UTC)",
+              "url": "https://therecord.media/citrix-cyberattack-breach-cloud"
+            },
+            {
+              "label": "SecurityWeek — Citrix cloud service hacked via known Apache vulnerability (Dec 29 10:50 UTC)",
+              "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "Oscar Health disclosed three separate breaches, and a Texas filing put the total at about 8.1 million people",
+          "tldr": "Oscar Management Corporation, the administrative and management subsidiary of Oscar Health, said in a data security notice updated Dec 23 that three separate incidents exposed member information, and the Texas Attorney General's data-breach report published Dec 28 lists 1,584,789 Texas residents and 8,103,237 people in total — per SecurityWeek and BreachTally.",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+          "summary": "Oscar Management Corporation, the administrative and management subsidiary of Oscar Health, said in a data security notice updated Dec 23 that three separate incidents exposed member information. It determined on Nov 23 that an employee account had been accessed without authorization and used to copy member information between Nov 22 and 23; on Nov 24 it found that healthcare provider accounts had been fraudulently registered on its provider portal and used to obtain member eligibility information and, in some cases, to file fake insurance claims that have been or are being reversed; and around Dec 12 it found that credentials of certain providers, brokers and members had been compromised outside Oscar and used to log in to its portals and, in some cases, download member information. Oscar said the vast majority of affected members were involved in only one incident, reset affected passwords, began notifying members Dec 23, offered free identity monitoring, and notified law enforcement, the Department of Health and Human Services and other regulators. Depending on the incident and the member, the information may include names, contact details, dates of birth, Social Security numbers, diagnoses and other clinical information, lab results, medications, health plan enrollment and Member IDs, and claims details. Oscar did not give an overall number; the Texas Attorney General's data-breach report BR-0005676, published Dec 28, lists 1,584,789 Texas residents and 8,103,237 people in total. Oscar said it believes the incidents have not had a material impact on its operations or finances.",
+          "details": [
+            "Three incidents: Oscar Management Corporation, the administrative and management subsidiary of Oscar Health, said in a data security notice updated Dec 23 that three separate incidents exposed member information.",
+            "Incident one: on Nov 23 Oscar determined that an employee account had been accessed without authorization and used to copy member information between Nov 22 and 23.",
+            "Incident two: on Nov 24 it found that healthcare provider accounts had been fraudulently registered on its provider portal and used to obtain member eligibility information and, in some cases, to file fake insurance claims that have been or are being reversed.",
+            "Incident three: around Dec 12 it found that credentials of certain providers, brokers and members had been compromised outside Oscar and used to log in to its portals and, in some cases, download member information.",
+            "Scope: Oscar said the vast majority of affected members were involved in only one incident; it did not give an overall number; the Texas Attorney General's data-breach report BR-0005676, published Dec 28, lists 1,584,789 Texas residents and 8,103,237 people in total.",
+            "Data: depending on the incident and the member, the information may include names, contact details, dates of birth, Social Security numbers, diagnoses and other clinical information, lab results, medications, health plan enrollment and Member IDs, and claims details.",
+            "Response: Oscar reset affected passwords, began notifying members Dec 23, offered free identity monitoring, and notified law enforcement, the Department of Health and Human Services and other regulators; it said it believes the incidents have not had a material impact on its operations or finances.",
+            "Developing: whether the three incidents are related; how the employee account and external credentials were obtained; state-by-state notification totals; HHS and regulator inquiries; whether the fake claims were paid before reversal."
+          ],
+          "links": [
+            {
+              "label": "SecurityWeek — Oscar Health data breach impacts 8.1 million people (Dec 30 09:06 UTC)",
+              "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/"
+            },
+            {
+              "label": "BreachNews — Oscar Health data breach 8.1 million members (Dec 29 01:11 UTC)",
+              "url": "https://breachnews.com/breaches/oscar-health-data-breach-8-1-million-members/"
+            },
+            {
+              "label": "HOL — Oscar Health data breach (Dec 29 01:50 UTC)",
+              "url": "https://hol.org/blog/oscar-health-data-breach"
+            },
+            {
+              "label": "BreachTally — Texas Attorney General report BR-0005676 (Dec 28 19:31 UTC)",
+              "url": "https://breachtally.com/notice/tx-ag/BR-0005676"
+            },
+            {
+              "label": "Becker's Payer Issues — Oscar reports fake claims filed by fraudulently registered providers (Dec 29 16:52 UTC)",
+              "url": "https://www.beckerspayer.com/payer/oscar-reports-fake-claims-filed-by-fraudulently-registered-providers/"
+            },
+            {
+              "label": "ClaimDepot — Oscar Health 2026 data breach (Dec 29 18:30 UTC)",
+              "url": "https://www.claimdepot.com/data-breach/oscar-health-2026-12"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            }
+          ],
+          "title": "n0n listed five Blue Cross Blue Shield health plans and 13 more numbered entries",
+          "tldr": "The ransomware and extortion group n0n (rendered \"N0n\" by leak trackers) added five US Blue Cross Blue Shield plans — Arizona, Texas, Oklahoma, Montana and Illinois — on Dec 29–30 UTC, each marked \"NOT PAID — EXPOSED,\" and posted 13 anonymous entries, \"Company #425\" through \"Company #437,\" marked \"[PENDING EXPOSURE]\"; none of the plans had publicly confirmed or denied the claims as of Dec 30 — per 4Tify, Hall Attorneys and Ransomware.live.",
+          "source": "4Tify",
+          "url": "https://4tify.io/news/n0n-lists-blue-cross-blue-shield-of-montana-breach-unconfirmed",
+          "summary": "The ransomware and extortion group n0n (rendered \"N0n\" by leak trackers) added five US Blue Cross Blue Shield plans — Blue Cross Blue Shield of Arizona, Blue Cross and Blue Shield of Texas, Blue Cross Blue Shield of Oklahoma, Blue Cross and Blue Shield of Montana and Blue Cross and Blue Shield of Illinois — on Dec 29–30 UTC, each marked \"NOT PAID — EXPOSED.\" The listings claim member records with full names, dates of birth, addresses, phone numbers, member and subscriber IDs and group numbers; claim records with provider names, CPT codes, NPIs and billed, allowed and paid amounts; Explanation of Benefits and health-history documents; member ID-card records; and member-portal login credentials captured on the plans' domains. Deadlines are around Jan 4–5, 2027 (Ransomware.live's Illinois page shows Jan 5 02:15 UTC; Hall Attorneys read a deadline of about 6:15 p.m. Central on Jan 4). None of the five plans or Health Care Service Corporation (HCSC), which operates the Texas, Oklahoma, Montana and Illinois plans, had publicly confirmed or denied the claims as of Dec 30; Arizona is an independent licensee. The Texas and Oklahoma entries refer to \"a member record\" in the singular, and all five mention member-portal logins, which could indicate individual-account compromise rather than a copied insurer database — that is 4Tify's reading, not the group's statement. On Dec 29 n0n also posted 13 anonymous entries, \"Company #425\" through \"Company #437,\" marked \"[PENDING EXPOSURE]\": a US law practice, a US full-service business law firm, a Canadian hosted-telephony/PBX provider, a US health insurer, a private hospital in Chile, a US regional hospital system, a private hospital group in South Africa, a Greek medical-practice-records and IT-hosting company, a US intellectual-property law firm, a Czech gaming centre and esports venue, a French AI proposal and questionnaire platform, an Indian healthcare technology and clinical care platform, and a US county public health department. No affected counts were given.",
+          "details": [
+            "Listings: the ransomware and extortion group n0n (rendered \"N0n\" by leak trackers) added five US Blue Cross Blue Shield plans — Blue Cross Blue Shield of Arizona, Blue Cross and Blue Shield of Texas, Blue Cross Blue Shield of Oklahoma, Blue Cross Blue Shield of Montana and Blue Cross and Blue Shield of Illinois — on Dec 29–30 UTC, each marked \"NOT PAID — EXPOSED.\"",
+            "Claims: the listings claim member records with full names, dates of birth, addresses, phone numbers, member and subscriber IDs and group numbers; claim records with provider names, CPT codes, NPIs and billed, allowed and paid amounts; Explanation of Benefits and health-history documents; member ID-card records; and member-portal login credentials captured on the plans' domains.",
+            "Deadlines: around Jan 4–5, 2027; Ransomware.live's Illinois page shows Jan 5 02:15 UTC, and Hall Attorneys read a deadline of about 6:15 p.m. Central on Jan 4.",
+            "Verification: none of the five plans or Health Care Service Corporation (HCSC), which operates the Texas, Oklahoma, Montana and Illinois plans, had publicly confirmed or denied the claims as of Dec 30; Arizona is an independent licensee; the Texas and Oklahoma entries refer to \"a member record\" in the singular, and all five mention member-portal logins; 4Tify's reading is that this could indicate individual-account compromise rather than a copied insurer database, not the group's statement.",
+            "Anonymous entries: on Dec 29 n0n posted 13 anonymous entries, \"Company #425\" through \"Company #437,\" marked \"[PENDING EXPOSURE]\": a US law practice, a US full-service business law firm, a Canadian hosted-telephony/PBX provider, a US health insurer, a private hospital in Chile, a US regional hospital system, a private hospital group in South Africa, a Greek medical-practice-records and IT-hosting company, a US intellectual-property law firm, a Czech gaming centre and esports venue, a French AI proposal and questionnaire platform, an Indian healthcare technology and clinical care platform, and a US county public health department; no affected counts were given.",
+            "Earlier batch: the Dec 31 00:15 UTC publication deadline for the 15 organisations named on Dec 28 from the earlier #405–#424 batch falls at 7:15 p.m. ET on Dec 30.",
+            "Developing: insurer confirmations or denials; whether the claims involve full databases or individual portal accounts; victim counts; whether n0n publishes data; any US state or federal regulator action."
+          ],
+          "links": [
+            {
+              "label": "4Tify — n0n lists Blue Cross Blue Shield of Montana breach unconfirmed (Dec 30 12:35 UTC)",
+              "url": "https://4tify.io/news/n0n-lists-blue-cross-blue-shield-of-montana-breach-unconfirmed"
+            },
+            {
+              "label": "Hall Attorneys — Blue Cross Blue Shield plans analysis (Dec 29)",
+              "url": "https://www.hallattorneys.com/investigations/blue-cross-blue-shield-texas-arizona-oklahoma-montana"
+            },
+            {
+              "label": "Ransomware.live — n0n group",
+              "url": "https://www.ransomware.live/group/N0n"
+            },
+            {
+              "label": "Ransomware.live — Blue Cross and Blue Shield of Illinois",
+              "url": "https://www.ransomware.live/id/Qmx1ZSBDcm9zcyBhbmQgQmx1ZSBTaGllbGQgb2YgSWxsaW5vaXNATjBu"
+            },
+            {
+              "label": "QPulse — Blue Cross and Blue Shield of Texas (Dec 30 00:48 UTC)",
+              "url": "https://qpulse.quasarcybertech.com/news/12106/ransomware-group-n0n-claims-data-theft-from-blue-cross-and-blue-shield-of-texas"
+            },
+            {
+              "label": "QPulse — Blue Cross and Blue Shield of Illinois (Dec 30 03:36 UTC)",
+              "url": "https://qpulse.quasarcybertech.com/news/12108/n0n-ransomware-group-claims-data-breach-of-blue-cross-and-blue-shield-of-illinois"
+            },
+            {
+              "label": "UNDERCODE NEWS — n0n threatens to leak member data from four Blue Cross Blue Shield plans in the United States (Dec 30 03:45 UTC)",
+              "url": "https://undercodenews.com/n0n-threatens-to-leak-member-data-from-four-blue-cross-blue-shield-plans-in-the-united-states-video/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "71",
+              "name": "Arts, Entertainment, and Recreation"
+            }
+          ],
+          "title": "Singapore Pools said an incident in its customer onboarding module exposed the personal data of about 494,000 people",
+          "tldr": "Singapore Pools said it identified a cybersecurity incident on Dec 26 involving its Customer Onboarding Module and that about 494,000 individuals were affected; the data accessed comprises names, identification numbers, residential addresses, dates of birth and nationalities, plus about 500 supporting documents — per its statement and CNA.",
+          "source": "Singapore Pools",
+          "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx",
+          "summary": "Singapore Pools said it identified a cybersecurity incident on Dec 26 involving its Customer Onboarding Module, a system used to verify customers' identities when they open or reactivate accounts. It said the system operates independently of its betting systems, that the incident involved personal information collected from customers who verified their identities at branches or through online video verification, and that customers who used Singpass for identity verification were not affected. Investigations indicated about 494,000 individuals were affected; the data accessed comprises names, identification numbers, residential addresses, dates of birth and nationalities, plus a limited number of supporting documents — about 500 — submitted at application. The operator said it found no evidence that betting accounts, passwords or account balances were compromised, and no evidence of unauthorized betting or financial transactions; it said the threat was contained at 11:45 p.m. on Dec 26, the module remains suspended, and betting operations and Singpass registration continue normally. Singapore Pools said it would notify affected customers by email on Dec 30 only — not by phone or SMS — and would not seek personal details during notification. It lodged a police report and is working with the authorities; a spokesperson said the module was developed by a third-party vendor, whose identity it declined to disclose, and that it had received no ransom demand and had not established who was behind the breach. The incident is the latest in a string of Singapore disclosures this month, including Maybank Singapore, NHG Health, Endowus, IHH Healthcare and Advancer Global; CSA and police said attackers have been using AI tools.",
+          "details": [
+            "Incident: Singapore Pools said it identified a cybersecurity incident on Dec 26 involving its Customer Onboarding Module, a system used to verify customers' identities when they open or reactivate accounts; the system operates independently of its betting systems.",
+            "Scope: investigations indicated about 494,000 individuals were affected; the incident involved personal information collected from customers who verified their identities at branches or through online video verification; customers who used Singpass for identity verification were not affected.",
+            "Data: names, identification numbers, residential addresses, dates of birth and nationalities, plus a limited number of supporting documents — about 500 — submitted at application.",
+            "No financial impact found: no evidence that betting accounts, passwords or account balances were compromised, and no evidence of unauthorized betting or financial transactions; the threat was contained at 11:45 p.m. on Dec 26; the module remains suspended, and betting operations and Singpass registration continue normally.",
+            "Notification: Singapore Pools said it would notify affected customers by email on Dec 30 only — not by phone or SMS — and would not seek personal details during notification; it lodged a police report and is working with the authorities.",
+            "Vendor and attribution: a spokesperson said the module was developed by a third-party vendor whose identity it declined to disclose, and that it had received no ransom demand and had not established who was behind the breach; the incident is the latest in a string of Singapore disclosures this month, including Maybank Singapore, NHG Health, Endowus, IHH Healthcare and Advancer Global; CSA and police said attackers have been using AI tools.",
+            "Developing: identity of the third-party vendor; entry vector; whether supporting documents were copied; PDPC inquiry; restoration of the onboarding module; further Singapore incidents."
+          ],
+          "links": [
+            {
+              "label": "Singapore Pools — Cybersecurity incident statement (Dec 29)",
+              "url": "https://www.singaporepools.com.sg/en/pr/Pages/Cybersecurity2026.aspx"
+            },
+            {
+              "label": "CNA — Singapore Pools cybersecurity data leak (Dec 29 12:08 UTC; updated Dec 30 09:17 UTC)",
+              "url": "https://www.channelnewsasia.com/singapore/singapore-pools-cybersecurity-data-leak-6741356"
+            },
+            {
+              "label": "The Straits Times — Singapore Pools becomes latest victim of data breach; almost 500k customers' data compromised (Dec 29 10:30 UTC; updated Dec 30 09:57 UTC)",
+              "url": "https://www.straitstimes.com/singapore/singapore-pools-becomes-latest-victim-of-data-breach-almost-500k-customers-data-compromised"
+            },
+            {
+              "label": "The Business Times — Singapore Pools, Endowus among latest to be hit by cyberattacks (Dec 29 10:47 UTC)",
+              "url": "https://www.businesstimes.com.sg/singapore/singapore-pools-endowus-among-latest-be-hit-cyberattacks"
+            },
+            {
+              "label": "Reuters via The Edge Malaysia — Singapore Pools data breach (Dec 29 11:44 UTC)",
+              "url": "https://theedgemalaysia.com/node/831343"
+            },
+            {
+              "label": "AsiaOne — Singapore Pools data breach (Dec 29 14:15 UTC)",
+              "url": "https://www.asiaone.com/singapore/singapore-pools-data-breach"
+            },
+            {
+              "label": "The Business Times — Maybank, Singapore Pools: what you need to know about cyberattacks hitting the city-state (Dec 30 02:37 UTC)",
+              "url": "https://www.businesstimes.com.sg/startups-tech/technology/maybank-singapore-pools-what-you-need-know-about-cyberattacks-hitting-city-state"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Taiwan said attackers used AI tools to bypass MyData identity checks and may have accessed data for 458,986 households",
+          "tldr": "Taiwan's Ministry of Digital Affairs (MODA) said on Dec 29 that an abnormal surge in MyData service traffic on Dec 16 led it to suspect a personal-data leak; investigators found hackers used AI tools and a San Jose, California IP address as a proxy to bypass a custom identity-verification program on MyData and, through the API linking the Ministry of the Interior's household-registration database to MyData, obtained household-registration and national ID card data — with 458,986 households, about 4.6% of Taiwan's households, possibly affected — per MODA and Taipei Times.",
+          "source": "MODA",
+          "url": "https://moda.gov.tw/ACS/press/news/press/21938",
+          "summary": "Taiwan's Ministry of Digital Affairs (MODA) said on Dec 29 that an abnormal surge in MyData service traffic on Dec 16 led it to suspect a personal-data leak; it reported the case as a Level 3 cybersecurity incident and blocked the attack. Investigators found that hackers used AI tools and an IP address in San Jose, California, as a proxy to bypass a custom identity-verification program on MyData and, through the API linking the Ministry of the Interior's household-registration database to MyData, obtained household-registration and national ID card data. MODA said the attackers did not directly breach either the MyData system or the Interior Ministry's household-registration system. After analysing abnormal connection logs, the ministry said 458,986 households — about 4.6% of Taiwan's households — may have had household-registration data improperly downloaded or read; the data covered fields typically found on household-registration transcripts and did not include credit-card, bank-account or other financial data, mobile numbers, email addresses, social-media accounts or messaging-app information. MODA said the attackers appeared to have read small amounts repeatedly from early November. The identity-verification program was launched in July 2026, developed by one domestic IT company and operated by another; the ministry said pre-launch source-code checks, a September security test, a November penetration test and an AI source-code scan did not identify the weakness, while a different advanced AI tool used after the incident found it and rated it high risk. MODA disabled the affected verification program, blocked the IPs and is strengthening API authentication with the Interior Ministry; it apologized, referred the case to the Investigation Bureau and said it would seek compensation from contractors if they failed their security obligations. A lookup service at check.moda.gov.tw opened at 10 a.m. local time on Dec 30. Lawmakers criticized the 13-day gap between detection and public disclosure and questioned the cybersecurity budget.",
+          "details": [
+            "Detection: Taiwan's Ministry of Digital Affairs (MODA) said on Dec 29 that an abnormal surge in MyData service traffic on Dec 16 led it to suspect a personal-data leak; it reported the case as a Level 3 cybersecurity incident and blocked the attack.",
+            "Method: investigators found hackers used AI tools and an IP address in San Jose, California, as a proxy to bypass a custom identity-verification program on MyData and, through the API linking the Ministry of the Interior's household-registration database to MyData, obtained household-registration and national ID card data.",
+            "No direct breach: MODA said the attackers did not directly breach either the MyData system or the Interior Ministry's household-registration system.",
+            "Scale and data: after analysing abnormal connection logs, the ministry said 458,986 households — about 4.6% of Taiwan's households — may have had household-registration data improperly downloaded or read; the data covered fields typically found on household-registration transcripts and did not include credit-card, bank-account or other financial data, mobile numbers, email addresses, social-media accounts or messaging-app information.",
+            "Timing: MODA said the attackers appeared to have read small amounts repeatedly from early November.",
+            "Verification program: the identity-verification program was launched in July 2026, developed by one domestic IT company and operated by another; pre-launch source-code checks, a September security test, a November penetration test and an AI source-code scan did not identify the weakness, while a different advanced AI tool used after the incident found it and rated it high risk.",
+            "Response: MODA disabled the affected verification program, blocked the IPs and is strengthening API authentication with the Interior Ministry; it apologized, referred the case to the Investigation Bureau and said it would seek compensation from contractors if they failed their security obligations; a lookup service at check.moda.gov.tw opened at 10 a.m. local time on Dec 30; lawmakers criticized the 13-day gap between detection and public disclosure and questioned the cybersecurity budget.",
+            "Developing: attacker identity and whether the stolen household data has surfaced; which contractor is responsible; the results of the Investigation Bureau case; compensation claims; whether other government APIs are exposed."
+          ],
+          "links": [
+            {
+              "label": "MODA — Press release on MyData incident (Dec 29, Chinese)",
+              "url": "https://moda.gov.tw/ACS/press/news/press/21938"
+            },
+            {
+              "label": "Taipei Times — Taiwan's MyData breach (Dec 29 16:00 UTC)",
+              "url": "https://www.taipeitimes.com/News/front/archives/2026/12/30/2003870348"
+            },
+            {
+              "label": "Focus Taiwan — Taiwan MyData breach (Dec 30 09:16 UTC)",
+              "url": "https://focustaiwan.tw/society/202612300015"
+            },
+            {
+              "label": "CNA — MyData incident (Dec 29 09:37 UTC, Chinese)",
+              "url": "https://www.cna.com.tw/news/afe/202612290251.aspx"
+            },
+            {
+              "label": "RTI — Taiwan MyData incident (Dec 30 05:55 UTC)",
+              "url": "https://www.rti.org.tw/en/news?pid=1060511&uid=3"
+            },
+            {
+              "label": "HOL — Taiwan MyData breach (Dec 29 11:00 UTC; updated Dec 30)",
+              "url": "https://hol.org/blog/taiwan-mydata-breach"
+            },
+            {
+              "label": "UDN — Taiwan MyData breach (Dec 29 07:56 UTC, Chinese)",
+              "url": "https://udn.com/news/story/7240/9968842"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "items": [
