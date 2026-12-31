@@ -51,7 +51,7 @@
         </div>
         <aside class="ta-hero-aside">
           <p><strong><span data-stat="total">148</span> actors</strong> tracked · <strong><span data-stat="dossiers">117</span> full dossiers</strong> · <span data-stat="longTail">30</span> long-tail profiles.</p>
-          <p>Compiled from public reporting and vendor advisories. Snapshot <span data-meta="updated">4 Dec 2026</span>.</p>
+          <p>Compiled from public reporting and vendor advisories. Last updated <time data-meta="lastUpdated" datetime="2026-12-30">Dec 30, 2026</time>.</p>
         </aside>
       </div>
       <div class="ta-stat-row">
@@ -67,9 +67,17 @@
     <div class="tabs-row" id="category-tabs" role="group" aria-label="Filter by category"></div>
     <div class="ta-tools">
       <input type="search" class="control search" id="search" placeholder="Search actors, aliases, techniques" aria-label="Search threat actors">
+      <select class="control" id="updated" aria-label="Filter by last updated">
+        <option value="all">Last updated: any time</option>
+        <option value="7">Last updated: last 7 days</option>
+        <option value="30">Last updated: last 30 days</option>
+        <option value="90">Last updated: last 90 days</option>
+        <option value="older">Last updated: older than 90 days</option>
+      </select>
       <select class="control" id="sort" aria-label="Sort threat actors">
         <option value="name">Sort: A–Z</option>
         <option value="category">Sort: category</option>
+        <option value="updated">Sort: last updated</option>
         <option value="sources">Sort: most sources</option>
         <option value="events">Sort: most timeline entries</option>
       </select>

@@ -11,7 +11,7 @@
   const categories = [];
   const catIndex = new Map();
   const stats = { total: 0, dossiers: 0, longTail: 0, stubs: 0, categories: 0 };
-  const meta = { version: null, updated: '', generatedFrom: '' };
+  const meta = { version: null, updated: '', lastUpdated: '', generatedFrom: '' };
 
   /* ---------- small DOM helpers ---------- */
   function h(tag, props, ...children) {
@@ -82,6 +82,36 @@
     const d = new Date(s.slice(0, 10) + 'T12:00:00');
     if (isNaN(d.getTime())) return s;
     return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+  const DAY_MS = 86400000;
+  const UPDATED_LABELS = {
+    7: 'in the last 7 days',
+    30: 'in the last 30 days',
+    90: 'in the last 90 days',
+    older: 'more than 90 days ago',
+  };
+  function actorLastUpdated(actor) {
+    return str(actor && (actor.last_updated || actor.compiled));
+  }
+  function dateUTC(iso) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(str(iso).slice(0, 10));
+    return m ? Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])) : NaN;
+  }
+  function daysSince(iso) {
+    const then = dateUTC(iso);
+    if (!Number.isFinite(then)) return null;
+    const now = new Date();
+    const today = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate());
+    return Math.floor((today - then) / DAY_MS);
+  }
+  function matchesUpdated(actor, value) {
+    if (value === 'all') return true;
+    const days = daysSince(actorLastUpdated(actor));
+    if (days == null) return false;
+    if (value === 'older') return days >= 90;
+    const daysWindow = Number(value);
+    // The window is today plus the preceding N−1 days; a future date is kept.
+    return Number.isFinite(daysWindow) && days < daysWindow;
   }
   function plainText(md) {
     return String(md == null ? '' : md)
@@ -331,6 +361,7 @@
       _unmapped: Array.isArray(a.industry_unmapped) ? a.industry_unmapped : [],
       _stories: Array.isArray(a.story_links) ? a.story_links : [],
     });
+    actor._lastUpdated = actorLastUpdated(actor);
     actor._excerpt = excerptOf(actor, 210);
     return actor;
   }
@@ -354,7 +385,7 @@
     // One lowercase blob per actor for the search boxes.
     for (const a of actors) {
       const bits = [a.name, a.id, a.roster_row, categoryLabel(a.category), entryLabel(a.entry_type),
-        a._profile, a._summary, a._economics, a._alias, a._status];
+        a._lastUpdated, a._profile, a._summary, a._economics, a._alias, a._status];
       for (const ev of a._events) bits.push(ev.title, ev.text_md, ev.claim_type, ev.claim_note);
       for (const t of a._attack) bits.push(t.technique, t.technique_id, t.technique_id_note, t.reasoning_md);
       for (const s of a._sources) bits.push(s.label);
@@ -370,9 +401,12 @@
       stubs: actors.filter((a) => a.entry_type === 'cross-reference stub').length,
       categories: categories.length,
     });
+    const dates = actors.map((a) => a._lastUpdated).filter(Boolean).sort();
+    const maxActorDate = dates.length ? dates[dates.length - 1] : '';
     Object.assign(meta, {
       version: raw ? raw.version : null,
-      updated: raw ? raw.updated : '',
+      updated: (raw && raw.updated) || maxActorDate,
+      lastUpdated: (raw && raw.last_updated) || (raw && raw.updated) || maxActorDate,
       generatedFrom: raw ? raw.generated_from : '',
     });
   }
@@ -383,9 +417,15 @@
       const v = values[el.getAttribute('data-stat')];
       if (v != null) el.textContent = String(v);
     });
-    if (meta.updated) {
-      root.querySelectorAll('[data-meta="updated"]').forEach((el) => { el.textContent = fmtDate(meta.updated); });
-    }
+    const setMeta = (key, value) => {
+      if (!value) return;
+      root.querySelectorAll(`[data-meta="${key}"]`).forEach((el) => {
+        el.textContent = fmtDate(value);
+        if (el.tagName === 'TIME') el.setAttribute('datetime', value);
+      });
+    };
+    setMeta('updated', meta.updated);
+    setMeta('lastUpdated', meta.lastUpdated);
   }
   function matches(actor, query) {
     const terms = String(query || '').toLowerCase().trim().split(/\s+/).filter(Boolean);
@@ -417,7 +457,8 @@
   function metaLine(actor) {
     const bits = [];
     if (actor.roster_row) bits.push('Roster ' + actor.roster_row);
-    if (actor.compiled) bits.push('Compiled ' + fmtDate(actor.compiled));
+    if (actor._lastUpdated) bits.push('Last updated ' + fmtDate(actor._lastUpdated));
+    if (actor.compiled && actor.compiled !== actor._lastUpdated) bits.push('Compiled ' + fmtDate(actor.compiled));
     if (actor._events.length) bits.push(plural(actor._events.length, 'timeline entry', 'timeline entries'));
     if (actor._attack.length) bits.push(plural(actor._attack.length, 'ATT&CK technique', 'ATT&CK techniques'));
     if (actor._sources.length) bits.push(plural(actor._sources.length, 'source', 'sources'));
@@ -536,7 +577,8 @@
     fact('Category', categoryLabel(actor.category));
     fact('Roster row', actor.roster_row || '—');
     fact('Entry type', entryLabel(actor.entry_type));
-    if (actor.compiled) fact('Compiled', fmtDate(actor.compiled));
+    if (actor._lastUpdated) fact('Last updated', fmtDate(actor._lastUpdated));
+    if (actor.compiled && actor.compiled !== actor._lastUpdated) fact('Compiled', fmtDate(actor.compiled));
     fact('Timeline', actor._events.length ? plural(actor._events.length, 'entry', 'entries') : 'None');
     fact('ATT&CK', actor._attack.length ? plural(actor._attack.length, 'technique', 'techniques') : 'None');
     fact('Sources', String(actor._sources.length));
@@ -656,19 +698,22 @@
 
 
   /* ---------- directory view (the Option A layout) ---------- */
-  const state = { cat: 'all', q: '', sort: 'name' };
+  const state = { cat: 'all', q: '', sort: 'name', updated: 'all' };
   const BASE_TITLE = document.title;
   let browseScroll = 0;
   let currentActorId = null;
 
   function sortedActors() {
-    let list = TA.actors.filter((a) => (state.cat === 'all' || a.category === state.cat) && TA.matches(a, state.q));
+    let list = TA.actors.filter((a) => (state.cat === 'all' || a.category === state.cat)
+      && matchesUpdated(a, state.updated)
+      && TA.matches(a, state.q));
     const byName = (a, b) => a.name.localeCompare(b.name, undefined, { numeric: true, sensitivity: 'base' });
     const sorters = {
       name: byName,
       category: (a, b) => ((TA.catIndex.get(a.category) ?? 0) - (TA.catIndex.get(b.category) ?? 0)) || byName(a, b),
       sources: (a, b) => (b._sources.length - a._sources.length) || byName(a, b),
       events: (a, b) => (b._events.length - a._events.length) || byName(a, b),
+      updated: (a, b) => (b._lastUpdated || '').localeCompare(a._lastUpdated || '') || byName(a, b),
     };
     return list.slice().sort(sorters[state.sort] || byName);
   }
@@ -683,6 +728,10 @@
       h('h2', null, a.name),
       h('span', { class: 'ta-card-cat' }, TA.categoryShort(a.category)),
       a._excerpt ? h('p', { class: 'ta-card-excerpt' }, a._excerpt) : null,
+      a._lastUpdated ? h('span', { class: 'ta-card-updated' },
+        'Last updated ',
+        h('time', { datetime: a._lastUpdated }, TA.fmtDate(a._lastUpdated))
+      ) : null,
       h('div', { class: 'ta-card-meta' },
         a._events.length ? h('span', null, TA.plural(a._events.length, 'event', 'events')) : null,
         a._attack.length ? h('span', null, TA.plural(a._attack.length, 'technique', 'techniques')) : null,
@@ -705,15 +754,19 @@
   function renderGrid() {
     const list = sortedActors();
     $('grid').replaceChildren(...list.map(cardNode));
-    let label = list.length === TA.stats.total
-      ? TA.plural(TA.stats.total, 'actor', 'actors')
-      : `Showing ${list.length} of ${TA.stats.total} actors`;
-    if (state.cat !== 'all') label = `${list.length} ${list.length === 1 ? 'actor' : 'actors'} in ${TA.categoryLabel(state.cat)}`;
-    if (state.q) label += ` matching “${state.q}”`;
+    const bits = [];
+    if (state.cat !== 'all') bits.push(`in ${TA.categoryLabel(state.cat)}`);
+    if (state.updated !== 'all') bits.push(`updated ${UPDATED_LABELS[state.updated] || `in the last ${state.updated} days`}`);
+    if (state.q) bits.push(`matching “${state.q}”`);
+    const filtered = bits.length > 0;
+    let label = filtered
+      ? `Showing ${list.length} of ${TA.stats.total} ${list.length === 1 ? 'actor' : 'actors'}`
+      : TA.plural(TA.stats.total, 'actor', 'actors');
+    if (bits.length) label += ' ' + bits.join(' · ');
     $('count').textContent = label;
     const empty = $('empty');
     empty.hidden = list.length > 0;
-    if (!list.length) empty.textContent = 'No actors match that search. Try a name, an alias, a sector, or a technique ID.';
+    if (!list.length) empty.textContent = 'No actors match those filters. Try a different search, category, or update window.';
     $('category-tabs').querySelectorAll('button[data-cat]').forEach((btn) => {
       btn.setAttribute('aria-pressed', String(btn.getAttribute('data-cat') === state.cat));
     });
@@ -770,12 +823,18 @@
       state.sort = e.target.value;
       renderGrid();
     });
+    $('updated').addEventListener('change', (e) => {
+      state.updated = e.target.value;
+      renderGrid();
+    });
     $('clear').addEventListener('click', () => {
       state.cat = 'all';
       state.q = '';
       state.sort = 'name';
+      state.updated = 'all';
       $('search').value = '';
       $('sort').value = 'name';
+      $('updated').value = 'all';
       renderGrid();
     });
     window.addEventListener('hashchange', applyRoute);

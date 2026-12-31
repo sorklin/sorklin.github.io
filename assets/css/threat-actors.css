@@ -44,6 +44,8 @@
 .ta-card h2 { margin: 0; font-family: var(--fh), sans-serif; font-weight: 800; font-size: 24px; line-height: 1.1; letter-spacing: -0.02em; }
 .ta-card-cat { font: 600 10px var(--fm), monospace; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
 .ta-card-excerpt { margin: 0; font-size: 15px; line-height: 1.55; color: var(--body); }
+.ta-card-updated { margin: 0; font: 600 11px var(--fm), monospace; color: var(--muted); letter-spacing: 0.01em; }
+.ta-card-updated time { color: var(--ink); }
 .ta-card-meta { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: auto; padding-top: 10px; border-top: 1px solid var(--rule); font: 11px var(--fm), monospace; color: var(--muted); }
 @media (prefers-reduced-motion: reduce) {
   .ta-card { transition: none; }

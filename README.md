@@ -179,7 +179,9 @@ project, never hand-edited). `assets/js/threat-actors.js` fetches the feed
 (`cache: 'no-store'`), renders the searchable/filterable card directory, and turns each card into
 `/threat-actors/#/actor/<id>` using the same `article-head` / `article-cols` layout as a deep dive.
 Markdown in the dossier fields is rendered to DOM nodes (links open in a new tab; internal `*.md`
-cross-links map to another actor in the directory). The page uses the front page's `brief.css` plus
+cross-links map to another actor in the directory). The hero, cards and dossier pages show each
+actor's `last_updated` date; the directory also has an Updated filter (last 7/30/90 days or older
+than 90 days) and a last-updated sort. The page uses the front page's `brief.css` plus
 `assets/css/threat-actors.css`; its header/footer are duplicated from `index.html` with a
 "Threat actors" nav item. `scripts/check.mjs` validates the feed shape (section 5e).
 
