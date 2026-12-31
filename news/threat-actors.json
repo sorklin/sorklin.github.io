@@ -50530,6 +50530,13 @@
       "story_links": [
         {
           "feed": "news",
+          "date": "2026-12-31",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "title": "CISA added eight exploited flaws in Trellix HX, PaperCut and vCenter to its KEV catalog",
+          "matched": "UNC5221"
+        },
+        {
+          "feed": "news",
           "date": "2026-11-21",
           "url": "https://cloud.google.com/blog/topics/threat-intelligence/armory-castle-exploits-vsphere",
           "title": "CISA KEVs VMware vCenter 9.8 zero-day used by suspected PRC-nexus ARMORY CASTLE — plus three more exploited flaws",

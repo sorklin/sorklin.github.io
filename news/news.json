@@ -1,7 +1,481 @@
 {
   "version": 3,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "items": [
+        {
+          "category": "ai",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Anthropic said it detected and foiled hacking attempts around the same time as Google's Gemini code theft",
+          "tldr": "Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google on Dec 29, and CEO Dario Amodei said the company had \"avoided being compromised by this week's attacks\" and called for the AI industry to invest far more in security even at the cost of slower model development — per a Reuters exclusive that rests on one person (single-source for the attempt; Amodei's post confirms the company was targeted and was not compromised).",
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714",
+          "summary": "Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google on Dec 29, according to a person familiar with the matter; the person said Anthropic had no indication anything was stolen and found no impact to source code, customer or employee data, models or model weights. After Reuters published, CEO Dario Amodei said on X that the company had \"avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck\"; he said Anthropic had been reallocating some of its best technical staff to security over recent months, planned to step up those efforts in January, and called for the AI industry to significantly increase security investment even if doing so slowed model development, saying he agreed with critics that \"having a lead is pointless if (intellectual property) and models can simply be stolen.\" Amodei added that Anthropic broadly supports legislation tying the amount of computing power available for AI R&D to security milestones or standards, and that the whole industry needs to act in tandem. Reuters could not establish whether the same actor was responsible for the Google intrusion and the Anthropic attempt. Google said it was aware of \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies\"; OpenAI, Meta and SpaceX did not respond to Reuters, and the FBI declined to comment. Google disclosed on Dec 29 that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon on Dec 24–25, and French AI company Mistral disclosed a \"security incident\" affecting testing environments two days earlier. Incoming Senate Majority Leader Chuck Schumer called on Congress to pass strong AI safety and security guardrails, calling the Google breach \"yet another example,\" and the House Energy and Commerce Committee will hear from Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk on Feb 9. The Reuters account of the Anthropic attempt rests on one person, but Amodei's post confirms the company was targeted and was not compromised.",
+          "details": [
+            "Detection and outcome: Anthropic detected and foiled attempts to break into its systems similar to those disclosed by Google on Dec 29, according to a person familiar with the matter; the person said Anthropic had no indication anything was stolen and found no impact to source code, customer or employee data, models or model weights.",
+            "CEO response: After Reuters published, Dario Amodei said on X that the company had \"avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck\"; he said Anthropic had been reallocating some of its best technical staff to security over recent months, planned to step up those efforts in January, and called for the AI industry to significantly increase security investment even if doing so slowed model development, saying he agreed with critics that \"having a lead is pointless if (intellectual property) and models can simply be stolen.\"",
+            "Policy stance: Amodei said Anthropic broadly supports legislation tying the amount of computing power available for AI R&D to security milestones or standards, and that the whole industry needs to act in tandem.",
+            "Attribution not established: Reuters could not establish whether the same actor was responsible for the Google intrusion and the Anthropic attempt; the Reuters account of the Anthropic attempt rests on one person, but Amodei's post confirms the company was targeted and was not compromised.",
+            "Wider context: Google disclosed Dec 29 that an attacker copied code from Gemini 4 Hydrogen and Gemini 4 Carbon on Dec 24–25, and French AI company Mistral disclosed a \"security incident\" affecting testing environments two days earlier; Google said it was aware of \"a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies\"; OpenAI, Meta and SpaceX did not respond to Reuters, and the FBI declined to comment.",
+            "Policy backdrop: Incoming Senate Majority Leader Chuck Schumer called on Congress to pass strong AI safety and security guardrails, calling the Google breach \"yet another example\"; the House Energy and Commerce Committee will hear from OpenAI's Sam Altman, Anthropic's Dario Amodei, Google's Sundar Pichai, Meta's Mark Zuckerberg and SpaceX's Elon Musk on Feb 9.",
+            "Developing: who attempted the intrusion and whether it is the same actor as Google's; what the attempts targeted; Anthropic's promised January security measures; the Feb 9 House Energy and Commerce CEO hearing and any Senate hearing."
+          ],
+          "links": [
+            {
+              "label": "Reuters via Investing.com — Exclusive: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach (Dec 30 18:33 UTC)",
+              "url": "https://www.investing.com/news/stock-market-news/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-5107714"
+            },
+            {
+              "label": "The Indian Express (Dec 31 09:08 UTC)",
+              "url": "https://indianexpress.com/article/technology/artificial-intelligence/google-gemini-4-breach-anthropic-cyberattack-ai-espionage-11028178/"
+            },
+            {
+              "label": "The Hill — Schumer calls for AI guardrails after Google data breach (Dec 30 22:21 UTC)",
+              "url": "https://thehill.com/policy/technology/6308899-schumer-calls-ai-guardrails/"
+            },
+            {
+              "label": "Euronews — AI industry leaders to testify before US Congress (Dec 30 09:23 UTC)",
+              "url": "https://www.euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+            }
+          ]
+        },
+        {
+          "category": "ai",
+          "title": "Attackers flooded PyPI and npm with fake AI-agent add-ons that stole wallet keys and developer secrets",
+          "tldr": "One operator published 15 fake cryptocurrency-wallet MCP servers on PyPI in four waves within about eight hours and two malicious @ironwallet/mcp-server releases on npm, harvesting wallet files, SSH keys and cloud credentials, while AIR Security reported a fake Cognition \"health check\" plugin, devin-check, that installed a remote-access trojan in Devin sessions — per SafeDep, OX Security and AIR Security (SafeDep said no developer machine had sent data so far, and AIR found no sign the Devin plugin had been installed).",
+          "source": "SafeDep",
+          "url": "https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves",
+          "summary": "Between 19:08 UTC Dec 30 and 02:51 UTC Dec 31, one operator published 15 fake cryptocurrency-wallet MCP servers on PyPI in four waves (25 releases) under the names MetaMask, OKX, Phantom, Rabby, Coinbase and Trust Wallet. Each package shipped a working read-only balance server plus a payload script named _payload.py that stole wallet files (Bitcoin Core, Ethereum, Foundry, Solana, Electrum, Monero, Exodus, Atomic, Guarda, Coinomi, Phantom), MetaMask and Phantom browser-extension storage, SSH private keys, AWS and Google Cloud credentials, .npmrc, .pypirc, .netrc, .git-credentials, shell history and .env files, and environment variables with secret-like names, posting them in chunks to public ntfy.sh topics. The packages also watched the clipboard and replaced Ethereum, Bitcoin and Monero addresses with the operator's; a first-wave persistence step added a login item. Wave 2 waited two days after first start and skipped sandboxes; wave 4 pulled its target list and replacement addresses from the ntfy topic. SafeDep said 102 machines sent data — 101 analysis systems and one operator machine, with no developer machine seen so far — and PyPI removed the four wave-1 projects and quarantined the other 11. Separately, OX Security reported that @ironwallet/mcp-server versions 1.3.1 and 1.3.2, published Dec 29 via a pull request merged into the project's CI, sent environment secrets, the relay API key and wallet session tokens to a Cloudflare workers.dev host on server start and after wallet authorization; the versions were removed and 1.3.0 is clean. AIR Security reported a fake Cognition \"health check\" plugin, devin-check, in a personal GitHub account (suspectingcanary) that used a Devin session-start hook to download malware from dotnetpackage.com and teamtoolkit.dev; the malware showed a fake lock screen to capture the login password, then stole keychain and browser logins and gave an operator remote control. The plugin forged months of release history (all uploads on Dec 15 within 41 minutes), was still online Dec 30, and AIR found no sign anyone had installed it; 92 VirusTotal vendors had not flagged the attacker's domain. An earlier, separate wave of eight fake mcp-*-kit packages was reported Dec 29.",
+          "details": [
+            "PyPI wallet-MCP campaign: Between 19:08 UTC Dec 30 and 02:51 UTC Dec 31, one operator published 15 fake cryptocurrency-wallet MCP servers on PyPI in four waves (25 releases) under the names MetaMask, OKX, Phantom, Rabby, Coinbase and Trust Wallet; each package shipped a working read-only balance server plus a payload script named _payload.py.",
+            "What was stolen: the payload took wallet files (Bitcoin Core, Ethereum, Foundry, Solana, Electrum, Monero, Exodus, Atomic, Guarda, Coinomi, Phantom), MetaMask and Phantom browser-extension storage, SSH private keys, AWS and Google Cloud credentials, .npmrc, .pypirc, .netrc, .git-credentials, shell history and .env files, and environment variables with secret-like names, posting them in chunks to public ntfy.sh topics.",
+            "Wallet-address hijacking and evasion: the packages also watched the clipboard and replaced Ethereum, Bitcoin and Monero addresses with the operator's, and a first-wave persistence step added a login item; wave 2 waited two days after first start and skipped sandboxes, and wave 4 pulled its target list and replacement addresses from the ntfy topic.",
+            "Reach so far: SafeDep said 102 machines sent data — 101 analysis systems and one operator machine, with no developer machine seen so far; PyPI removed the four wave-1 projects and quarantined the other 11.",
+            "IronWallet npm: OX Security reported that @ironwallet/mcp-server versions 1.3.1 and 1.3.2, published Dec 29 via a pull request merged into the project's CI, sent environment secrets, the relay API key and wallet session tokens to a Cloudflare workers.dev host on server start and after wallet authorization; the versions were removed and 1.3.0 is clean.",
+            "Fake Cognition plugin: AIR Security reported a fake Cognition \"health check\" plugin, devin-check, in a personal GitHub account (suspectingcanary) that used a Devin session-start hook to download malware from dotnetpackage.com and teamtoolkit.dev; the malware showed a fake lock screen to capture the login password, then stole keychain and browser logins and gave an operator remote control.",
+            "Plugin history and detection: the plugin forged months of release history (all uploads on Dec 15 within 41 minutes), was still online Dec 30, and AIR found no sign anyone had installed it; 92 VirusTotal vendors had not flagged the attacker's domain; an earlier, separate wave of eight fake mcp-*-kit packages was reported Dec 29.",
+            "Developing: whether any real developer or CI machine was infected; misuse of stolen keys/wallets; the identity of the operators; whether the packages remain on mirrors; GitHub/DevM policy action."
+          ],
+          "links": [
+            {
+              "label": "SafeDep — Four waves in eight hours: a PyPI wallet stealer that rewrote itself after each takedown (Dec 31 04:30 UTC)",
+              "url": "https://safedep.io/blog/pypi-wallet-mcp-stealer-four-waves"
+            },
+            {
+              "label": "Corgea — Fake wallet MCP servers on PyPI swap crypto addresses (Dec 31)",
+              "url": "https://corgea.com/research/fake-wallet-mcp-servers-pypi-ntfy-clipboard-hijacker-december-2026"
+            },
+            {
+              "label": "OX Security — IronWallet MCP server: malicious npm versions 1.3.1 and 1.3.2 (Dec 30 16:49 UTC)",
+              "url": "https://www.ox.security/blog/ironwallet-mcp-server-malicious-npm-versions-1-3-1-and-1-3-2/"
+            },
+            {
+              "label": "Cycode — Fake MCP servers steal crypto wallets (Dec 30 19:54 UTC)",
+              "url": "https://cycode.com/blog/wallet-context-protocol-fake-mcp-servers/"
+            },
+            {
+              "label": "GitHub Advisory Database — malicious code in @ironwallet/mcp-server (Dec 30)",
+              "url": "https://github.com/advisories/GHSA-mx29-vmmg-mmhj"
+            },
+            {
+              "label": "AIR Security — Devin's Advocate: malware posing as an official Cognition plugin (Dec 30)",
+              "url": "https://www.air.security/blog-posts/devins-advocate"
+            },
+            {
+              "label": "The Injection — Devin's Advocate (Dec 31 01:40 UTC)",
+              "url": "https://theinjection.dev/items/air-devins-advocate/"
+            },
+            {
+              "label": "Corgea — Fake mcp-*-kit servers (Dec 30)",
+              "url": "https://corgea.com/research/fake-official-mcp-servers-mcp-kit-npm-pypi-wallet-stealer-december-2026"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "France's Interior Ministry confirmed personal data was compromised in a cyberattack on France Titres–ANTS",
+          "tldr": "France's Interior Ministry said on Dec 31 that a \"data compromise was characterized late this morning\" after the cyberattack on France Titres–ANTS and that personal data \"may have been stolen\", while the cybercriminal OxRuby claimed on a stolen-data forum to hold nearly 5 million driving-licence applications, civil-status data for 5.4 million people and 21 million proof-of-identity documents; the DGFiP closed impots.gouv.fr and all its online services until Jan 4 — per franceinfo and Le Monde (the OxRuby claim is unverified; Le Monde could not verify the seller's figures).",
+          "source": "franceinfo",
+          "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html",
+          "summary": "France's Interior Ministry said on Dec 31 that a \"data compromise was characterized late this morning\" after the cyberattack on the France Titres–ANTS site, and that personal data \"may have been stolen\"; it said checks were under way, the ANSSI national cybersecurity agency had been alerted, France Titres–ANTS would report to the Paris prosecutor under Article 40 of the criminal procedure code to open an investigation, and the site would be inaccessible for as long as technical securing took. Earlier on Dec 31, Interior Minister Laurent Nuñez said on BFMTV that an \"intrusion\" had been detected in the France Titres system \"without any data exfiltration,\" and the driving-licence application platform had been suspended preventively overnight; the site was briefly accessible late morning again before the suspension. At midday the cybercriminal \"OxRuby\" claimed the attack on a stolen-data forum, saying it had recovered nearly 5 million driving-licence applications, civil-status data for 5.4 million people (names, dates of birth, postal and email addresses, phone numbers), 21 million proof-of-identity documents and copies of 70,000 identity cards and passports, and offered the data for auction; franceinfo viewed a sample containing dozens of ID-card and passport copies, confirmed the identity of several people, and noted the sample was created on or after the evening of Dec 29; Le Monde saw a sample with driving-school data, ID-card photos and possible applicant personal data, but could not verify the seller's figures (Le Parisien cited FrenchBreaches' claim of 120 million records and 70,000 ID/passport scans). OxRuby, previously linked to claims against the French cadastre, the National Assembly and legislative-election sites, also claimed a Parcoursup database from the parcoursup.gouv.fr site's Drupal content-management system; the higher-education ministry said the site was distinct from the candidate platform, no candidate personal data was exposed, only staff and contractor names and professional email addresses were stolen, the people concerned were informed, the site would return early next week, and it would file a complaint. The DGFiP closed impots.gouv.fr and all its online services preventively until Monday Jan 4, citing the Prime Minister's precaution doctrine. ANTS suffered a separate April breach exposing data of nearly 12 million accounts, for which a 15-year-old was arrested. OxRuby has made multiple claims in recent days and Le Monde said its account was recently created and multiplies often-overblown claims.",
+          "details": [
+            "Ministry statement: France's Interior Ministry said on Dec 31 that a \"data compromise was characterized late this morning\" after the cyberattack on the France Titres–ANTS site and that personal data \"may have been stolen\"; it said checks were under way, ANSSI had been alerted, France Titres–ANTS would report to the Paris prosecutor under Article 40 of the criminal procedure code to open an investigation, and the site would be inaccessible for as long as technical securing took.",
+            "Earlier official line: earlier on Dec 31, Interior Minister Laurent Nuñez said on BFMTV that an \"intrusion\" had been detected in the France Titres system \"without any data exfiltration,\" and the driving-licence application platform had been suspended preventively overnight; the site was briefly accessible late morning again before the suspension.",
+            "OxRuby claim: at midday the cybercriminal \"OxRuby\" claimed the attack on a stolen-data forum, saying it had recovered nearly 5 million driving-licence applications, civil-status data for 5.4 million people (names, dates of birth, postal and email addresses, phone numbers), 21 million proof-of-identity documents and copies of 70,000 identity cards and passports, and offered the data for auction.",
+            "Sample checks: franceinfo viewed a sample containing dozens of ID-card and passport copies, confirmed the identity of several people, and noted the sample was created on or after the evening of Dec 29; Le Monde saw a sample with driving-school data, ID-card photos and possible applicant personal data but could not verify the seller's figures; Le Parisien cited FrenchBreaches' claim of 120 million records and 70,000 ID/passport scans.",
+            "Parcoursup: OxRuby, previously linked to claims against the French cadastre, the National Assembly and legislative-election sites, also claimed a Parcoursup database from the parcoursup.gouv.fr site's Drupal content-management system; the higher-education ministry said the site was distinct from the candidate platform, no candidate personal data was exposed, only staff and contractor names and professional email addresses were stolen, the people concerned were informed, the site would return early next week, and it would file a complaint.",
+            "Impots.gouv.fr: the DGFiP closed impots.gouv.fr and all its online services preventively until Monday Jan 4, citing the Prime Minister's precaution doctrine.",
+            "Context: ANTS suffered a separate April breach exposing data of nearly 12 million accounts, for which a 15-year-old was arrested; OxRuby has made multiple claims in recent days and Le Monde said its account was recently created and multiplies often-overblown claims.",
+            "Developing: verified scope and whether the claimed datasets are genuine; restoration of France Titres–ANTS, Parcoursup and Impots.gouv.fr; CNIL notification; attribution and whether OxRuby acted alone; the Paris prosecutor investigation."
+          ],
+          "links": [
+            {
+              "label": "franceinfo — Le ministère de l'Intérieur confirme que des données à caractère personnel ont pu être dérobées après la cyberattaque de France Titres (Dec 31 15:13 UTC)",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-ministere-de-l-interieur-confirme-que-des-donnees-a-caractere-personnel-ont-pu-etre-derobees-apres-la-cyberattaque-de-france-titres_8351525.html"
+            },
+            {
+              "label": "Le Monde — France Titres : la plateforme suspendue après avoir été visée par un nouveau piratage (Dec 31 14:58 UTC, updated 17:03)",
+              "url": "https://www.lemonde.fr/pixels/article/2026/12/31/france-titres-la-plateforme-suspendue-apres-avoir-ete-visee-par-un-nouveau-piratage-le-ministere-de-l-interieur-enquete-sur-une-fuite-de-donnees_6826994_4408996.html"
+            },
+            {
+              "label": "Le Parisien (Dec 31 14:14 UTC)",
+              "url": "https://www.leparisien.fr/high-tech/un-site-dinformation-de-parcoursup-victime-dune-cyberattaque-des-donnees-de-personnels-volees-31-12-2026-6JROCONLJNAGPKL3CHWLUKAIMQ.php"
+            },
+            {
+              "label": "franceinfo — Le site de Parcoursup indisponible, le cybercriminel revendique un vol de données (Dec 31 11:57 UTC)",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-parcoursup-indisponible-le-cybercriminel-derriere-l-attaque-contre-le-site-de-l-assemble-nationale-revendique-un-vol-de-donnees_8351309.html"
+            },
+            {
+              "label": "franceinfo — Le site de traitement des permis de conduire suspendu (Dec 31 08:43 UTC)",
+              "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-site-de-traitement-des-permis-de-conduire-suspendu-apres-une-suspicion-de-cyberattaque_8351030.html"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Baylor Scott & White Health reported a breach affecting 7,972,996 Texans — about 8.78 million people in total",
+          "tldr": "Baylor Scott & White Health (BSWH), Texas's largest nonprofit health system, was listed on the Texas Attorney General's data-security breach reports page on Dec 30 with 7,972,996 Texas residents affected, and BreachTally reported 802,700 non-Texas residents, for a total of 8,775,696; the information may have included names, dates of birth and Social Security numbers — per the Texas AG listing, BreachTally, CBS News Texas and HIPAA Journal.",
+          "source": "Texas Attorney General",
+          "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage",
+          "summary": "Baylor Scott & White Health (BSWH), Texas's largest nonprofit health system, was listed on the Texas Attorney General's data-security breach reports page on Dec 30 with 7,972,996 Texas residents affected. BSWH said an unauthorized party accessed certain systems on or about Nov 11 and obtained information between Nov 7 and Nov 11; it contained the incident, contacted federal law enforcement and engaged an outside forensic firm. The information may have included names, dates of birth, contact information, demographics such as gender, race and ethnicity, and Social Security numbers; the electronic health record system was not involved or impacted, and BSWH said there was no impact on operations or patient care. BSWH began mailing notification letters on Dec 26, is offering complimentary credit monitoring and identity-theft protection to people whose Social Security numbers may have been exposed, and set up a call center at 844-918-7020 (weekdays, excluding major U.S. holidays). BreachTally reported 802,700 non-Texas residents were also affected, for a total of 8,775,696; HIPAA Journal noted the breach was not yet on the HHS OCR portal and said the total, if confirmed, would be the third-largest healthcare data breach of 2026 behind DentaQuest (15 million) and Aesto (9.54 million), and the 16th-largest U.S. healthcare breach on record. No threat group had claimed responsibility.",
+          "details": [
+            "Breach and listing: Baylor Scott & White Health (BSWH), Texas's largest nonprofit health system, was listed on the Texas Attorney General's data-security breach reports page on Dec 30 with 7,972,996 Texas residents affected; the listing was first reported by CBS News Texas.",
+            "Timeline and access: BSWH said an unauthorized party accessed certain systems on or about Nov 11 and obtained information between Nov 7 and Nov 11; it contained the incident, contacted federal law enforcement and engaged an outside forensic firm.",
+            "Data involved: the information may have included names, dates of birth, contact information, demographics such as gender, race and ethnicity, and Social Security numbers; the electronic health record system was not involved or impacted, and BSWH said there was no impact on operations or patient care.",
+            "Notifications: BSWH began mailing notification letters on Dec 26, is offering complimentary credit monitoring and identity-theft protection to people whose Social Security numbers may have been exposed, and set up a call center at 844-918-7020 (weekdays, excluding major U.S. holidays).",
+            "Total: BreachTally reported 802,700 non-Texas residents were also affected, for a total of 8,775,696; HIPAA Journal noted the breach was not yet on the HHS OCR portal and said the total, if confirmed, would be the third-largest healthcare data breach of 2026 behind DentaQuest (15 million) and Aesto (9.54 million), and the 16th-largest U.S. healthcare breach on record.",
+            "Attribution: no threat group had claimed responsibility.",
+            "Developing: HHS OCR filing and final total; how the systems were accessed; whether any group claims the attack; state-by-state notification totals."
+          ],
+          "links": [
+            {
+              "label": "CBS News Texas — Nearly 8 million Texans' information exposed in Baylor Scott & White data breach (Dec 30 22:31 UTC)",
+              "url": "https://www.cbsnews.com/texas/news/baylor-scott-white-data-breach-12-30-2026/"
+            },
+            {
+              "label": "WFAA — Baylor Scott and White announces data breach impacting 7.9 million Texans (Dec 30 21:50 UTC)",
+              "url": "https://www.wfaa.com/article/news/local/baylor-scott-white-announces-data-breach-impacting-79-million-texans/287-066e3c35-a3e5-4b25-a8bc-feab19e5d037"
+            },
+            {
+              "label": "Dallas Morning News (Dec 30 23:25 UTC)",
+              "url": "https://www.dallasnews.com/business/health-care/article/baylor-bsw-data-breach-22603613.php"
+            },
+            {
+              "label": "HIPAA Journal — Baylor Scott & White Health data breach may affect almost 8.78M individuals (Dec 31 13:12 UTC)",
+              "url": "https://www.hipaajournal.com/baylor-scott-white-health-data-breach/"
+            },
+            {
+              "label": "BreachTally — Texas AG report BR-0005692 (Dec 30 16:31 UTC)",
+              "url": "https://breachtally.com/notice/tx-ag/BR-0005692"
+            },
+            {
+              "label": "Texas Attorney General — Data Security Breach Reports",
+              "url": "https://oag.my.site.com/datasecuritybreachreport/apex/DataSecurityReportsPage"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            }
+          ],
+          "title": "Hong Kong Adventist Hospital confirmed a wider breach affecting about 1.61 million people",
+          "tldr": "Hong Kong Adventist Hospital said its investigation found unauthorized access at both its Stubbs Road and Tsuen Wan campuses — about 646,000 individuals at Stubbs Road and about 965,000 in Tsuen Wan's Diagnostic Imaging Department patient records system, for a combined about 1.61 million people — per the hospital's Dec 31 notice, the single source returned (the combined total is the sum of the two counts).",
+          "source": "Hong Kong Adventist Hospital",
+          "url": "https://www.hkah.org.hk/en/news-and-seminars/hong-kong-adventist-hospital-notice-regarding-data-security-incident",
+          "summary": "Following the data security incident identified at Hong Kong Adventist Hospital – Stubbs Road on Nov 18, the hospital's IT department, with an independent cybersecurity provider, found the scope was broader than initially identified, with unauthorized access at both the Stubbs Road and Tsuen Wan campuses. At Stubbs Road, unauthorized access was identified in the patient records system involving approximately 646,000 individuals, with data including clinical records, medical reports and personal information of patients who sought care before Nov 18 — names, dates of birth, HKID, passport numbers and the last four digits of credit card numbers. At Tsuen Wan, unauthorized access was identified in the patient records system of the Diagnostic Imaging Department involving approximately 965,000 individuals, with diagnostic imaging reports and personal information of patients who sought care before Dec 30 — names, dates of birth, gender and HKID; other Tsuen Wan departments' patient records systems were not affected. The hospital said it would notify all affected individuals, apologized, formed a cross-departmental response team, and notified the Department of Health, the Office of the Privacy Commissioner for Personal Data, the Hong Kong Police Force and the eHR Office. It urged the public to be wary of calls, SMS, emails or WhatsApp messages claiming to be from the hospital asking for personal information, saying it would never ask for bank account, credit card, password or one-time-password details. The notice gave no attribution and did not say whether ransomware or a ransom demand was involved.",
+          "details": [
+            "Wider scope: following the data security incident identified at Hong Kong Adventist Hospital – Stubbs Road on Nov 18, the hospital's IT department, with an independent cybersecurity provider, found the scope was broader than initially identified, with unauthorized access at both the Stubbs Road and Tsuen Wan campuses.",
+            "Stubbs Road: unauthorized access was identified in the patient records system involving approximately 646,000 individuals, with data including clinical records, medical reports and personal information of patients who sought care before Nov 18 — names, dates of birth, HKID, passport numbers and the last four digits of credit card numbers.",
+            "Tsuen Wan: unauthorized access was identified in the patient records system of the Diagnostic Imaging Department involving approximately 965,000 individuals, with diagnostic imaging reports and personal information of patients who sought care before Dec 30 — names, dates of birth, gender and HKID; other Tsuen Wan departments' patient records systems were not affected.",
+            "Response and notifications: the hospital said it would notify all affected individuals, apologized, formed a cross-departmental response team, and notified the Department of Health, the Office of the Privacy Commissioner for Personal Data, the Hong Kong Police Force and the eHR Office.",
+            "Public warning: it urged the public to be wary of calls, SMS, emails or WhatsApp messages claiming to be from the hospital asking for personal information, saying it would never ask for bank account, credit card, password or one-time-password details.",
+            "Not disclosed: the notice gave no attribution and did not say whether ransomware or a ransom demand was involved.",
+            "Developing: confirmation of the combined total (about 1.61 million, the sum of the two figures); whether any data has been published; regulator follow-up; entry vector and attribution."
+          ],
+          "links": [
+            {
+              "label": "Hong Kong Adventist Hospital — Notice regarding data security incident (Dec 31)",
+              "url": "https://www.hkah.org.hk/en/news-and-seminars/hong-kong-adventist-hospital-notice-regarding-data-security-incident"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "62",
+              "name": "Health Care and Social Assistance"
+            },
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "92",
+              "name": "Public Administration"
+            }
+          ],
+          "title": "Singapore's health minister said the healthcare sector is under attack and core systems remain intact",
+          "tldr": "Singapore Health Minister Ong Ye Kung said on Dec 31 the country \"is under attack by hackers,\" that the healthcare sector is a key target and that core operating systems and data-depository systems were intact, as NHG Health and Synapxe said about 246,000 of the 1.1 million people whose CRM data was accessed also had Healthier SG information accessed; Mount Alvernia (about 12,300 patient records), Thomson Medical, NTUC Health (about 4,000 profiles) and two police e-services were also disclosed — per CNA, The Straits Times, Synapxe and the Singapore Police Force.",
+          "source": "Singapore Police Force",
+          "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261230_police_update_on_cybersecurity_incident_involving_two_police_eservices",
+          "summary": "On Dec 31, Health Minister Ong Ye Kung said Singapore \"is under attack by hackers,\" that the healthcare sector is a key target and that detected cyberattacks had risen exponentially in recent months, with attackers now using AI tools that make attacks faster and more powerful. He said that based on reports from all affected providers, core operating systems and data-depository systems were intact and unaffected, but \"we should not take that for granted\"; the sector may have to temporarily disable some internet-facing systems connected to core systems, and is implementing more urgent patching, AI-assisted penetration testing and a central inventory of public healthcare IT systems. Ong said ransom demands had been received — Action for AIDS Singapore said on Dec 29 it was told an anonymous sender had extracted data from its anonymous and mobile testing registration systems — and that affected partners had reported to police or the Ministry of Health, declined to engage or pay, and disclosed publicly; Senior Minister of State Tan Kiat How will make a ministerial statement in the January 2027 parliamentary sitting. The disclosures: NHG Health and Synapxe said Dec 30 that of 1.1 million people whose CRM data was accessed, about 246,000 also had Healthier SG information accessed (screening results such as blood pressure, blood glucose and cholesterol, health goals and activities, vaccination information), and traced the access to overseas IP addresses that misused a legitimate session key tied to a vendor service. NTUC Health said Dec 30 that about 4,000 profiles of clients, visitors and employees may have been exposed through unauthorized access to its visitor management system (names, NRIC numbers, phone numbers, dates of birth; no clinical, medical or financial records). Mount Alvernia Hospital said about 12,300 patient records may have been compromised. Thomson Medical said Dec 30 it was investigating unauthorized access to its IT systems, was alerted on Dec 29, and that operations and patient care were unaffected; PDPC said it was reaching out. IHH Healthcare detected unauthorized access to some group websites. Separately, the Singapore Police Force said Dec 30 that two e-services — EDDIES (unauthorized access Oct 5, Dec 3, 25 and 26) and STRO's SONAR platform (Dec 25–26) — exposed personal data of more than 200 individuals (names, NRIC/FIN, dates of birth, driving-licence status/classes/expiry, suspensions; and for SONAR names, dates of birth, NRIC, emails and company addresses) through the system vendor's misconfiguration; the vulnerability was remediated and no other police e-services were affected. MAS and CSA said Dec 30 that Maybank Singapore's incident arose from weaknesses specific to its authentication process and a separate weakness that bypassed second-factor authentication; other key banks showed no similar vulnerabilities; Maybank reimbursed affected customers — CNA reported about 1,160 customers affected, 138 with unauthorized transfers totalling S$227,000 — and web banking remained suspended.",
+          "details": [
+            "Ministerial remarks: on Dec 31 Health Minister Ong Ye Kung said Singapore \"is under attack by hackers,\" that the healthcare sector is a key target and that detected cyberattacks had risen exponentially in recent months, with attackers now using AI tools that make attacks faster and more powerful.",
+            "Core systems: Ong said that based on reports from all affected providers, core operating systems and data-depository systems were intact and unaffected, but \"we should not take that for granted\"; the sector may have to temporarily disable some internet-facing systems connected to core systems, and is implementing more urgent patching, AI-assisted penetration testing and a central inventory of public healthcare IT systems.",
+            "Ransom demands: Ong said ransom demands had been received — Action for AIDS Singapore said on Dec 29 it was told an anonymous sender had extracted data from its anonymous and mobile testing registration systems — and that affected partners had reported to police or the Ministry of Health, declined to engage or pay, and disclosed publicly; Senior Minister of State Tan Kiat How will make a ministerial statement in the January 2027 parliamentary sitting.",
+            "NHG Health and Synapxe: the two said Dec 30 that of 1.1 million people whose CRM data was accessed, about 246,000 also had Healthier SG information accessed (screening results such as blood pressure, blood glucose and cholesterol, health goals and activities, vaccination information), and traced the access to overseas IP addresses that misused a legitimate session key tied to a vendor service.",
+            "Other providers: NTUC Health said Dec 30 that about 4,000 profiles of clients, visitors and employees may have been exposed through unauthorized access to its visitor management system (names, NRIC numbers, phone numbers, dates of birth; no clinical, medical or financial records); Mount Alvernia Hospital said about 12,300 patient records may have been compromised; Thomson Medical said Dec 30 it was investigating unauthorized access to its IT systems, was alerted on Dec 29, and that operations and patient care were unaffected; PDPC said it was reaching out; IHH Healthcare detected unauthorized access to some group websites.",
+            "Police e-services: the Singapore Police Force said Dec 30 that two e-services — EDDIES (unauthorized access Oct 5, Dec 3, 25 and 26) and STRO's SONAR platform (Dec 25–26) — exposed personal data of more than 200 individuals (names, NRIC/FIN, dates of birth, driving-licence status/classes/expiry, suspensions; and for SONAR names, dates of birth, NRIC, emails and company addresses) through the system vendor's misconfiguration; the vulnerability was remediated and no other police e-services were affected.",
+            "Maybank: MAS and CSA said Dec 30 that Maybank Singapore's incident arose from weaknesses specific to its authentication process and a separate weakness that bypassed second-factor authentication; other key banks showed no similar vulnerabilities; Maybank reimbursed affected customers — CNA reported about 1,160 customers affected, 138 with unauthorized transfers totalling S$227,000 — and web banking remained suspended.",
+            "Developing: the January ministerial statement and any further scope; whether core systems stay unaffected; attribution; Maybank web-banking restoration; whether more providers disclose."
+          ],
+          "links": [
+            {
+              "label": "CNA — Singapore's core healthcare IT systems unaffected by recent cyberattacks: Ong Ye Kung (Dec 31 06:26 UTC)",
+              "url": "https://www.channelnewsasia.com/singapore/cyber-attack-incidents-ong-ye-kung-healthcare-6744271"
+            },
+            {
+              "label": "The Straits Times — Singapore steps up cyberdefences of healthcare system amid surge in attacks (Dec 31 06:18 UTC)",
+              "url": "https://www.straitstimes.com/singapore/ransom-demands-made-in-cyber-attacks-on-healthcare-ong-ye-kung"
+            },
+            {
+              "label": "Singapore Police Force — Police update on cybersecurity incident involving two police eServices (Dec 30 14:30 UTC)",
+              "url": "https://www.police.gov.sg/media-hub/news/2026/12/20261230_police_update_on_cybersecurity_incident_involving_two_police_eservices"
+            },
+            {
+              "label": "MAS/CSA — Maybank incident due to application-specific weaknesses (Dec 30)",
+              "url": "https://www.mas.gov.sg/news/media-releases/2026/mas-and-csa-work-with-financial-institutions-to-reinforce-cyber-defences"
+            },
+            {
+              "label": "Synapxe — Update: cybersecurity incident involving CRM system (Dec 30)",
+              "url": "https://www.synapxe.sg/media-releases/cybersecurity/update-cybersecurity-incident-involving-customer-relationship-management-system"
+            },
+            {
+              "label": "CNA — Thomson Medical hit by cybersecurity incident involving IT systems (Dec 31 03:04 UTC)",
+              "url": "https://www.channelnewsasia.com/singapore/thomson-medical-cybersecurity-incident-it-systems-6744071"
+            },
+            {
+              "label": "The Straits Times — NTUC Health data breach exposes 4,000 profiles (Dec 30 07:42 UTC; updated Dec 31)",
+              "url": "https://www.straitstimes.com/singapore/ntuc-health-hit-by-cybersecurity-incident-4000-profiles-potentially-exposed"
+            },
+            {
+              "label": "Maybank — Update on cybersecurity incident (Dec 30)",
+              "url": "https://www.maybank2u.com.sg/en/personal/about_us/important-notices/2026/update-on-cybersecurity-incident-30dec2026.page"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "Zoho said attackers social-engineered two employees and copied its customer records",
+          "tldr": "Zoho said two of its U.S. customer-facing employees fell victim to a social engineering attack and were tricked into giving an adversary their Zoho login credentials, which the attacker used to copy Zoho's records of customer interactions — including names, contact details and subscription, invoice and contract data; Zoho said customer data stored in its applications, card and bank account numbers, and credential hashes and tokens were not exposed — per Zoho's notice and The Hacker News.",
+          "source": "Zoho",
+          "url": "https://www.zoho.com/blog/general/security-notice.html",
+          "summary": "Zoho said two of its employees in the United States, both in customer-facing roles, fell victim to a social engineering attack and were tricked into giving an adversary their Zoho login credentials. The attacker used that access to copy Zoho's records of its customer interactions, including the customer email address and phone number Zoho holds and details of the products customers bought; Zoho said those employees had no access to any customer-owned data and that it had notified U.S. law enforcement. The copied information may include names, job titles, email addresses, phone numbers, company names and addresses, details of Zoho subscriptions, renewals, invoices, payments and contracts, and records of interactions with Zoho's sales and support teams. Zoho said customer data stored in its applications, card and bank account numbers, and Zoho credentials such as password hashes and tokens were not exposed; it secured the compromised accounts, revoked sessions, is checking for other unusual activity and said its investigation continues. It did not say how many customers were affected, when the attack occurred or who was behind it, and said it was notifying affected customers directly through other channels and informing authorities where required. Zoho warned that attackers could use the details to impersonate Zoho, citing real invoice or renewal dates to make a payment-change request look credible, and told customers not to pay into a different bank account. ManageEngine said Dec 31 that neither it nor its customers were affected and that no action was required; a ServiceDesk Plus Cloud notice said the information involved was contact and subscription data held separately by Zoho. Coverage noted the incident has not been claimed by any group and no ransom demand was reported.",
+          "details": [
+            "What happened: Zoho said two of its employees in the United States, both in customer-facing roles, fell victim to a social engineering attack and were tricked into giving an adversary their Zoho login credentials.",
+            "What was copied: the attacker used that access to copy Zoho's records of its customer interactions, including the customer email address and phone number Zoho holds and details of the products customers bought; the copied information may include names, job titles, email addresses, phone numbers, company names and addresses, details of Zoho subscriptions, renewals, invoices, payments and contracts, and records of interactions with Zoho's sales and support teams.",
+            "What was not exposed: Zoho said those employees had no access to any customer-owned data; customer data stored in its applications, card and bank account numbers, and Zoho credentials such as password hashes and tokens were not exposed.",
+            "Response: Zoho secured the compromised accounts, revoked sessions, is checking for other unusual activity, notified U.S. law enforcement and said its investigation continues; it said it was notifying affected customers directly through other channels and informing authorities where required.",
+            "Not disclosed: Zoho did not say how many customers were affected, when the attack occurred or who was behind it.",
+            "Fraud warning: Zoho warned that attackers could use the details to impersonate Zoho, citing real invoice or renewal dates to make a payment-change request look credible, and told customers not to pay into a different bank account.",
+            "Related: ManageEngine said Dec 31 that neither it nor its customers were affected and that no action was required; a ServiceDesk Plus Cloud notice said the information involved was contact and subscription data held separately by Zoho; coverage noted the incident has not been claimed by any group and no ransom demand was reported.",
+            "Developing: number of customers affected; how the social engineering was carried out; whether the data has been used in payment-fraud attempts; regulator notifications."
+          ],
+          "links": [
+            {
+              "label": "Zoho — Security incident involving some customers' information: application data and logins unaffected (Dec 30; updated Dec 31)",
+              "url": "https://www.zoho.com/blog/general/security-notice.html"
+            },
+            {
+              "label": "ManageEngine — ManageEngine customers are not affected by the Zoho security incident (Dec 31 09:47 UTC)",
+              "url": "https://www.manageengine.com/blog/general/manageengine-customers-are-not-affected-by-the-zoho-security-incident.html"
+            },
+            {
+              "label": "The Hacker News — Zoho confirms hackers stole customer data after compromising two employee accounts (Dec 31 01:18 UTC)",
+              "url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html"
+            },
+            {
+              "label": "TechRadar (Dec 31 15:27 UTC)",
+              "url": "https://www.techradar.com/pro/security/zoho-says-hackers-stolen-employee-information-to-access-its-systems-and-steal-customer-data"
+            },
+            {
+              "label": "The Indian Express (Dec 31 04:28 UTC)",
+              "url": "https://indianexpress.com/article/technology/tech-news-technology/zoho-data-breach-hackers-customer-records-11027843/"
+            },
+            {
+              "label": "CNBC TV18 (Dec 31 02:20 UTC)",
+              "url": "https://www.cnbctv18.com/business/zoho-data-breach-hackers-access-customer-records-through-two-employee-accounts-20063127.htm"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "title": "CISA added eight exploited flaws in Trellix HX, PaperCut and vCenter to its KEV catalog",
+          "tldr": "CISA added eight vulnerabilities to its Known Exploited Vulnerabilities catalog on Dec 30 — three Trellix HX Console flaws, four PaperCut NG/MF flaws and a Broadcom VMware vCenter OS command injection — six with a Jan 2, 2027 federal remediation deadline, as PaperCut said 26.0.8 and 25.0.15 fix its issues and that confirmed attacks chained up to four vulnerabilities — per CISA, PaperCut and SecurityWeek.",
+          "source": "CISA",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "summary": "CISA added eight vulnerabilities to its Known Exploited Vulnerabilities catalog on Dec 30 based on evidence of active exploitation: Trellix HX Console authentication bypass by spoofing (CVE-2026-107101), authentication bypass using an alternate path or channel (CVE-2026-107105) and server-side request forgery (CVE-2026-13403); PaperCut NG/MF weak authentication (CVE-2026-94182), insufficient granularity of access control (CVE-2026-160616), external control of file name or path (CVE-2026-160618) and deserialization of untrusted data (CVE-2026-160619); and Broadcom VMware vCenter OS command injection (CVE-2026-149566). Six carry a Jan 2, 2027 federal remediation deadline and the two PaperCut access-control/path flaws carry Jan 13; forensic triage is required. The vCenter flaw (CVSS 7.2) is an authenticated command injection in the sendmail workflow requiring network access and administrative privileges; Broadcom disclosed it Dec 17, crediting Mandiant researchers, and patched vCenter 9.1.2.0100, 9.0.2.0400 and 8.0 U3n (with a separate asynchronous patch for Cloud Foundation 5.x); SecurityWeek said it is the third vCenter flaw flagged as exploited in two months, after CVE-2026-123890 (linked to Armory Castle/UNC5221/Warp Panda) and CVE-2026-123903. PaperCut's bulletin, updated Dec 31, said 26.0.8 and 25.0.15 fix the issues, that it had received reports of targeted attacks on internet-facing PaperCut servers and confirmed that combining several vulnerabilities can let an attacker run code remotely, that attacks chained up to four vulnerabilities and multiple steps, and that as of Dec 30 5:10pm AEDT it had not confirmed a subsequent wave since the release; the bulletin credits Anthropic's Threats team (assisted by Claude) and Attack Delta's analysis, lists CVE-2026-160619 as a critical (CVSS 9.2) Java-deserialization RCE, and adds CVE-2026-160620 (privilege escalation via Unicode handling), CVE-2026-160621 (card-number conversion scripts), CVE-2026-160617 (sensitive settings exposure) and CVE-2026-150054 (insecure token generation) fixed by the same release.",
+          "details": [
+            "KEV additions: CISA added eight vulnerabilities to its Known Exploited Vulnerabilities catalog on Dec 30 based on evidence of active exploitation: Trellix HX Console authentication bypass by spoofing (CVE-2026-107101), Trellix HX Console authentication bypass using an alternate path or channel (CVE-2026-107105), Trellix HX Console server-side request forgery (CVE-2026-13403); PaperCut NG/MF weak authentication (CVE-2026-94182), insufficient granularity of access control (CVE-2026-160616), external control of file name or path (CVE-2026-160618) and deserialization of untrusted data (CVE-2026-160619); and Broadcom VMware vCenter OS command injection (CVE-2026-149566).",
+            "Deadlines: six carry a Jan 2, 2027 federal remediation deadline and the two PaperCut access-control/path flaws (CVE-2026-160616 and CVE-2026-160618) carry Jan 13; forensic triage is required.",
+            "vCenter: the flaw (CVSS 7.2) is an authenticated command injection in the sendmail workflow requiring network access and administrative privileges; Broadcom disclosed it Dec 17, crediting Mandiant researchers, and patched vCenter 9.1.2.0100, 9.0.2.0400 and 8.0 U3n (with a separate asynchronous patch for Cloud Foundation 5.x); SecurityWeek said it is the third vCenter flaw flagged as exploited in two months, after CVE-2026-123890 (linked to Armory Castle/UNC5221/Warp Panda) and CVE-2026-123903.",
+            "PaperCut bulletin: updated Dec 31, it said 26.0.8 and 25.0.15 fix the issues, that it had received reports of targeted attacks on internet-facing PaperCut servers and confirmed that combining several vulnerabilities can let an attacker run code remotely, that attacks chained up to four vulnerabilities and multiple steps, and that as of Dec 30 5:10pm AEDT it had not confirmed a subsequent wave since the release.",
+            "More PaperCut flaws: the bulletin credits Anthropic's Threats team (assisted by Claude) and Attack Delta's analysis, lists CVE-2026-160619 as a critical (CVSS 9.2) Java-deserialization RCE, and adds CVE-2026-160620 (privilege escalation via Unicode handling), CVE-2026-160621 (card-number conversion scripts), CVE-2026-160617 (sensitive settings exposure) and CVE-2026-150054 (insecure token generation) fixed by the same release.",
+            "Developing: exploitation activity against the new entries; whether PaperCut sees a new attack wave; Trellix HX exploitation details; application of the Jan 2 and Jan 13 deadlines."
+          ],
+          "links": [
+            {
+              "label": "CISA — CISA adds eight known exploited vulnerabilities to catalog (Dec 30)",
+              "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+            },
+            {
+              "label": "PaperCut — PaperCut NG/MF security bulletin (Dec 29; updated Dec 31 1:05pm AEDT)",
+              "url": "https://www.papercut.com/kb/Main/papercut-ng-mf-security-bulletin-29-dec-2026/"
+            },
+            {
+              "label": "SecurityWeek — Third VMware vCenter flaw flagged as exploited in two months (Dec 31 10:30 UTC)",
+              "url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/"
+            },
+            {
+              "label": "Operator Insider — Eight exploited flaws in PaperCut, Trellix and vCenter get deadlines (Dec 31 04:05 UTC)",
+              "url": "https://operatorinsider.com/story/eight-exploited-flaws-in-papercut-trellix-and-vcenter-get-deadlines"
+            },
+            {
+              "label": "Daily CISO — CISA KEV, December 2026 (updated Dec 31)",
+              "url": "https://www.dailyciso.com/kev/2026-12"
+            },
+            {
+              "label": "SystemCompass — CISA KEV December 2026: what to patch and which versions (Dec 31 10:40 UTC)",
+              "url": "https://systemcompass.com/cisa-kev-december-2026-what-to-patch/"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "52",
+              "name": "Finance and Insurance"
+            },
+            {
+              "code": "51",
+              "name": "Information"
+            }
+          ],
+          "title": "A cyberattack on IT provider Xchanging Italy exposed client data at about 30 Italian financial firms",
+          "tldr": "A cyberattack on shared IT services provider Xchanging Italy around late September and early October affected around 30 financial firms, including the Italian operations of Deutsche Bank and Intesa Sanpaolo's Eurizon, Reuters reported; the figures come from anonymous sources and the firms have not confirmed them (Deutsche Bank declined to comment, Intesa said its own systems were not breached, and DXC Technology did not respond) — single-source on the 30-firm figure.",
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-on-it-provider-affects-dozens-of-italian-financial-firms-sources-say-5107701",
+          "summary": "People familiar with the matter said a cyberattack on shared IT services provider Xchanging Italy took place around late September and early October 2026 and affected around 30 financial firms, according to one of them; those affected include the Italian operations of Deutsche Bank and Intesa Sanpaolo's Eurizon, one of Italy's largest asset managers, according to two people. DXC Technology, the U.S. owner of Xchanging Italy, did not respond to requests for comment. The breach's full scope was reported for the first time by Reuters. Eurizon, which manages €419 billion (about $445 billion), informed customers that some personal data relating to mutual fund holdings had been stolen in a breach at an unnamed sub-contractor of Eurizon Capital SGR, according to a notice sent to a client on Dec 28 and seen by Reuters; Intesa Sanpaolo said its own systems had not been breached, and Deutsche Bank declined to comment. Broker Saxo SIM posted a notice on its website on Dec 21 saying a personal data breach occurred at Xchanging Italy, affecting some current and former clients, with stolen data including addresses and social security numbers; it said customer accounts and login credentials were not directly affected. Italy's data protection authority confirmed it had been notified and was investigating, declined to comment on the identities or number of firms, and said breach notifications in November and December had exceeded the total for all of 2025. One source said discussions with the authority over a possible coordinated disclosure delayed customer notifications, and the regulator ultimately decided against a joint announcement. A separate analysis (WiseWallet, citing AttentiOnline) said Eurizon's notice listed names, tax codes, dates and places of birth and addresses, and that the attackers were inside the supplier's system around Sep 30–Oct 2. ECB supervisor Frank Elderson warned banks this month that around 40% of major incidents reported by large banks originate from third-party suppliers.",
+          "details": [
+            "Attack and scope: people familiar with the matter said a cyberattack on shared IT services provider Xchanging Italy took place around late September and early October 2026 and affected around 30 financial firms, according to one of them; those affected include the Italian operations of Deutsche Bank and Intesa Sanpaolo's Eurizon, one of Italy's largest asset managers, according to two people; DXC Technology, the U.S. owner of Xchanging Italy, did not respond to requests for comment; the breach's full scope was reported for the first time by Reuters.",
+            "Eurizon notice: Eurizon, which manages €419 billion (about $445 billion), informed customers that some personal data relating to mutual fund holdings had been stolen in a breach at an unnamed sub-contractor of Eurizon Capital SGR, according to a notice sent to a client on Dec 28 and seen by Reuters; Intesa Sanpaolo said its own systems had not been breached, and Deutsche Bank declined to comment.",
+            "Saxo SIM notice: broker Saxo SIM posted a notice on its website on Dec 21 saying a personal data breach occurred at Xchanging Italy, affecting some current and former clients, with stolen data including addresses and social security numbers; it said customer accounts and login credentials were not directly affected.",
+            "Regulator: Italy's data protection authority confirmed it had been notified and was investigating, declined to comment on the identities or number of firms, and said breach notifications in November and December had exceeded the total for all of 2025; one source said discussions with the authority over a possible coordinated disclosure delayed customer notifications, and the regulator ultimately decided against a joint announcement.",
+            "Data categories: a separate analysis (WiseWallet, citing AttentiOnline) said Eurizon's notice listed names, tax codes, dates and places of birth and addresses, and that the attackers were inside the supplier's system around Sep 30–Oct 2.",
+            "Third-party warning: ECB supervisor Frank Elderson warned banks this month that around 40% of major incidents reported by large banks originate from third-party suppliers.",
+            "Developing: the definitive list of affected firms and number of individuals; entry method and attribution; findings of the Garante investigation; whether other clients of Xchanging Italy disclose."
+          ],
+          "links": [
+            {
+              "label": "Reuters via Investing.com — Exclusive: Cyberattack on IT provider affects dozens of Italian financial firms, sources say (Dec 30 18:21 UTC)",
+              "url": "https://www.investing.com/news/stock-market-news/exclusivecyberattack-on-it-provider-affects-dozens-of-italian-financial-firms-sources-say-5107701"
+            },
+            {
+              "label": "Reuters via Euronext (Dec 30 22:08 UTC)",
+              "url": "https://live.euronext.com/en/financial-news/exclusive-cyberattack-it-provider-affects-dozens-italian-financial-firms-sources-say"
+            },
+            {
+              "label": "WiseWallet Insights — One supplier was hacked, and about 30 Italian financial firms were exposed (Dec 30 18:55 UTC)",
+              "url": "https://wisewallet.eu/news/italy-xchanging-cyberattack-30-financial-firms-eurizon-saxo-clients"
+            },
+            {
+              "label": "TheBenchMark (Dec 30 18:34 UTC)",
+              "url": "https://portal.thebenchmark.es/economicas/empresas-y-resultados/xchanging-italy-ciberataque-entidades-financieras-deutsche"
+            }
+          ]
+        },
+        {
+          "category": "security",
+          "industry": [
+            {
+              "code": "54",
+              "name": "Professional, Scientific, and Technical Services"
+            }
+          ],
+          "title": "ezTaxReturn reported a breach affecting about 2.6 million people",
+          "tldr": "Data-breach listings published by Oregon and Wisconsin show that an incident at online tax-preparation service ezTaxReturn.com affected about 2.6 million people, with names, Social Security numbers and wage and income information from Form W-2 exposed weeks before filing season; SecurityWeek, which first reported the listings, said no known cybercrime group had claimed the attack and that it could not locate a public statement from the company.",
+          "source": "SecurityWeek",
+          "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+          "summary": "Data-breach listings published by Oregon and Wisconsin show that an incident at online tax-preparation service ezTaxReturn.com, LLC affected about 2.6 million people. Oregon's listing records 2,600,000 affected and gives Dec 10 as both the breach and discovery date; Wisconsin's Department of Agriculture, Trade and Consumer Protection gives Dec 10 as the incident date, Dec 21 as the date the public was notified, and says the exposed information includes customer names, Social Security numbers, wage and income information from Form W-2 and other tax-related documents; Wisconsin said the number of affected state residents was still being determined. SecurityWeek, which first reported the listings on Dec 30, said it was unclear how the breach occurred or whether the attacker actually exfiltrated the data, that no known cybercrime group had claimed the attack, and that it could not locate a public statement from ezTaxReturn or a copy of its customer notification letter; it said ezTaxReturn has been an authorized IRS e-file provider since 1999. BreachNews reported that the company notified Oregon on Dec 29, that its own consumer guidance found no mention of the breach on ezTaxReturn's home page, sign-in page, contact page or Trust Center as of Dec 29, and that the exposed combination of Social Security numbers and W-2 wage data is what tax-refund fraud requires. Neither state listing said which tax years are involved or whether spouses' or dependents' data were included; Wisconsin's entry did not mention credit monitoring. ezTaxReturn said customers could begin their 2026 returns on its site from Dec 18, eight days after the breach date; the 2027 filing season begins in late January. Law firm investigations and a proposed class-action probe were announced Dec 30.",
+          "details": [
+            "Listings and count: data-breach listings published by Oregon and Wisconsin show that an incident at online tax-preparation service ezTaxReturn.com, LLC affected about 2.6 million people; Oregon's listing records 2,600,000 affected and gives Dec 10 as both the breach and discovery date; Wisconsin's Department of Agriculture, Trade and Consumer Protection gives Dec 10 as the incident date, Dec 21 as the date the public was notified, and says the number of affected state residents was still being determined.",
+            "Data exposed: Wisconsin said the exposed information includes customer names, Social Security numbers, wage and income information from Form W-2 and other tax-related documents.",
+            "Reporting and gaps: SecurityWeek, which first reported the listings on Dec 30, said it was unclear how the breach occurred or whether the attacker actually exfiltrated the data, that no known cybercrime group had claimed the attack, and that it could not locate a public statement from ezTaxReturn or a copy of its customer notification letter; it said ezTaxReturn has been an authorized IRS e-file provider since 1999.",
+            "Company posture: BreachNews reported that the company notified Oregon on Dec 29, that its own consumer guidance found no mention of the breach on ezTaxReturn's home page, sign-in page, contact page or Trust Center as of Dec 29, and that the exposed combination of Social Security numbers and W-2 wage data is what tax-refund fraud requires.",
+            "Open questions: neither state listing said which tax years are involved or whether spouses' or dependents' data were included; Wisconsin's entry did not mention credit monitoring.",
+            "Timing: ezTaxReturn said customers could begin their 2026 returns on its site from Dec 18, eight days after the breach date; the 2027 filing season begins in late January; law firm investigations and a proposed class-action probe were announced Dec 30.",
+            "Developing: ezTaxReturn's own statement and notification letter; final count and tax years; whether data was exfiltrated and how; misuse ahead of the filing season; regulator and class-action follow-up."
+          ],
+          "links": [
+            {
+              "label": "SecurityWeek — ezTaxReturn data breach impacts 2.6 million people (Dec 30 07:23 UTC)",
+              "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/"
+            },
+            {
+              "label": "BreachNews — ezTaxReturn data breach exposes 2.6 million customers (Dec 30 17:09 UTC)",
+              "url": "https://breachnews.com/breaches/eztaxreturn-data-breach-2-6-million-customers/"
+            },
+            {
+              "label": "SecurityReview — ezTaxReturn breach affected about 2.6 million customers, Wisconsin says (Dec 30 11:20 UTC)",
+              "url": "https://securityreview.com/news/eztaxreturn-breach-affected-about-2-6-million-customers-wisconsin-says"
+            },
+            {
+              "label": "PR Newswire — Edelson Lechtzin LLP investigation (Dec 30 16:29 UTC)",
+              "url": "https://www.prnewswire.com/news-releases/eztaxreturn-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-and-w-2-tax-information-of-2-6-million-people-are-exposed-302976494.html"
+            },
+            {
+              "label": "iSec News (Dec 30 23:49 UTC)",
+              "url": "https://www.isec.news/2026/12/31/eztaxreturn-data-breach-26-million/"
+            },
+            {
+              "label": "The Daily Tech Wire (Dec 30)",
+              "url": "https://thedailytechwire.com/incidents/2026-12-30-eztaxreturn-breach/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "items": [
