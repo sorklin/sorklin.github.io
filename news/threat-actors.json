@@ -24530,6 +24530,13 @@
       "story_links": [
         {
           "feed": "news",
+          "date": "2027-01-01",
+          "url": "https://www.ransomlook.io/group/whitearmor",
+          "title": "WhiteArmor claimed Stryker, Lockton and Thrustmaster, demanding $32 million, as Klinikk Hausken was re-listed",
+          "matched": "Whitearmor"
+        },
+        {
+          "feed": "news",
           "date": "2026-12-24",
           "url": "https://www.cloudsek.com/blog/whitearmor-ransomware-affiliate-panel-inside-extortion-operations",
           "title": "CloudSEK said WhiteArmor launched a \"massive AI attack\" after its research exposed the group; WhiteArmor claims 18 GB",
@@ -28119,6 +28126,13 @@
         }
       ],
       "story_links": [
+        {
+          "feed": "news",
+          "date": "2027-01-01",
+          "url": "https://frenchbreaches.com/en/blog/chick-fil-a-data-leak-smartphones-fast-food-publicis",
+          "title": "n0n published files it said came from Starcom after its deadline; FrenchBreaches found 31 million advertising records",
+          "matched": "N0n"
+        },
         {
           "feed": "news",
           "date": "2026-12-30",
