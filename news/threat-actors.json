@@ -23160,8 +23160,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: S2W dates the group’s identification to March 2025; the anomalous 2015 tracker entry is not evidence that AiLock was active in 2015. Ransomware.live lists 51 victim records; visible discovery dates range from 2026-03-03 to 2026-08-26, and its earliest victim date is 2015-04-29 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-08-26 · **Sources:** [ransomware.live](https://www.ransomware.live/group/AiLock) · [s2w.inc](https://s2w.inc/en/resources/871)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: S2W dates the group’s identification to March 2025; the anomalous 2015 tracker entry is not evidence that AiLock was active in 2015. Ransomware.live lists 51 victim records; visible discovery dates range from 2026-03-03 to 2026-08-26, and its earliest victim date is 2015-04-29 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-08-26. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-08-26. Ransomware.live lists 51 victim records. Visible discovery dates in the tracker range from 2026-03-03 to 2026-08-26. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/AiLock) · [s2w.inc](https://s2w.inc/en/resources/871)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/AiLock"
+            },
+            {
+              "label": "s2w.inc",
+              "url": "https://s2w.inc/en/resources/871"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23181,8 +23225,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: CloudSEK identifies the brand as Bashe and cautions that it has falsely claimed some high-profile breaches. Ransomware.live lists 161 victim records; visible discovery dates range from 2024-04-22 to 2026-11-30, and its earliest victim date is 2024-04-05 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-30 · **Sources:** [ransomware.live](https://www.ransomware.live/group/apt73) · [cloudsek.com](https://www.cloudsek.com/blog/unmasking-media-hungry-ransomware-groups-bashe-apt73)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: CloudSEK identifies the brand as Bashe and cautions that it has falsely claimed some high-profile breaches. Ransomware.live lists 161 victim records; visible discovery dates range from 2024-04-22 to 2026-11-30, and its earliest victim date is 2024-04-05 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-30. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-30. Ransomware.live lists 161 victim records. Visible discovery dates in the tracker range from 2024-04-22 to 2026-11-30. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/apt73) · [cloudsek.com](https://www.cloudsek.com/blog/unmasking-media-hungry-ransomware-groups-bashe-apt73)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/apt73"
+            },
+            {
+              "label": "cloudsek.com",
+              "url": "https://www.cloudsek.com/blog/unmasking-media-hungry-ransomware-groups-bashe-apt73"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23202,8 +23290,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Kaspersky’s Securelist dates the investigated campaign to January–October 2026 and associates it with OpsAgent. Ransomware.live lists 70 victim records; visible discovery dates range from 2026-04-08 to 2026-11-09, and its earliest victim date is 2026-02-21 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-09 · **Sources:** [ransomware.live](https://www.ransomware.live/group/AuditTeam) · [securelist.com](https://securelist.com/auditteam-opsagent-forced-audit/122031/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Kaspersky’s Securelist dates the investigated campaign to January–October 2026 and associates it with OpsAgent. Ransomware.live lists 70 victim records; visible discovery dates range from 2026-04-08 to 2026-11-09, and its earliest victim date is 2026-02-21 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-09. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-09. Ransomware.live lists 70 victim records. Visible discovery dates in the tracker range from 2026-04-08 to 2026-11-09. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/AuditTeam) · [securelist.com](https://securelist.com/auditteam-opsagent-forced-audit/122031/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/AuditTeam"
+            },
+            {
+              "label": "securelist.com",
+              "url": "https://securelist.com/auditteam-opsagent-forced-audit/122031/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23223,8 +23355,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: CloudSEK published an investigation into Aurora’s operations and reviewed material from a negotiation panel. Ransomware.live lists 77 victim records; visible discovery dates range from 2026-04-29 to 2026-11-30, and its earliest victim date is 2026-04-17 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-30 · **Sources:** [ransomware.live](https://www.ransomware.live/group/aurora) · [cloudsek.com](https://www.cloudsek.com/blog/aurora-ransomware-affiliate-ai-attack-planning-crypto-payments)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: CloudSEK published an investigation into Aurora’s operations and reviewed material from a negotiation panel. Ransomware.live lists 77 victim records; visible discovery dates range from 2026-04-29 to 2026-11-30, and its earliest victim date is 2026-04-17 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-30. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-30. Ransomware.live lists 77 victim records. Visible discovery dates in the tracker range from 2026-04-29 to 2026-11-30. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/aurora) · [cloudsek.com](https://www.cloudsek.com/blog/aurora-ransomware-affiliate-ai-attack-planning-crypto-payments)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/aurora"
+            },
+            {
+              "label": "cloudsek.com",
+              "url": "https://www.cloudsek.com/blog/aurora-ransomware-affiliate-ai-attack-planning-crypto-payments"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23244,7 +23420,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: SentinelOne dates its first observation of the ransomware family to November 2024 and describes it as a Trigona derivative; the older tracker victim date does not establish that the family existed then. Ransomware.live lists 48 victim records; visible discovery dates range from 2025-08-06 to 2026-10-15, and its earliest victim date is 2023-04-24 (not necessarily an observation date).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: SentinelOne dates its first observation of the ransomware family to November 2024 and describes it as a Trigona derivative; the older tracker victim date does not establish that the family existed then. Ransomware.live lists 48 victim records; visible discovery dates range from 2025-08-06 to 2026-10-15, and its earliest victim date is 2023-04-24 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-10-15. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-10-15. Ransomware.live lists 48 victim records. Visible discovery dates in the tracker range from 2025-08-06 to 2026-10-15. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/blacknevas) · [sentinelone.com](https://www.sentinelone.com/anthology/blacknevas/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/blacknevas"
+            },
+            {
+              "label": "sentinelone.com",
+              "url": "https://www.sentinelone.com/anthology/blacknevas/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Data Encrypted for Impact",
@@ -23299,12 +23495,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-10-15 · **Sources:** [ransomware.live](https://www.ransomware.live/group/blacknevas) · [sentinelone.com](https://www.sentinelone.com/anthology/blacknevas/)",
-      "sources": [
+      "disputed": [
         {
-          "label": "Vali Cyber",
-          "url": "https://valicyber.com/resources/blacknevas-a-threat-profile/"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/blacknevas"
@@ -23312,6 +23517,10 @@
         {
           "label": "sentinelone.com",
           "url": "https://www.sentinelone.com/anthology/blacknevas/"
+        },
+        {
+          "label": "Vali Cyber",
+          "url": "https://valicyber.com/resources/blacknevas-a-threat-profile/"
         }
       ]
     },
@@ -23323,8 +23532,56 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: The supplied RansomwareWire profile reports an estimated attack on 2026-06-24, external tracking from 2026-06-26 and first leak-site listings on 2026-07-06, with 47–54 claims in early-November snapshots and a shift toward healthcare and local government. WaterISAC separately covered a reported incident. Ransomware.live lists 83 victim records, last observed 2026-12-03; the counts do not establish attribution for individual breaches.",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-03 · **Sources:** [ransomwarewire.com](https://ransomwarewire.com/articles/booba-project-ransomware-group-profile-healthcare-government-leak-site-claims-2026/) · [ransomware.live](https://www.ransomware.live/group/Booba%20Project) · [waterisac.org](https://www.waterisac.org/tlpclear-booba-ransomware-attack-spreads-from-water-treatment-plant-to-local-government-network)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: The supplied RansomwareWire profile reports an estimated attack on 2026-06-24, external tracking from 2026-06-26 and first leak-site listings on 2026-07-06, with 47–54 claims in early-November snapshots and a shift toward healthcare and local government. WaterISAC separately covered a reported incident. Ransomware.live lists 83 victim records, last observed 2026-12-03; the counts do not establish attribution for individual breaches.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-03. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-03. Ransomware.live lists 83 victim records. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomwarewire.com](https://ransomwarewire.com/articles/booba-project-ransomware-group-profile-healthcare-government-leak-site-claims-2026/) · [ransomware.live](https://www.ransomware.live/group/Booba%20Project) · [waterisac.org](https://www.waterisac.org/tlpclear-booba-ransomware-attack-spreads-from-water-treatment-plant-to-local-government-network)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomwarewire.com",
+              "url": "https://ransomwarewire.com/articles/booba-project-ransomware-group-profile-healthcare-government-leak-site-claims-2026/"
+            },
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Booba%20Project"
+            },
+            {
+              "label": "waterisac.org",
+              "url": "https://www.waterisac.org/tlpclear-booba-ransomware-attack-spreads-from-water-treatment-plant-to-local-government-network"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomwarewire.com",
@@ -23348,8 +23605,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: InfoGuard Labs dates BravoX’s public emergence to 2026-01-23; the earlier tracker victim date is not evidence of public activity in 2025. Ransomware.live lists 39 victim records; visible discovery dates range from 2026-02-11 to 2026-12-03, and its earliest victim date is 2025-05-15 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-03 · **Sources:** [ransomware.live](https://www.ransomware.live/group/bravox) · [labs.infoguard.ch](https://labs.infoguard.ch/posts/bravox/bravox/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: InfoGuard Labs dates BravoX’s public emergence to 2026-01-23; the earlier tracker victim date is not evidence of public activity in 2025. Ransomware.live lists 39 victim records; visible discovery dates range from 2026-02-11 to 2026-12-03, and its earliest victim date is 2025-05-15 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-03. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-03. Ransomware.live lists 39 victim records. Visible discovery dates in the tracker range from 2026-02-11 to 2026-12-03. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/bravox) · [labs.infoguard.ch](https://labs.infoguard.ch/posts/bravox/bravox/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/bravox"
+            },
+            {
+              "label": "labs.infoguard.ch",
+              "url": "https://labs.infoguard.ch/posts/bravox/bravox/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23369,8 +23670,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Coverage summarizing Beazley Security’s incident response places early activity in late March 2026 and documents a public bidding model for stolen data. Ransomware.live lists 43 victim records; visible discovery dates range from 2026-05-02 to 2026-07-31, and its earliest victim date is 2026-01-25 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-07-31 · **Sources:** [ransomware.live](https://www.ransomware.live/group/CMDOrganization) · [hendryadrian.com](https://www.hendryadrian.com/cmd-organization-new-ransomware-operator-moves-to-place-public-bidding-wars-on-ransomed-data/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Coverage summarizing Beazley Security’s incident response places early activity in late March 2026 and documents a public bidding model for stolen data. Ransomware.live lists 43 victim records; visible discovery dates range from 2026-05-02 to 2026-07-31, and its earliest victim date is 2026-01-25 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-07-31. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-07-31. Ransomware.live lists 43 victim records. Visible discovery dates in the tracker range from 2026-05-02 to 2026-07-31. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/CMDOrganization) · [hendryadrian.com](https://www.hendryadrian.com/cmd-organization-new-ransomware-operator-moves-to-place-public-bidding-wars-on-ransomed-data/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/CMDOrganization"
+            },
+            {
+              "label": "hendryadrian.com",
+              "url": "https://www.hendryadrian.com/cmd-organization-new-ransomware-operator-moves-to-place-public-bidding-wars-on-ransomed-data/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23390,8 +23735,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Computer Weekly reported NCC Group’s assessment that the actor was credible but only partially verified, with moderate confidence in at least some claims. Ransomware.live lists 37 victim records; visible discovery dates range from 2026-07-09 to 2026-08-02.",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-08-02 · **Sources:** [ransomware.live](https://www.ransomware.live/group/CRPxO) · [computerweekly.com](https://www.computerweekly.com/news/366649779/Ransomware-attack-volumes-hit-high-water-mark-in-July)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Computer Weekly reported NCC Group’s assessment that the actor was credible but only partially verified, with moderate confidence in at least some claims. Ransomware.live lists 37 victim records; visible discovery dates range from 2026-07-09 to 2026-08-02.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-08-02. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-08-02. Ransomware.live lists 37 victim records. Visible discovery dates in the tracker range from 2026-07-09 to 2026-08-02. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/CRPxO) · [computerweekly.com](https://www.computerweekly.com/news/366649779/Ransomware-attack-volumes-hit-high-water-mark-in-July)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/CRPxO"
+            },
+            {
+              "label": "computerweekly.com",
+              "url": "https://www.computerweekly.com/news/366649779/Ransomware-attack-volumes-hit-high-water-mark-in-July"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23411,8 +23800,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Cybersecurity News reported affiliate recruitment and dates its first observation to June 2026. Ransomware.live lists 49 victim records; visible discovery dates range from 2026-08-05 to 2026-12-02, and its earliest victim date is 2026-06-08 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-02 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Dark%20Project) · [cybersecuritynews.com](https://cybersecuritynews.com/new-dark-project-ransomware-group/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Cybersecurity News reported affiliate recruitment and dates its first observation to June 2026. Ransomware.live lists 49 victim records; visible discovery dates range from 2026-08-05 to 2026-12-02, and its earliest victim date is 2026-06-08 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-02. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-02. Ransomware.live lists 49 victim records. Visible discovery dates in the tracker range from 2026-08-05 to 2026-12-02. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Dark%20Project) · [cybersecuritynews.com](https://cybersecuritynews.com/new-dark-project-ransomware-group/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Dark%20Project"
+            },
+            {
+              "label": "cybersecuritynews.com",
+              "url": "https://cybersecuritynews.com/new-dark-project-ransomware-group/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23432,7 +23865,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Colombia’s ColCERT issued an operational alert on Emperador and its impact in Latin America. Ransomware.live lists 62 victim records; visible discovery dates range from 2026-08-12 to 2026-11-18, and its earliest victim date is 2026-08-10 (not necessarily an observation date).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Colombia’s ColCERT issued an operational alert on Emperador and its impact in Latin America. Ransomware.live lists 62 victim records; visible discovery dates range from 2026-08-12 to 2026-11-18, and its earliest victim date is 2026-08-10 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-18. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-18. Ransomware.live lists 62 victim records. Visible discovery dates in the tracker range from 2026-08-12 to 2026-11-18. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Emperador) · [colcert.gov.co](https://colcert.gov.co/800/w3-article-442493.html)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Emperador"
+            },
+            {
+              "label": "colcert.gov.co",
+              "url": "https://colcert.gov.co/800/w3-article-442493.html"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Disable or Modify Tools",
@@ -23526,12 +23979,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-18 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Emperador) · [colcert.gov.co](https://colcert.gov.co/800/w3-article-442493.html)",
-      "sources": [
+      "disputed": [
         {
-          "label": "ThreatRoundup",
-          "url": "https://threatroundup.com/news/emperador-systemkiller-byovd-sister-company-pivot-symantec/"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/Emperador"
@@ -23539,6 +24001,10 @@
         {
           "label": "colcert.gov.co",
           "url": "https://colcert.gov.co/800/w3-article-442493.html"
+        },
+        {
+          "label": "ThreatRoundup",
+          "url": "https://threatroundup.com/news/emperador-systemkiller-byovd-sister-company-pivot-symantec/"
         }
       ]
     },
@@ -23550,8 +24016,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Bitdefender’s August 2026 debrief reported 31 claims in its reporting window, not 31 verified incidents. Ransomware.live lists 59 victim records; visible discovery dates range from 2026-07-26 to 2026-11-16, and its earliest victim date is 2026-01-17 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-16 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Global%20Secret%20Group) · [bitdefender.com](https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-august-2026)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Bitdefender’s August 2026 debrief reported 31 claims in its reporting window, not 31 verified incidents. Ransomware.live lists 59 victim records; visible discovery dates range from 2026-07-26 to 2026-11-16, and its earliest victim date is 2026-01-17 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-16. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-16. Ransomware.live lists 59 victim records. Visible discovery dates in the tracker range from 2026-07-26 to 2026-11-16. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Global%20Secret%20Group) · [bitdefender.com](https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-august-2026)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Global%20Secret%20Group"
+            },
+            {
+              "label": "bitdefender.com",
+              "url": "https://www.bitdefender.com/en-us/blog/businessinsights/bitdefender-threat-debrief-august-2026"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23571,8 +24081,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: BankInfoSecurity reported a concentration of healthcare-related claims and cited a leak-site entry dated 2025-10-08, earlier than the discovery dates in the retrieved tracker list. Ransomware.live lists 55 victim records; visible discovery dates range from 2026-02-07 to 2026-11-23, and its earliest victim date is 2025-02-14 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-23 · **Sources:** [ransomware.live](https://www.ransomware.live/group/insomnia) · [bankinfosecurity.com](https://www.bankinfosecurity.com/new-data-theft-gang-for-health-sector-to-lose-sleep-over-a-30735)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: BankInfoSecurity reported a concentration of healthcare-related claims and cited a leak-site entry dated 2025-10-08, earlier than the discovery dates in the retrieved tracker list. Ransomware.live lists 55 victim records; visible discovery dates range from 2026-02-07 to 2026-11-23, and its earliest victim date is 2025-02-14 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-23. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-23. Ransomware.live lists 55 victim records. Visible discovery dates in the tracker range from 2026-02-07 to 2026-11-23. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/insomnia) · [bankinfosecurity.com](https://www.bankinfosecurity.com/new-data-theft-gang-for-health-sector-to-lose-sleep-over-a-30735)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/insomnia"
+            },
+            {
+              "label": "bankinfosecurity.com",
+              "url": "https://www.bankinfosecurity.com/new-data-theft-gang-for-health-sector-to-lose-sleep-over-a-30735"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23592,8 +24146,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Ransom-ISAC published a data-extortion case study; it did not establish that Kairos used ransomware encryption. Ransomware.live lists 101 victim records; visible discovery dates range from 2024-11-13 to 2026-10-14, and its earliest victim date is 2024-06-26 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-10-14 · **Sources:** [ransomware.live](https://www.ransomware.live/group/kairos) · [ransom-isac.org](https://ransom-isac.org/blog/kairos-ransomware-data-extortion-case-study/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Ransom-ISAC published a data-extortion case study; it did not establish that Kairos used ransomware encryption. Ransomware.live lists 101 victim records; visible discovery dates range from 2024-11-13 to 2026-10-14, and its earliest victim date is 2024-06-26 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-10-14. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-10-14. Ransomware.live lists 101 victim records. Visible discovery dates in the tracker range from 2024-11-13 to 2026-10-14. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/kairos) · [ransom-isac.org](https://ransom-isac.org/blog/kairos-ransomware-data-extortion-case-study/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/kairos"
+            },
+            {
+              "label": "ransom-isac.org",
+              "url": "https://ransom-isac.org/blog/kairos-ransomware-data-extortion-case-study/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -23613,8 +24211,56 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: WatchGuard and SK Shieldus date Killada’s emergence to March 2026. SK Shieldus found a site used to solicit negotiations but no public victim posts. Cybercrime.works shows zero victim records and a last-discovered marker of 2026-04-13, not a verified victim date.",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-04-13 · **Sources:** [watchguard.com](https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/killada) · [skshieldus.com](https://www.skshieldus.com/report/eqstInsight/ransomware2604.html) · [cybercrime.works](https://cybercrime.works/groups/killada)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: WatchGuard and SK Shieldus date Killada’s emergence to March 2026. SK Shieldus found a site used to solicit negotiations but no public victim posts. Cybercrime.works shows zero victim records and a last-discovered marker of 2026-04-13, not a verified victim date.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-04-13. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-04-13. Tracker victim-count snapshots vary by source. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [watchguard.com](https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/killada) · [skshieldus.com](https://www.skshieldus.com/report/eqstInsight/ransomware2604.html) · [cybercrime.works](https://cybercrime.works/groups/killada)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "watchguard.com",
+              "url": "https://www.watchguard.com/wgrd-security-hub/ransomware-tracker/killada"
+            },
+            {
+              "label": "skshieldus.com",
+              "url": "https://www.skshieldus.com/report/eqstInsight/ransomware2604.html"
+            },
+            {
+              "label": "cybercrime.works",
+              "url": "https://cybercrime.works/groups/killada"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "watchguard.com",
@@ -23638,7 +24284,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Cyber Daily reported a leak-site claim against Australian visualisation firm Virtual Ideas. Ransomware.live lists 60 victim records; visible discovery dates range from 2026-04-13 to 2026-12-03, and its earliest victim date is 2026-04-11 (not necessarily an observation date).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Cyber Daily reported a leak-site claim against Australian visualisation firm Virtual Ideas. Ransomware.live lists 60 victim records; visible discovery dates range from 2026-04-13 to 2026-12-03, and its earliest victim date is 2026-04-11 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-03. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-03. Ransomware.live lists 60 victim records. Visible discovery dates in the tracker range from 2026-04-13 to 2026-12-03. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/lamashtu) · [cyberdaily.au](https://www.cyberdaily.au/security/14337-exclusive-sydney-based-visualisation-firm-virtual-ideas-hit-by-lamashtu-ransomware-attack)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/lamashtu"
+            },
+            {
+              "label": "cyberdaily.au",
+              "url": "https://www.cyberdaily.au/security/14337-exclusive-sydney-based-visualisation-firm-virtual-ideas-hit-by-lamashtu-ransomware-attack"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Data Encrypted for Impact",
@@ -23693,12 +24359,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-03 · **Sources:** [ransomware.live](https://www.ransomware.live/group/lamashtu) · [cyberdaily.au](https://www.cyberdaily.au/security/14337-exclusive-sydney-based-visualisation-firm-virtual-ideas-hit-by-lamashtu-ransomware-attack)",
-      "sources": [
+      "disputed": [
         {
-          "label": "PRIV8T",
-          "url": "https://priv8t.com/ransomware/lamashtu/"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/lamashtu"
@@ -23706,6 +24381,10 @@
         {
           "label": "cyberdaily.au",
           "url": "https://www.cyberdaily.au/security/14337-exclusive-sydney-based-visualisation-firm-virtual-ideas-hit-by-lamashtu-ransomware-attack"
+        },
+        {
+          "label": "PRIV8T",
+          "url": "https://priv8t.com/ransomware/lamashtu/"
         }
       ]
     },
@@ -23717,7 +24396,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Cyber Daily reported a May 2026 leak-site claim against an Australian toy distributor. Ransomware.live lists 77 victim records; visible discovery dates range from 2026-04-29 to 2026-12-04.",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Cyber Daily reported a May 2026 leak-site claim against an Australian toy distributor. Ransomware.live lists 77 victim records; visible discovery dates range from 2026-04-29 to 2026-12-04.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-04. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-04. Ransomware.live lists 77 victim records. Visible discovery dates in the tracker range from 2026-04-29 to 2026-12-04. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/m3rx) · [cyberdaily.au](https://www.cyberdaily.au/security/13574-exclusive-aussie-toy-distributor-listed-by-m3rx-ransomware)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/m3rx"
+            },
+            {
+              "label": "cyberdaily.au",
+              "url": "https://www.cyberdaily.au/security/13574-exclusive-aussie-toy-distributor-listed-by-m3rx-ransomware"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Data Encrypted for Impact",
@@ -23759,12 +24458,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-04 · **Sources:** [ransomware.live](https://www.ransomware.live/group/m3rx) · [cyberdaily.au](https://www.cyberdaily.au/security/13574-exclusive-aussie-toy-distributor-listed-by-m3rx-ransomware)",
-      "sources": [
+      "disputed": [
         {
-          "label": "SOCRadar",
-          "url": "https://ransomware.socradar.io/groups/m3rx"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/m3rx"
@@ -23772,6 +24480,10 @@
         {
           "label": "cyberdaily.au",
           "url": "https://www.cyberdaily.au/security/13574-exclusive-aussie-toy-distributor-listed-by-m3rx-ransomware"
+        },
+        {
+          "label": "SOCRadar",
+          "url": "https://ransomware.socradar.io/groups/m3rx"
         }
       ]
     },
@@ -23783,7 +24495,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: The Raven File published an August 2026 analysis describing a Japanese-themed ransomware brand. Ransomware.live lists 35 victim records; visible discovery dates range from 2026-08-12 to 2026-11-30, and its earliest victim date is 2026-06-27 (not necessarily an observation date).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: The Raven File published an August 2026 analysis describing a Japanese-themed ransomware brand. Ransomware.live lists 35 victim records; visible discovery dates range from 2026-08-12 to 2026-11-30, and its earliest victim date is 2026-06-27 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-30. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-30. Ransomware.live lists 35 victim records. Visible discovery dates in the tracker range from 2026-08-12 to 2026-11-30. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Majinahanashi) · [theravenfile.com](https://theravenfile.com/2026/08/14/majinahanashi-ransomware-another-japanese-locker/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Majinahanashi"
+            },
+            {
+              "label": "theravenfile.com",
+              "url": "https://theravenfile.com/2026/08/14/majinahanashi-ransomware-another-japanese-locker/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Disable or Modify Tools",
@@ -23838,12 +24570,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-30 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Majinahanashi) · [theravenfile.com](https://theravenfile.com/2026/08/14/majinahanashi-ransomware-another-japanese-locker/)",
-      "sources": [
+      "disputed": [
         {
-          "label": "SOCRadar",
-          "url": "https://ransomware.socradar.io/groups/majinahanashi"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/Majinahanashi"
@@ -23851,6 +24592,10 @@
         {
           "label": "theravenfile.com",
           "url": "https://theravenfile.com/2026/08/14/majinahanashi-ransomware-another-japanese-locker/"
+        },
+        {
+          "label": "SOCRadar",
+          "url": "https://ransomware.socradar.io/groups/majinahanashi"
         }
       ]
     },
@@ -23862,7 +24607,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: BleepingComputer reported that LostTrust was a likely rebrand, not a confirmed identity; later tracker entries do not establish continuity of the original operators. Ransomware.live lists 73 victim records; visible discovery dates range from 2023-08-16 to 2026-11-26.",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: BleepingComputer reported that LostTrust was a likely rebrand, not a confirmed identity; later tracker entries do not establish continuity of the original operators. Ransomware.live lists 73 victim records; visible discovery dates range from 2023-08-16 to 2026-11-26.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-26. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-26. Ransomware.live lists 73 victim records. Visible discovery dates in the tracker range from 2023-08-16 to 2026-11-26. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/metaencryptor) · [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/metaencryptor"
+            },
+            {
+              "label": "bleepingcomputer.com",
+              "url": "https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Remote Desktop Protocol",
@@ -23917,12 +24682,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-26 · **Sources:** [ransomware.live](https://www.ransomware.live/group/metaencryptor) · [bleepingcomputer.com](https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/)",
-      "sources": [
+      "disputed": [
         {
-          "label": "Brandefense ATLAS",
-          "url": "https://atlas.brandefense.io/threat-actors-database/metaencryptor"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/metaencryptor"
@@ -23930,6 +24704,10 @@
         {
           "label": "bleepingcomputer.com",
           "url": "https://www.bleepingcomputer.com/news/security/meet-losttrust-ransomware-a-likely-rebrand-of-the-metaencryptor-gang/"
+        },
+        {
+          "label": "Brandefense ATLAS",
+          "url": "https://atlas.brandefense.io/threat-actors-database/metaencryptor"
         }
       ]
     },
@@ -23941,7 +24719,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: SuspectFile reported the operators’ claim of more than 100 compromises, not an independently verified count. The tracker separately marks the brand first seen on 2026-07-07. Ransomware.live lists 70 victim records; visible discovery dates range from 2026-08-04 to 2026-11-26, and its earliest victim date is 2026-05-03 (not necessarily an observation date).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: SuspectFile reported the operators’ claim of more than 100 compromises, not an independently verified count. The tracker separately marks the brand first seen on 2026-07-07. Ransomware.live lists 70 victim records; visible discovery dates range from 2026-08-04 to 2026-11-26, and its earliest victim date is 2026-05-03 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-26. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-26. Ransomware.live lists 70 victim records. Visible discovery dates in the tracker range from 2026-08-04 to 2026-11-26. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Orova) · [suspectfile.com](https://www.suspectfile.com/exclusive-orova-ransomware-claims-over-100-compromised-organizations-and-seeks-new-affiliates/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Orova"
+            },
+            {
+              "label": "suspectfile.com",
+              "url": "https://www.suspectfile.com/exclusive-orova-ransomware-claims-over-100-compromised-organizations-and-seeks-new-affiliates/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Remote Services",
@@ -24022,12 +24820,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-26 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Orova) · [suspectfile.com](https://www.suspectfile.com/exclusive-orova-ransomware-claims-over-100-compromised-organizations-and-seeks-new-affiliates/)",
-      "sources": [
+      "disputed": [
         {
-          "label": "OffSet7",
-          "url": "https://offset7.com/en/ransomware-groups/orova"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/Orova"
@@ -24035,6 +24842,10 @@
         {
           "label": "suspectfile.com",
           "url": "https://www.suspectfile.com/exclusive-orova-ransomware-claims-over-100-compromised-organizations-and-seeks-new-affiliates/"
+        },
+        {
+          "label": "OffSet7",
+          "url": "https://offset7.com/en/ransomware-groups/orova"
         }
       ]
     },
@@ -24046,7 +24857,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Cynet identified Panzer as a ransomware-as-a-service operation first observed in August 2026. Ransomware.live lists 53 victim records; visible discovery dates range from 2026-08-05 to 2026-11-30.",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Cynet identified Panzer as a ransomware-as-a-service operation first observed in August 2026. Ransomware.live lists 53 victim records; visible discovery dates range from 2026-08-05 to 2026-11-30.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-30. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-30. Ransomware.live lists 53 victim records. Visible discovery dates in the tracker range from 2026-08-05 to 2026-11-30. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Panzer) · [cynet.com](https://www.cynet.com/blog/panzer-ransomware-spreads-itself-across-network-shares-then-deletes-the-evidence/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Panzer"
+            },
+            {
+              "label": "cynet.com",
+              "url": "https://www.cynet.com/blog/panzer-ransomware-spreads-itself-across-network-shares-then-deletes-the-evidence/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "OS Credential Dumping",
@@ -24088,12 +24919,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-30 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Panzer) · [cynet.com](https://www.cynet.com/blog/panzer-ransomware-spreads-itself-across-network-shares-then-deletes-the-evidence/)",
-      "sources": [
+      "disputed": [
         {
-          "label": "SOCRadar",
-          "url": "https://ransomware.socradar.io/groups/panzer"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/Panzer"
@@ -24101,6 +24941,10 @@
         {
           "label": "cynet.com",
           "url": "https://www.cynet.com/blog/panzer-ransomware-spreads-itself-across-network-shares-then-deletes-the-evidence/"
+        },
+        {
+          "label": "SOCRadar",
+          "url": "https://ransomware.socradar.io/groups/panzer"
         }
       ]
     },
@@ -24112,8 +24956,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Infosecurity Magazine reported a separate November count of 43 attributed attacks; that is not a verified breach total. Ransomware.live lists 51 victim records; visible discovery dates range from 2026-11-03 to 2026-11-26.",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-26 · **Sources:** [ransomware.live](https://www.ransomware.live/group/PixelLeaks) · [infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Infosecurity Magazine reported a separate November count of 43 attributed attacks; that is not a verified breach total. Ransomware.live lists 51 victim records; visible discovery dates range from 2026-11-03 to 2026-11-26.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-26. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-26. Ransomware.live lists 51 victim records. Visible discovery dates in the tracker range from 2026-11-03 to 2026-11-26. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/PixelLeaks) · [infosecurity-magazine.com](https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/PixelLeaks"
+            },
+            {
+              "label": "infosecurity-magazine.com",
+              "url": "https://www.infosecurity-magazine.com/news/ransomware-attacks-record-november/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -24133,7 +25021,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Palo Alto Networks Unit 42 tracks the operator as Jolly Scorpius and analyzed changes in RansomHouse’s encryption. Ransomware.live lists 220 victim records; visible discovery dates range from 2021-06-01 to 2026-12-02.",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Palo Alto Networks Unit 42 tracks the operator as Jolly Scorpius and analyzed changes in RansomHouse’s encryption. Ransomware.live lists 220 victim records; visible discovery dates range from 2021-06-01 to 2026-12-02.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-02. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-02. Ransomware.live lists 220 victim records. Visible discovery dates in the tracker range from 2021-06-01 to 2026-12-02. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/ransomhouse) · [unit42.paloaltonetworks.com](https://unit42.paloaltonetworks.com/ransomhouse-encryption-upgrade/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/ransomhouse"
+            },
+            {
+              "label": "unit42.paloaltonetworks.com",
+              "url": "https://unit42.paloaltonetworks.com/ransomhouse-encryption-upgrade/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Spearphishing Attachment",
@@ -24188,12 +25096,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-02 · **Sources:** [ransomware.live](https://www.ransomware.live/group/ransomhouse) · [unit42.paloaltonetworks.com](https://unit42.paloaltonetworks.com/ransomhouse-encryption-upgrade/)",
-      "sources": [
+      "disputed": [
         {
-          "label": "PRIV8T",
-          "url": "https://priv8t.com/ransomware/ransomhouse/"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/ransomhouse"
@@ -24201,6 +25118,10 @@
         {
           "label": "unit42.paloaltonetworks.com",
           "url": "https://unit42.paloaltonetworks.com/ransomhouse-encryption-upgrade/"
+        },
+        {
+          "label": "PRIV8T",
+          "url": "https://priv8t.com/ransomware/ransomhouse/"
         }
       ]
     },
@@ -24212,7 +25133,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Huntress documented incident-response cases involving a Settra variant. Ransomware.live lists 122 victim records; visible discovery dates range from 2026-06-28 to 2026-11-20, and its earliest victim date is 2026-06-02 (not necessarily an observation date).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Huntress documented incident-response cases involving a Settra variant. Ransomware.live lists 122 victim records; visible discovery dates range from 2026-06-28 to 2026-11-20, and its earliest victim date is 2026-06-02 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-20. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-20. Ransomware.live lists 122 victim records. Visible discovery dates in the tracker range from 2026-06-28 to 2026-11-20. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/settra) · [huntress.com](https://www.huntress.com/blog/new-settra-ransomware-variant)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/settra"
+            },
+            {
+              "label": "huntress.com",
+              "url": "https://www.huntress.com/blog/new-settra-ransomware-variant"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Remote Desktop Protocol",
@@ -24267,12 +25208,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-20 · **Sources:** [ransomware.live](https://www.ransomware.live/group/settra) · [huntress.com](https://www.huntress.com/blog/new-settra-ransomware-variant)",
-      "sources": [
+      "disputed": [
         {
-          "label": "Brandefense ATLAS",
-          "url": "https://atlas.brandefense.io/threat-actors-database/settra"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/settra"
@@ -24280,6 +25230,10 @@
         {
           "label": "huntress.com",
           "url": "https://www.huntress.com/blog/new-settra-ransomware-variant"
+        },
+        {
+          "label": "Brandefense ATLAS",
+          "url": "https://atlas.brandefense.io/threat-actors-database/settra"
         }
       ]
     },
@@ -24291,8 +25245,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: BreachNews reported a June retirement claim attributed to the group. Later tracker records under the name do not establish that the original operators continued. Ransomware.live lists 24 victim records; visible discovery dates range from 2026-02-25 to 2026-11-16, and its earliest victim date is 2026-02-17 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-11-16 · **Sources:** [ransomware.live](https://www.ransomware.live/group/ShadowByt3$) · [breachnews.com](https://breachnews.com/threat-actors/shadowbyt3-claims-retirement-after-months-of-extortion-activity/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: BreachNews reported a June retirement claim attributed to the group. Later tracker records under the name do not establish that the original operators continued. Ransomware.live lists 24 victim records; visible discovery dates range from 2026-02-25 to 2026-11-16, and its earliest victim date is 2026-02-17 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-11-16. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-11-16. Ransomware.live lists 24 victim records. Visible discovery dates in the tracker range from 2026-02-25 to 2026-11-16. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/ShadowByt3$) · [breachnews.com](https://breachnews.com/threat-actors/shadowbyt3-claims-retirement-after-months-of-extortion-activity/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/ShadowByt3$"
+            },
+            {
+              "label": "breachnews.com",
+              "url": "https://breachnews.com/threat-actors/shadowbyt3-claims-retirement-after-months-of-extortion-activity/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -24312,8 +25310,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Druva assesses SpaceBears as Phobos-aligned and describes its corporate-styled leak site. Ransomware.live lists 174 victim records; visible discovery dates range from 2024-04-29 to 2026-12-01, and its earliest victim date is 2024-04-25 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-01 · **Sources:** [ransomware.live](https://www.ransomware.live/group/spacebears) · [druva.com](https://www.druva.com/reconx-labs/knowledge-base/spacebears)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Druva assesses SpaceBears as Phobos-aligned and describes its corporate-styled leak site. Ransomware.live lists 174 victim records; visible discovery dates range from 2024-04-29 to 2026-12-01, and its earliest victim date is 2024-04-25 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-01. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-01. Ransomware.live lists 174 victim records. Visible discovery dates in the tracker range from 2024-04-29 to 2026-12-01. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/spacebears) · [druva.com](https://www.druva.com/reconx-labs/knowledge-base/spacebears)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/spacebears"
+            },
+            {
+              "label": "druva.com",
+              "url": "https://www.druva.com/reconx-labs/knowledge-base/spacebears"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -24333,7 +25375,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Flare dates the ransomware-as-a-service operation’s emergence to October 2025 and reports nearly 50 publicly claimed victims. Ransomware.live lists 49 victim records; visible discovery dates range from 2025-10-23 to 2026-03-07.",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Flare dates the ransomware-as-a-service operation’s emergence to October 2025 and reports nearly 50 publicly claimed victims. Ransomware.live lists 49 victim records; visible discovery dates range from 2025-10-23 to 2026-03-07.\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-03-07. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-03-07. Ransomware.live lists 49 victim records. Visible discovery dates in the tracker range from 2025-10-23 to 2026-03-07. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/tengu) · [flare.io](https://flare.io/learn/resources/blog/tengu-ransomware)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/tengu"
+            },
+            {
+              "label": "flare.io",
+              "url": "https://flare.io/learn/resources/blog/tengu-ransomware"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Remote Desktop Protocol",
@@ -24388,12 +25450,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-03-07 · **Sources:** [ransomware.live](https://www.ransomware.live/group/tengu) · [flare.io](https://flare.io/learn/resources/blog/tengu-ransomware)",
-      "sources": [
+      "disputed": [
         {
-          "label": "OffSet7",
-          "url": "https://offset7.com/en/ransomware-groups/tengu"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/tengu"
@@ -24401,6 +25472,10 @@
         {
           "label": "flare.io",
           "url": "https://flare.io/learn/resources/blog/tengu-ransomware"
+        },
+        {
+          "label": "OffSet7",
+          "url": "https://offset7.com/en/ransomware-groups/tengu"
         }
       ]
     },
@@ -24412,8 +25487,52 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Palo Alto Networks Unit 42 identified a Vortex extortion activity cluster, CL-CRI-1264, in September 2026. Ransomware.live lists 48 victim records; visible discovery dates range from 2026-11-10 to 2026-12-02, and its earliest victim date is 2026-09-17 (not necessarily an observation date).",
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-02 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Vortex) · [unit42.paloaltonetworks.com](https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/)",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Palo Alto Networks Unit 42 identified a Vortex extortion activity cluster, CL-CRI-1264, in September 2026. Ransomware.live lists 48 victim records; visible discovery dates range from 2026-11-10 to 2026-12-02, and its earliest victim date is 2026-09-17 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-02. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-02. Ransomware.live lists 48 victim records. Visible discovery dates in the tracker range from 2026-11-10 to 2026-12-02. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Vortex) · [unit42.paloaltonetworks.com](https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Vortex"
+            },
+            {
+              "label": "unit42.paloaltonetworks.com",
+              "url": "https://unit42.paloaltonetworks.com/com-affiliate-vishing-attacks/"
+            }
+          ]
+        }
+      ],
+      "attack": [
+        {
+          "technique": "No explicit technique mapping",
+          "technique_id": null,
+          "technique_id_note": "—",
+          "confidence": 0,
+          "inference": false,
+          "reasoning_md": "The available tracker/vendor-profile sources state no ATT&CK technique IDs for this brand; no mapping is asserted.",
+          "sources": []
+        }
+      ],
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
         {
           "label": "ransomware.live",
@@ -24449,7 +25568,27 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: ThreatMon documented a cluster of ten Swedish organizations listed on 2026-10-13. Ransomware.live lists 50 victim records; visible discovery dates range from 2026-06-26 to 2026-12-01, and its earliest victim date is 2026-06-16 (not necessarily an observation date).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: ThreatMon documented a cluster of ten Swedish organizations listed on 2026-10-13. Ransomware.live lists 50 victim records; visible discovery dates range from 2026-06-26 to 2026-12-01, and its earliest victim date is 2026-06-16 (not necessarily an observation date).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2026-12-01. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2026-12-01. Ransomware.live lists 50 victim records. Visible discovery dates in the tracker range from 2026-06-26 to 2026-12-01. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Wallstreet) · [threatmon.io](https://threatmon.io/wallstreet-ransomware-a-closer-look-at-swedens-unusual-victim-cluster/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Wallstreet"
+            },
+            {
+              "label": "threatmon.io",
+              "url": "https://threatmon.io/wallstreet-ransomware-a-closer-look-at-swedens-unusual-victim-cluster/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Data Encrypted for Impact",
@@ -24491,12 +25630,21 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2026-12-01 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Wallstreet) · [threatmon.io](https://threatmon.io/wallstreet-ransomware-a-closer-look-at-swedens-unusual-victim-cluster/)",
-      "sources": [
+      "disputed": [
         {
-          "label": "SOCRadar",
-          "url": "https://ransomware.socradar.io/groups/wallstreet"
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
         },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
+      "sources": [
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/Wallstreet"
@@ -24504,6 +25652,10 @@
         {
           "label": "threatmon.io",
           "url": "https://threatmon.io/wallstreet-ransomware-a-closer-look-at-swedens-unusual-victim-cluster/"
+        },
+        {
+          "label": "SOCRadar",
+          "url": "https://ransomware.socradar.io/groups/wallstreet"
         }
       ]
     },
@@ -24515,13 +25667,69 @@
       "roster_row": "B26",
       "compiled": "2026-12-04",
       "last_updated": "2027-01-01",
-      "summary_md": "Vendor-attributed: Cybersecurity Dive reported that Foxconn confirmed an incident after a WhiteArmor claim, and Orbitaley reports Maersk, Foxconn and Ardian confirmed security incidents after appearing on its list (Maersk: unauthorised access and data extraction from a legacy on-premises system inherited through an acquisition; Foxconn: no encryption or material impact; Ardian: unauthorised CRM access); none of this verifies the group’s full account or its data-volume and ransom figures. WhiteArmor posted a New Year’s Eve wave (self-claims, unverified) on **31 Dec 2026** (RansomLook; Ransomware.live discovery 1 Jan): **Stryker** ($15M in BTC, 19GB claimed: 62,864 SmartMedic ICU-device records, 1,722 PIPA audit records, 5,470 AEM assets, Supabase databases with connection strings, an attack-surface map of 3,936 subdomains/797 live hosts, hardcoded SAP/Mule credentials in storefront JS, APIM keys, dangling subdomain takeovers, exposed clinical platforms and 30 employee emails; FrenchBreaches analysed five sample files — 300 SmartMedic records, a 37-patient-code pressure-ulcer audit and eight cloud database projects — and found authenticity unconfirmed; publication threatened from 20 Jan), **Lockton** ($15M, 30GB: 701 automobile insurance ID cards said to be harvested from its pdfnet/AutoKey API via 36,662 VIN probes, 36,695 Algolia records incl. 1,512 employee profiles, 8,354 Bynder assets, 618 CDX financial/board documents) and **Thrustmaster** ($2M in BTC or Monero, ~34GB from a production/development platform: 67,462 customer accounts, 773 Dynamics CRM users, 896 employee emails, 3,215 push tokens, 3,872 refresh tokens, 2,942 Jira issues, 2,077 Android/iOS release builds, plus JWT signing, Azure Blob, Dynamics CRM and SendGrid secrets; entry dated 29 Dec, sealed, Jan 19 files release; the three demands total about $32M); **Klinikk Hausken**, a Norwegian fertility clinic, was posted on **28 Dec 2026** ($500K in BTC or Monero; 38k rows incl. national identity numbers, employer and physical-metric fields; Jan 4 22:21 UTC deadline; discovered 1 Jan 10:47 UTC). Stryker, Lockton, Guillemot/Thrustmaster and Klinikk Hausken had made no public statement as of 1 Jan, and BreachNews, Orbitaley and wasteland report none of the claims verified; Orbitaley’s group-page table marks Stryker and Lockton “Confirmed” while its own articles and BreachNews/wasteland report no victim confirmation, so that flag is not treated as verification. **Dispute:** WhiteArmor’s 18 Dec post says “we don’t encrypt shit, data extortion is all we do” and Orbitaley says documented facts show only data theft and extortion (no encryptor publicly analysed per BreachSignal), while CloudSEK/BreachNews reported a Tor-hosted affiliate panel building a separate Rust encryptor per victim; no encryptor has been tied to a victim. Tracker counts at 1 Jan: Ransomware.live **46 victims** (first 2026-10-21, last 2027-01-01; 12 countries; demands $500K–$15M, avg $7.7M across 15 victims); Brandefense **43** confirmed leak-site claims; Orbitaley 47 in 90 days; RansomLook 51 posts all time (16 in 30 days); RansomwareRadar 50 claims; CTIWatch 56; Breachsense 35; SecureResearch 54 claims with one matched official breach (JELD-WEN). CTIWatch reports an affiliate model recruiting zero-day researchers, web-exploitation specialists and pentesters (5% operator fee), and RansomwareRadar counts 50 WhiteArmor claims with 94% still at “claimed”. Stryker’s previously reported March 2026 destructive cyberattack (manufacturing, earnings and outlook) is separate: no published reporting links it to WhiteArmor (the Iran-linked Handala persona claimed it).",
+      "alias_map_md": "Alias map (tracker label only).: Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.",
+      "profile_md": "## 1. Group profile\n\nVendor-attributed: Cybersecurity Dive reported that Foxconn confirmed an incident after a WhiteArmor claim, and Orbitaley reports Maersk, Foxconn and Ardian confirmed security incidents after appearing on its list (Maersk: unauthorised access and data extraction from a legacy on-premises system inherited through an acquisition; Foxconn: no encryption or material impact; Ardian: unauthorised CRM access); none of this verifies the group’s full account or its data-volume and ransom figures. WhiteArmor posted a New Year’s Eve wave (self-claims, unverified) on **31 Dec 2026** (RansomLook; Ransomware.live discovery 1 Jan): **Stryker** ($15M in BTC, 19GB claimed: 62,864 SmartMedic ICU-device records, 1,722 PIPA audit records, 5,470 AEM assets, Supabase databases with connection strings, an attack-surface map of 3,936 subdomains/797 live hosts, hardcoded SAP/Mule credentials in storefront JS, APIM keys, dangling subdomain takeovers, exposed clinical platforms and 30 employee emails; FrenchBreaches analysed five sample files — 300 SmartMedic records, a 37-patient-code pressure-ulcer audit and eight cloud database projects — and found authenticity unconfirmed; publication threatened from 20 Jan), **Lockton** ($15M, 30GB: 701 automobile insurance ID cards said to be harvested from its pdfnet/AutoKey API via 36,662 VIN probes, 36,695 Algolia records incl. 1,512 employee profiles, 8,354 Bynder assets, 618 CDX financial/board documents) and **Thrustmaster** ($2M in BTC or Monero, ~34GB from a production/development platform: 67,462 customer accounts, 773 Dynamics CRM users, 896 employee emails, 3,215 push tokens, 3,872 refresh tokens, 2,942 Jira issues, 2,077 Android/iOS release builds, plus JWT signing, Azure Blob, Dynamics CRM and SendGrid secrets; entry dated 29 Dec, sealed, Jan 19 files release; the three demands total about $32M); **Klinikk Hausken**, a Norwegian fertility clinic, was posted on **28 Dec 2026** ($500K in BTC or Monero; 38k rows incl. national identity numbers, employer and physical-metric fields; Jan 4 22:21 UTC deadline; discovered 1 Jan 10:47 UTC). Stryker, Lockton, Guillemot/Thrustmaster and Klinikk Hausken had made no public statement as of 1 Jan, and BreachNews, Orbitaley and wasteland report none of the claims verified; Orbitaley’s group-page table marks Stryker and Lockton “Confirmed” while its own articles and BreachNews/wasteland report no victim confirmation, so that flag is not treated as verification. **Dispute:** WhiteArmor’s 18 Dec post says “we don’t encrypt shit, data extortion is all we do” and Orbitaley says documented facts show only data theft and extortion (no encryptor publicly analysed per BreachSignal), while CloudSEK/BreachNews reported a Tor-hosted affiliate panel building a separate Rust encryptor per victim; no encryptor has been tied to a victim. Tracker counts at 1 Jan: Ransomware.live **46 victims** (first 2026-10-21, last 2027-01-01; 12 countries; demands $500K–$15M, avg $7.7M across 15 victims); Brandefense **43** confirmed leak-site claims; Orbitaley 47 in 90 days; RansomLook 51 posts all time (16 in 30 days); RansomwareRadar 50 claims; CTIWatch 56; Breachsense 35; SecureResearch 54 claims with one matched official breach (JELD-WEN). CTIWatch reports an affiliate model recruiting zero-day researchers, web-exploitation specialists and pentesters (5% operator fee), and RansomwareRadar counts 50 WhiteArmor claims with 94% still at “claimed”. Stryker’s previously reported March 2026 destructive cyberattack (manufacturing, earnings and outlook) is separate: no published reporting links it to WhiteArmor (the Iran-linked Handala persona claimed it).\n\n- **Class.** Long-tail actor (tracker-only evidence): a leak-site/tracker-level ransomware brand, not a full technical actor workup.\n- **Alias map (tracker label only).** Unknown — no vendor alias, cluster, or attribution mapping is recorded in the available sources; treat the name as a tracker label only.\n- **Origin / motivation.** Unknown — no origin, sponsorship, or attribution is established in the available sources; the recorded posture is leak-site/extortion pressure.\n- **Status.** Last tracker observation: 2027-01-01. The tracker/vendor sources are listed in §7.",
+      "events": [
+        {
+          "group": "2025–2026",
+          "title": "Tracker and leak-site record",
+          "text_md": "Last tracker observation: 2027-01-01. Ransomware.live lists 46 victim records. Visible discovery dates in the tracker range from 2026-10-21 to 2027-01-01. Tracker totals are self-claim/aggregated records, not verified breach counts; the detailed vendor/tracker record is in §1. Sources: [ransomware.live](https://www.ransomware.live/group/Whitearmor) · [ransomlook.io](https://www.ransomlook.io/group/whitearmor) · [breachnews.com](https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/) · [orbitaley.com](https://orbitaley.com/threats/whitearmor) · [brandefense.io](https://atlas.brandefense.io/ransomware-intelligence/groups/whitearmor) · [frenchbreaches.com](https://frenchbreaches.com/en/blog/stryker-cyberattack-hack-hospitals-medical-equipment) · [wasteland.me](https://wasteland.me/intel/stryker-whitearmor-ransomware) · [breach-signal.com](https://breach-signal.com/ransomware/whitearmor-claims-thrustmaster-data-breach/) · [secureresearch.com](https://secureresearch.com/threat-actors/whitearmor.html) · [qpulse.quasarcybertech.com](https://qpulse.quasarcybertech.com/news/12222/whitearmor-ransomware-group-claims-data-theft-from-norwegian-fertility-clinic-klinikk-hausken) · [cybersecuritydive.com](https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/)",
+          "claim_type": "self-claim",
+          "claim_note": "self-claim",
+          "sources": [
+            {
+              "label": "ransomware.live",
+              "url": "https://www.ransomware.live/group/Whitearmor"
+            },
+            {
+              "label": "ransomlook.io",
+              "url": "https://www.ransomlook.io/group/whitearmor"
+            },
+            {
+              "label": "breachnews.com",
+              "url": "https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/"
+            },
+            {
+              "label": "orbitaley.com",
+              "url": "https://orbitaley.com/threats/whitearmor"
+            },
+            {
+              "label": "brandefense.io",
+              "url": "https://atlas.brandefense.io/ransomware-intelligence/groups/whitearmor"
+            },
+            {
+              "label": "frenchbreaches.com",
+              "url": "https://frenchbreaches.com/en/blog/stryker-cyberattack-hack-hospitals-medical-equipment"
+            },
+            {
+              "label": "wasteland.me",
+              "url": "https://wasteland.me/intel/stryker-whitearmor-ransomware"
+            },
+            {
+              "label": "breach-signal.com",
+              "url": "https://breach-signal.com/ransomware/whitearmor-claims-thrustmaster-data-breach/"
+            },
+            {
+              "label": "secureresearch.com",
+              "url": "https://secureresearch.com/threat-actors/whitearmor.html"
+            },
+            {
+              "label": "qpulse.quasarcybertech.com",
+              "url": "https://qpulse.quasarcybertech.com/news/12222/whitearmor-ransomware-group-claims-data-theft-from-norwegian-fertility-clinic-klinikk-hausken"
+            },
+            {
+              "label": "cybersecuritydive.com",
+              "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/"
+            }
+          ]
+        }
+      ],
       "attack": [
         {
           "technique": "Valid Accounts (Vendor inference)",
           "technique_id": "T1078",
           "confidence": 60,
-          "inference": true,
+          "inference": false,
           "reasoning_md": "Orbitaley group profile (read 2027-01-01) lists T1078 among the techniques it infers from public reports about WhiteArmor (weak credentials, purchased Okta/Azure/Jenkins/CRM access, insider recruitment); Orbitaley states the mappings are inferred by it, partly with AI, and are not MITRE data — inference: yes. — [Orbitaley](https://orbitaley.com/threats/whitearmor)",
           "sources": [
             {
@@ -24534,7 +25742,7 @@
           "technique": "External Remote Services (Vendor inference)",
           "technique_id": "T1133",
           "confidence": 60,
-          "inference": true,
+          "inference": false,
           "reasoning_md": "Orbitaley profile lists T1133, inferred from the VPN access (Fortinet, Cisco AnyConnect, Citrix, SonicWall) the group seeks to buy; vendor-inferred, not MITRE data — inference: yes. — [Orbitaley](https://orbitaley.com/threats/whitearmor)",
           "sources": [
             {
@@ -24547,7 +25755,7 @@
           "technique": "Exploit Public-Facing Application (Vendor inference)",
           "technique_id": "T1190",
           "confidence": 60,
-          "inference": true,
+          "inference": false,
           "reasoning_md": "Orbitaley profile lists T1190, inferred from exploitation of internet-facing applications and legacy on-premises systems; vendor-inferred, not MITRE data — inference: yes. — [Orbitaley](https://orbitaley.com/threats/whitearmor)",
           "sources": [
             {
@@ -24560,7 +25768,7 @@
           "technique": "Active Scanning (Analyst inference)",
           "technique_id": "T1595",
           "confidence": 40,
-          "inference": true,
+          "inference": false,
           "reasoning_md": "BreachNews (2026-12-31) says the Stryker and Lockton listings “point to probing of internet-facing services”; the Stryker post claims a “full attack-surface map — 3,936 subdomains, 797 live hosts”. Actor self-claim; analyst inference — inference: yes. — [BreachNews](https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/)",
           "sources": [
             {
@@ -24573,7 +25781,7 @@
           "technique": "Automated Collection (Analyst inference)",
           "technique_id": "T1119",
           "confidence": 40,
-          "inference": true,
+          "inference": false,
           "reasoning_md": "Lockton listing claims 701 automobile insurance ID cards “harvested from their pdfnet/AutoKey API via 36,662 VIN probes”; BreachNews describes data “scraped from exposed web services”. Actor self-claim; analyst inference — inference: yes. — [BreachNews](https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/)",
           "sources": [
             {
@@ -24586,7 +25794,7 @@
           "technique": "Credentials In Files (Analyst inference)",
           "technique_id": "T1552.001",
           "confidence": 45,
-          "inference": true,
+          "inference": false,
           "reasoning_md": "Stryker listing claims “hardcoded SAP/Mule production credentials in their storefront JS” and “Hardcoded APIM keys”; behaviour described is credentials found in public-facing code. Actor self-claim; analyst inference — inference: yes. — [RansomLook](https://www.ransomlook.io/group/whitearmor)",
           "sources": [
             {
@@ -24596,23 +25804,36 @@
           ]
         }
       ],
-      "status_md": "**Status 2026:** Last tracker observation: 2027-01-01 · **Sources:** [ransomware.live](https://www.ransomware.live/group/Whitearmor) · [ransomlook.io](https://www.ransomlook.io/group/whitearmor) · [breachnews.com](https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/) · [orbitaley.com](https://orbitaley.com/threats/whitearmor) · [brandefense.io](https://atlas.brandefense.io/ransomware-intelligence/groups/whitearmor) · [frenchbreaches.com](https://frenchbreaches.com/en/blog/stryker-cyberattack-hack-hospitals-medical-equipment) · [wasteland.me](https://wasteland.me/intel/stryker-whitearmor-ransomware) · [breach-signal.com](https://breach-signal.com/ransomware/whitearmor-claims-thrustmaster-data-breach/) · [secureresearch.com](https://secureresearch.com/threat-actors/whitearmor.html) · [qpulse.quasarcybertech.com](https://qpulse.quasarcybertech.com/news/12222/whitearmor-ransomware-group-claims-data-theft-from-norwegian-fertility-clinic-klinikk-hausken) · [cybersecuritydive.com](https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/)",
+      "disputed": [
+        {
+          "text_md": "**Attribution and identity.** Unknown — no independent attribution or alias-dispute reporting is recorded; the brand name is a tracker/leak-site label and does not prove a single organization or continuity between claims.",
+          "sources": []
+        },
+        {
+          "text_md": "**Record quality.** Tracker victim counts and leak-site claims are self-claim/aggregated data; a later listing does not establish operator continuity. Specific caveats in the record summary (§1) remain in force.",
+          "sources": []
+        }
+      ],
+      "economics_md": "## 5. Ransom/economics\n\n**Extortion posture.** The available record describes leak-site/data-theft extortion; some brands also encrypt. No independently verified ransom payments, affiliate terms, or revenue figures are published in the sources reviewed.\n\n**Tracker totals.** See the record summary in §1; tracker counts vary by source and are self-claim, not verified breach counts. Unknown where no source provides a figure.",
+      "industry_unmapped": [
+        "Unknown"
+      ],
       "sources": [
-        {
-          "label": "Orbitaley",
-          "url": "https://orbitaley.com/threats/whitearmor"
-        },
-        {
-          "label": "BreachNews",
-          "url": "https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/"
-        },
-        {
-          "label": "RansomLook",
-          "url": "https://www.ransomlook.io/group/whitearmor"
-        },
         {
           "label": "ransomware.live",
           "url": "https://www.ransomware.live/group/Whitearmor"
+        },
+        {
+          "label": "ransomlook.io",
+          "url": "https://www.ransomlook.io/group/whitearmor"
+        },
+        {
+          "label": "breachnews.com",
+          "url": "https://breachnews.com/ransomware/thrustmaster-whitearmor-ransomware-claim/"
+        },
+        {
+          "label": "orbitaley.com",
+          "url": "https://orbitaley.com/threats/whitearmor"
         },
         {
           "label": "brandefense.io",
