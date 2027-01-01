@@ -85,7 +85,9 @@
   }
   const DAY_MS = 86400000;
   const UPDATED_LABELS = {
+    1: 'in the last day',
     7: 'in the last 7 days',
+    14: 'in the last 14 days',
     30: 'in the last 30 days',
     90: 'in the last 90 days',
     older: 'more than 90 days ago',
